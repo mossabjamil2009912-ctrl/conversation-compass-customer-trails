@@ -35,9 +35,9 @@ export function storageParts(choice: StorageChoice, cap: number, f: Formulas = F
     const [key, ctrl, kwh, min, max] = choice === "m1d" ? ["BAT_PYLON_M1D_18K", "CTRL_M1D", f.m1dKwh, f.m1dMinBat, f.m1dMaxBat] as const : ["BAT_PYLON_REEFMAGIC_7_5K", "CTRL_REEFMAGIC", f.reefKwh, f.reefMinBat, f.reefMaxBat] as const;
     const n = Math.max(min, up(cap / kwh)), racks = Math.ceil(n / max);
     if (choice === "reef") return [[key, n], [ctrl, racks]];
-    // M1D uses the M5 racks (size by batteries per rack) and the M5 connection kit, one per controller.
+    // M1D uses its own racks (M5 sizes) (size by batteries per rack) and its own connection kit, one per controller.
     const per = Math.ceil(n / racks);
-    return [[key, n], [ctrl, racks], [per <= f.m5RackSmall ? "RACK_M5_11" : per <= f.m5RackMedium ? "RACK_M5_16" : "RACK_M5_20", racks], ["KIT_M5", racks]];
+    return [[key, n], [ctrl, racks], [per <= f.m5RackSmall ? "RACK_M1D_11" : per <= f.m5RackMedium ? "RACK_M1D_16" : "RACK_M1D_20", racks], ["KIT_M1D", racks]];
   }
   // M1 and M5 both split into several racks; "pylon" (bot) = M1 while one big rack is enough, else M5.
   const n1 = Math.max(f.m1MinBat, up(cap / f.m1Kwh));
