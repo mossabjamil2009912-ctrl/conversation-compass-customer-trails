@@ -19,6 +19,20 @@ describe("equation details", () => {
     const steps = rows.find((r) => r.title === "عدد الإنفرترات")?.steps ?? [];
     expect(steps.some((x) => x.includes("⌈30 ÷ 12⌉ = 3"))).toBe(true);
   });
+  it("explains the panel count before the proposed capacity", () => {
+    const hvInv = { key: "INV_DEYE_30K_HV", name: "Deye 30 HV", unit: null, price: 1, category: "inverters" };
+    const rows = explainEquations(
+      [{ ...hvInv, qty: 2 }, { key: "PNL", name: "Panel 720W", qty: 102 }],
+      [...items, hvInv],
+      { need: 80 },
+      DEFAULT_FORMULAS,
+    );
+    const t = rows.map((r) => r.title);
+    expect(t.indexOf("عدد الألواح")).toBeLessThan(t.indexOf("القدرة المقترحة"));
+    expect(t.indexOf("القدرة المقترحة")).toBeLessThan(t.indexOf("عدد الإنفرترات"));
+    expect(rows.find((r) => r.title === "عدد الألواح")?.result).toBe("102 لوح");
+    expect(rows.find((r) => r.title === "عدد الألواح")?.steps.join(" ")).toContain(`مضاعف ${DEFAULT_FORMULAS.hvPerString}`);
+  });
 });
 
 describe("battery details", () => {
