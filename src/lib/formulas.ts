@@ -12,6 +12,7 @@ export type Formulas = {
   acThreeDiv: number;    // √3 × 380
   acSafety: number;      // breaker safety factor
   cableM: number;        // cable metres per system
+  dcCablePerString: number; // DC cable metres per string (cable qty = strings × this)
   mc4PerString: number;  // MC4 sets per string
   panelVoc: number;      // panel open-circuit voltage (V)
   coldFactor: number;    // Voc rise in cold
@@ -52,7 +53,7 @@ export const comKey = (kw: number, three: boolean, panels: number) => `${kw}-${t
 export const DEFAULT_FORMULAS: Formulas = {
   days: 26, sun: 5, dod: 0.85, night: { 30: 30, 50: 50, 70: 70 },
   resRanges: [[1.2], [2.5], [2.5], [4], [4], [5, 7.5], [13], [21], [31.7], [35.6], [55.4], [63.4], [71.3], [83.2], [106.9]],
-  dcMaxLines: 10, dcStep: 2, acSingleV: 220, acThreeDiv: 658, acSafety: 1.25, cableM: 1, mc4PerString: 1,
+  dcMaxLines: 10, dcStep: 2, acSingleV: 220, acThreeDiv: 658, acSafety: 1.25, cableM: 1, dcCablePerString: 80, mc4PerString: 1,
   panelVoc: 48.5, coldFactor: 1.1, vmaxSingle: 500, vmaxThree: 800,
   vmaxHV: 1000, hvPerString: 17, hvMinBat: 4, hvBatPerBcu: 15, ebcOver: 7,
   panelW: 720, pvSafety: 0.9, pvMax: { INV_DEYE_8K_1P: 12.8, INV_DEYE_12K_1P: 19.2, INV_DEYE_12K_3P: 15.6, INV_DEYE_16K_1P: 25.6, INV_DEYE_16K_3P: 24, INV_DEYE_20K_3P: 30, INV_DEYE_30K_3P_HV: 39, INV_DEYE_50K_3P_HV: 65, INV_DEYE_80K_3P_HV: 128, INV_DEYE_125K_3P_HV: 200, INV_SOLIS_30K_3P_HV: 60, INV_SOLIS_50K_3P_HV: 96, INV_SOLIS_80K_3P_HV: 160, INV_SOLIS_125K_3P_HV: 250 }, lvMaxKw: 25, maxInverters: 5, batKwh: 16, batTol: 0, cabKwh: 112, m1Kwh: 4.74, m5Kwh: 15.68, m1MaxKwh: 109.02, m1MinBat: 6, m1RackSmall: 13, m1MaxBat: 23, m5MinBat: 7, m5RackSmall: 11, m5RackMedium: 16, m5MaxBat: 20, m1dKwh: 18.09, m1dMinBat: 6, m1dMaxBat: 15, reefKwh: 7.5, reefMinBat: 2, reefMaxBat: 10, cabTol: 5, mode: "eq", comRanges: {}, presetItems: {},
@@ -67,7 +68,7 @@ export const mergeFormulas = (v: unknown): Formulas => {
     night: { 30: num(o.night?.[30], 30), 50: num(o.night?.[50], 50), 70: num(o.night?.[70], 70) },
     resRanges: Array.isArray(o.resRanges) && o.resRanges.length === D.resRanges.length ? o.resRanges.map((r, i) => (Array.isArray(r) && r.every((x) => typeof x === "number") ? r : D.resRanges[i]!)) : D.resRanges,
     dcMaxLines: num(o.dcMaxLines, D.dcMaxLines), dcStep: num(o.dcStep, D.dcStep), acSingleV: num(o.acSingleV, D.acSingleV),
-    acThreeDiv: num(o.acThreeDiv, D.acThreeDiv), acSafety: num(o.acSafety, D.acSafety), cableM: num(o.cableM, D.cableM), mc4PerString: num(o.mc4PerString, D.mc4PerString), 
+    acThreeDiv: num(o.acThreeDiv, D.acThreeDiv), acSafety: num(o.acSafety, D.acSafety), cableM: num(o.cableM, D.cableM), dcCablePerString: num(o.dcCablePerString, D.dcCablePerString), mc4PerString: num(o.mc4PerString, D.mc4PerString), 
     panelVoc: num(o.panelVoc, D.panelVoc), coldFactor: num(o.coldFactor, D.coldFactor), vmaxSingle: num(o.vmaxSingle, D.vmaxSingle), vmaxThree: num(o.vmaxThree, D.vmaxThree),
     vmaxHV: num(o.vmaxHV, D.vmaxHV), hvPerString: num(o.hvPerString, D.hvPerString), hvMinBat: num(o.hvMinBat, D.hvMinBat), hvBatPerBcu: num(o.hvBatPerBcu, D.hvBatPerBcu), ebcOver: num(o.ebcOver, D.ebcOver),
     panelW: num(o.panelW, D.panelW), pvSafety: num(o.pvSafety, D.pvSafety), pvMax: { ...D.pvMax, ...Object.fromEntries(Object.entries(o.pvMax && typeof o.pvMax === "object" ? o.pvMax : {}).filter(([, x]) => typeof x === "number" && isFinite(x) && x > 0)) }, lvMaxKw: num(o.lvMaxKw, D.lvMaxKw), maxInverters: num(o.maxInverters, D.maxInverters), batKwh: num(o.batKwh, D.batKwh), batTol: 0,
@@ -198,7 +199,7 @@ function applyEquationsInner<L extends EqLine>(lines: L[], ok: EqItem[], keyOf: 
       return void out.push(pick ? as(l, pick, qty) : l);
     }
     if (/mc4/i.test(r.key)) return void out.push({ ...l, qty: strings * f.mc4PerString });
-    if (r.category === "cables") return void out.push({ ...l, qty: f.cableM });
+    if (r.category === "cables") return void out.push({ ...l, qty: strings * f.dcCablePerString });
     if (r.category === "ac_panel" || r.category === "combiner_panels") {
       const want = invQty >= 2 ? "combiner_panels" : "ac_panel";
       if (r.category === want) return void out.push({ ...l, qty: 1 });

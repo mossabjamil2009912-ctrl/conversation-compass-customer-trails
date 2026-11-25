@@ -304,8 +304,8 @@ export function FormulasDialog({ pw, code, onClose }: { pw: string; code: string
         <Num label="معامل الأمان" value={fx.acSafety} onChange={(v) => up({ acSafety: v })} />
       </Eq>
       <Eq n={++n + 1} title="صنف الكابل">
-        <L><Ln l="أمتار الكابل">ثابت</Ln></L>
-        <Num label="أمتار الكابل في العرض" value={fx.cableM} onChange={(v) => up({ cableM: v })} />
+        <L><Ln l="أمتار كابل DC">عدد الاسترنقات<O c="×" />أمتار لكل استرنق</Ln></L>
+        <Num label="أمتار كابل DC لكل استرنق" value={fx.dcCablePerString} onChange={(v) => up({ dcCablePerString: v })} />
       </Eq>
       <Eq n={++n + 1} title="صنف كنشات MC4">
         <L><Ln l={<>أطقم <V>MC4</V></>}>عدد الاسترنقات<O c="×" />أطقم لكل استرنق</Ln></L>

@@ -88,7 +88,7 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
     } else if (/mc4/i.test(r.key)) {
       rows.push({ title: "موصلات MC4", item: l.name, steps: [`الكمية = السترنجات × أطقم لكل سترنج`, `= ${strings} × ${f.mc4PerString}`], result: `${l.qty}` });
     } else if (r.category === "cables") {
-      rows.push({ title: "الكابل", item: l.name, steps: [`الكمية = قيمة ثابتة من المعادلات (${f.cableM} م)`], result: `${l.qty}` });
+      rows.push({ title: "الكابل", item: l.name, steps: [`الكمية = السترنجات × أمتار لكل سترنج`, `= ${strings} × ${f.dcCablePerString}`], result: `${l.qty}` });
     } else if (r.category === "ac_panel" || r.category === "combiner_panels") {
       const kw = invLines.reduce((s, x) => s + Number((x.key.match(/_(\d+)K_/) ?? [])[1] ?? 0) * x.qty, 0);
       const amps = kw ? acBreakerAmps(kw * 1000, three !== false, f) : 0;
