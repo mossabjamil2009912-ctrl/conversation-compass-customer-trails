@@ -4996,5 +4996,281 @@
   "choice": "inbound",
   "phone": "967713533200",
   "created_at": "2026-11-25T12:37:51.288252+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUMxMzczMDQ1OTk5Q0JGRUE1NzBFQURGOTI3NkZENjYA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:48:27.937205+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSRUEzOTlDOTQ4NTdGNUQwMDE1AA==",
+  "choice": "quote_start",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:48:40.91294+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNBNDYyNDU5NDQ3NDY5QjgwNkVCQzlGN0Y5NzAyMEQA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:48:40.920114+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSNTZFQkI3NEI0Qjk1Q0YwQzVEAA==",
+  "choice": "2",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:48:47.802449+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUMyOTU0ODMxMjg1QjNBNTcxOUQzNjQyRDFFQjhDOEYA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:48:47.808159+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUM5QzZBQkY0QUU1RjA0QTc3RTk0NDZEOUY1NzdGRDAA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:48:56.708025+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSODdBMjc4QzdCMTAzRjYyMTRCAA==",
+  "choice": "2",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:48:56.712137+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUM1MzdCODI5MzYzOTc5RjY1ODk1RTI1OUY4NDQxQTEA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:03.410137+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSQkYwODA5RUJFQ0I0NTM0MDI2AA==",
+  "choice": "use_last_consumption",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:03.41374+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSRkZBN0JGMEFBNUFCNkZDRjZDAA==",
+  "choice": "dn_50",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:10.481996+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNCN0Y3RjNEQzVBODA3REZFMjE3M0FCNUFCNkFENTEA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:10.491914+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNCNkRCQjI5NTg3Njg5RkE4MjFFRDc5Q0NDOTc0RjgA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:19.201639+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSMTAxMUYyM0I5NzE5RTMyMjg1AA==",
+  "choice": "szv_hv",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:19.201399+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSMDBCRDdGNjY5REJCMzBDRThEAA==",
+  "choice": "sz_pick",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:24.831852+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNENjNCOTFFQTYxRUIyNEIzMzE3RkI3RjFDNDg0NUMA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:25.330383+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUM4OUI2RUVGM0E0MzgzMzk2MTdENzA0QzA4OEVEQjEA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:31.464636+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSMTYwNjhCQUQ4OTA0NDM5NzM1AA==",
+  "choice": "szbr_DEYE",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:31.472165+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSQ0ZGQTY1QjAxN0VEQTcyNjZDAA==",
+  "choice": "szinv_INV_DEYE_50K_3P_HV",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:42.170633+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUMxQkZGN0NBOTJGN0MxQUZFOTU5QjdDRjAzNkZCQkUA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:49:42.204844+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUMzNDcwNjFEN0Y3RjMzMzIxOTg5QTA5ODkxQjQ4QkYA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:54:12.117666+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSRjNGODJDNzVFNDk4RDFGNTBEAA==",
+  "choice": "invkw_50",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:54:20.497624+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNEMUMxOTU2QkI0QzkwRDQ5OEQ4QzEyQkM0QTFFRTYA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:54:20.506209+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUMyREEzQ0EwNDA4MEQwRDcwMEIwQzFENUUwM0UyNDEA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:54:39.758501+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNGOEU1ODNFRDBBMUFENTg2QkRFODhDRjBCNTdGOTIA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:11.3325+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSQTUxNzg2MjJCRTVCQzE0N0Q2AA==",
+  "choice": "quote_start",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:11.375116+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUM5NzFCNjcyOUU4NEQ4OUI2QzVCRjY4Njk2QkQwODEA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:19.339135+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSQjIwQjBCQUZDMTc0NjIzQjg4AA==",
+  "choice": "2",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:19.34411+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNEMkFFNUM5RkVCRDQyODQ4M0FBNENBNUE5RjdDQzIA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:25.155285+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSOTk3OUQ0MTNFMjRCMTk5Rjk1AA==",
+  "choice": "2",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:25.170303+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNFMTJCM0IzMDU5QzAzNUYyMjBFNzQ0ODlCRDFDMjgA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:31.645198+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSQzEwRTM3RDUzQkExODk3M0JGAA==",
+  "choice": "use_last_consumption",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:31.645198+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSRENGMjcxNDdGQjhDNkVDNDMwAA==",
+  "choice": "dn_50",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:39.485371+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNCNDFEMUY0MkRGRTY1MTc0NTAyQTRDM0UwNkQ1NjEA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:39.510736+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUM3NzIxMTYyODAzRDFBMThBQTRCMTE3QUUzNUJBNjgA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:46.042208+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSRDU3RDc2MTRDRTBFNEYyQjJFAA==",
+  "choice": "sz_pick",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:53.265654+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSODNDNzYyQjhDQTVFNUNCQUZCAA==",
+  "choice": "szbr_DEYE",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:58.418441+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSRkQzMjU3QzE0OTYyN0FBMkI1AA==",
+  "choice": "stor_m1d",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:56:20.216297+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSOTgyRUYwOUEzNkU2QkZCMEI3AA==",
+  "choice": "szv_hv",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:46.047577+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUM3MDcwQkY1MDJGOTFCMjQ4RjhBNDMwMkUyNEYzMjgA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:53.20228+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNEQjdFOTQ0OEI4MzJDNTNCMEM5RTU3RTgwMTdFNUMA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:55:58.412761+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSQjA2M0I0NENFMDIzREM2NUI3AA==",
+  "choice": "1",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:56:25.283647+00:00"
+ },
+ {
+  "context_id": "wamid.HBgMOTY3NzczNTkwOTc5FQIAERgSNThGMEM1OTVCNjAyODhDNjRDAA==",
+  "choice": "szinv_INV_DEYE_50K_3P_HV",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:56:04.562959+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUM3MURBRjlBQ0QwM0M2RThCNkQ3OEFEMjNCOTZBNkEA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:56:25.27351+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUNEMTNFOTQzRDAwRDAzMjg2QjBFQjcwQ0U3ODUwQUEA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:56:04.584946+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUM4RjBGQzNDMjI5NkI3MUZFMkI4NDE3QkJGOEREMTQA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T18:56:20.451509+00:00"
+ },
+ {
+  "context_id": "msg:wamid.HBgMOTY3NzczNTkwOTc5FQIAEhggQUM0NTFBOENFN0FEM0IyNkMyOTJGMUVERkVBNjFDOTcA",
+  "choice": "inbound",
+  "phone": "967773590979",
+  "created_at": "2026-11-25T19:09:34.559771+00:00"
  }
 ]

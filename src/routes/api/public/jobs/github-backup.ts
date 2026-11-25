@@ -5,10 +5,10 @@ import { authenticateCronRequest } from "@/integrations/supabase/cron-auth";
 // The scheduler cancels a request after a few seconds, so each run writes its tables
 // as ONE commit (blobs in parallel, then tree → commit → ref) and the tables are split
 // into groups that run as separate schedules.
-const REPO = "mossabjamil2009912-ctrl/actes-crm-data-backup";
+const REPO = "mossabjamil2009912-ctrl/conversation-compass-customer-trails";
 const GATEWAY = "https://connector-gateway.lovable.dev/github";
 const GROUPS = {
-  chat: ["customers", "messages"],
+  chat: ["customers", "messages", "notifications", "bot_button_locks"],
   other: [
     "catalog_items",
     "quotes",
@@ -23,6 +23,10 @@ const GROUPS = {
     "acts_service_requests",
     "acts_reviews",
     "acts_review_reports",
+    "catalog_categories",
+    "catalogs",
+    "catalog_profiles",
+    "orders_legacy",
   ],
 } as const;
 type Group = keyof typeof GROUPS;
@@ -114,7 +118,7 @@ export const Route = createFileRoute("/api/public/jobs/github-backup")({
           method: "POST",
           body: JSON.stringify({
             base_tree: baseTree,
-            tree: files.map((f) => ({ path: `data/${f.table}.json`, mode: "100644", type: "blob", sha: f.sha })),
+            tree: files.map((f) => ({ path: `data/backup/${f.table}.json`, mode: "100644", type: "blob", sha: f.sha })),
           }),
         });
         const summary = files.map((f) => `${f.table} (${f.count})`).join("، ");
