@@ -307,7 +307,7 @@ export function FormulasDialog({ pw, code, onClose }: { pw: string; code: string
         <L><Ln l="أمتار كابل DC">عدد الاسترنقات<O c="×" />أمتار لكل استرنق</Ln></L>
         <Num label="أمتار كابل DC لكل استرنق" value={fx.dcCablePerString} onChange={(v) => up({ dcCablePerString: v })} />
       </Eq>
-      <Eq n={++n + 1} title="صنف كابل التيار المتردد AC (من الإنفرتر للوحة)">
+      <Eq n={++n + 1} title="صنف كابل التيار المتردد AC">
         <L>
           <Ln l="أمتار كابل AC">عدد الإنفرترات<O c="×" />أمتار لكل إنفرتر</Ln>
           {!hv && <Ln l="تيار سنجل فاز"><Fr n="واط الإنفرتر" d="220" /><O c="×" />1.25</Ln>}

@@ -94,7 +94,7 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
       rows.push({ title: "كابل DC", item: l.name, steps: [`الكمية = السترنجات × أمتار لكل سترنج`, `= ${strings} × ${f.dcCablePerString}`], result: `${l.qty}` });
     } else if (/^AC_CABLE_/.test(r.key)) {
       const mm = (r.key.match(/_(\d+x\d+)$/i) ?? [])[1] ?? "";
-      rows.push({ title: "كابل AC (من الإنفرتر للوحة)", item: l.name, steps: [`الكمية = عدد الإنفرترات × أمتار لكل إنفرتر = ${invQty} × ${f.acCablePerInv}`, three !== false ? `تيار التصميم = واط الإنفرتر ÷ (√3 × 380) × 1.25` : `تيار التصميم = واط الإنفرتر ÷ 220 × 1.25`, `المقطع من جدول المقاطع حسب قدرة الإنفرتر = ${mm.replace("x", "×")} مم`], result: `${l.qty} م` });
+      rows.push({ title: "كابل AC", item: l.name, steps: [`الكمية = عدد الإنفرترات × أمتار لكل إنفرتر = ${invQty} × ${f.acCablePerInv}`, three !== false ? `تيار التصميم = واط الإنفرتر ÷ (√3 × 380) × 1.25` : `تيار التصميم = واط الإنفرتر ÷ 220 × 1.25`, `المقطع من جدول المقاطع حسب قدرة الإنفرتر = ${mm.replace("x", "×")} مم`], result: `${l.qty} م` });
     } else if (r.category === "ac_panel" || r.category === "combiner_panels") {
       const kw = invLines.reduce((s, x) => s + Number((x.key.match(/_(\d+)K_/) ?? [])[1] ?? 0) * x.qty, 0);
       const amps = kw ? acBreakerAmps(kw * 1000, three !== false, f) : 0;
