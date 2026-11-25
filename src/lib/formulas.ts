@@ -18,6 +18,7 @@ export type Formulas = {
   vmaxSingle: number;    // single-phase inverter max DC voltage
   vmaxThree: number;     // three-phase LV inverter max DC voltage
   vmaxHV: number;        // high-voltage inverter max DC voltage
+  hvPerString: number;   // HV: panels per string (total panels rounded to its nearest multiple)
   hvMinBat: number;      // HV batteries come in steps of this many (min series)
   hvBatPerBcu: number;   // HV batteries per BCU controller
   ebcOver: number;       // a BCU group needs an EBC when it holds more than this many batteries
@@ -53,7 +54,7 @@ export const DEFAULT_FORMULAS: Formulas = {
   resRanges: [[1.2], [2.5], [2.5], [4], [4], [5, 7.5], [13], [21], [31.7], [35.6], [55.4], [63.4], [71.3], [83.2], [106.9]],
   dcMaxLines: 10, dcStep: 2, acSingleV: 220, acThreeDiv: 658, acSafety: 1.25, cableM: 1, mc4PerString: 1,
   panelVoc: 48.5, coldFactor: 1.1, vmaxSingle: 500, vmaxThree: 800,
-  vmaxHV: 1000, hvMinBat: 4, hvBatPerBcu: 15, ebcOver: 7,
+  vmaxHV: 1000, hvPerString: 17, hvMinBat: 4, hvBatPerBcu: 15, ebcOver: 7,
   panelW: 720, pvSafety: 0.9, pvMax: { INV_DEYE_8K_1P: 12.8, INV_DEYE_12K_1P: 19.2, INV_DEYE_12K_3P: 15.6, INV_DEYE_16K_1P: 25.6, INV_DEYE_16K_3P: 24, INV_DEYE_20K_3P: 30, INV_DEYE_30K_3P_HV: 39, INV_DEYE_50K_3P_HV: 65, INV_DEYE_80K_3P_HV: 128, INV_DEYE_125K_3P_HV: 200, INV_SOLIS_30K_3P_HV: 60, INV_SOLIS_50K_3P_HV: 96, INV_SOLIS_80K_3P_HV: 160, INV_SOLIS_125K_3P_HV: 250 }, lvMaxKw: 25, maxInverters: 5, batKwh: 16, batTol: 0, cabKwh: 112, m1Kwh: 4.74, m5Kwh: 15.68, m1MaxKwh: 109.02, m1MinBat: 6, m1RackSmall: 13, m1MaxBat: 23, m5MinBat: 7, m5RackSmall: 11, m5RackMedium: 16, m5MaxBat: 20, m1dKwh: 18.09, m1dMinBat: 6, m1dMaxBat: 15, reefKwh: 7.5, reefMinBat: 2, reefMaxBat: 10, cabTol: 5, mode: "eq", comRanges: {}, presetItems: {},
 };
 export const F: Formulas = structuredClone(DEFAULT_FORMULAS);
@@ -68,7 +69,7 @@ export const mergeFormulas = (v: unknown): Formulas => {
     dcMaxLines: num(o.dcMaxLines, D.dcMaxLines), dcStep: num(o.dcStep, D.dcStep), acSingleV: num(o.acSingleV, D.acSingleV),
     acThreeDiv: num(o.acThreeDiv, D.acThreeDiv), acSafety: num(o.acSafety, D.acSafety), cableM: num(o.cableM, D.cableM), mc4PerString: num(o.mc4PerString, D.mc4PerString), 
     panelVoc: num(o.panelVoc, D.panelVoc), coldFactor: num(o.coldFactor, D.coldFactor), vmaxSingle: num(o.vmaxSingle, D.vmaxSingle), vmaxThree: num(o.vmaxThree, D.vmaxThree),
-    vmaxHV: num(o.vmaxHV, D.vmaxHV), hvMinBat: num(o.hvMinBat, D.hvMinBat), hvBatPerBcu: num(o.hvBatPerBcu, D.hvBatPerBcu), ebcOver: num(o.ebcOver, D.ebcOver),
+    vmaxHV: num(o.vmaxHV, D.vmaxHV), hvPerString: num(o.hvPerString, D.hvPerString), hvMinBat: num(o.hvMinBat, D.hvMinBat), hvBatPerBcu: num(o.hvBatPerBcu, D.hvBatPerBcu), ebcOver: num(o.ebcOver, D.ebcOver),
     panelW: num(o.panelW, D.panelW), pvSafety: num(o.pvSafety, D.pvSafety), pvMax: { ...D.pvMax, ...Object.fromEntries(Object.entries(o.pvMax && typeof o.pvMax === "object" ? o.pvMax : {}).filter(([, x]) => typeof x === "number" && isFinite(x) && x > 0)) }, lvMaxKw: num(o.lvMaxKw, D.lvMaxKw), maxInverters: num(o.maxInverters, D.maxInverters), batKwh: num(o.batKwh, D.batKwh), batTol: 0,
     cabKwh: num(o.cabKwh, D.cabKwh), m1Kwh: num(o.m1Kwh, D.m1Kwh), m5Kwh: num(o.m5Kwh, D.m5Kwh), m1MaxKwh: num(o.m1MaxBat, D.m1MaxBat) * num(o.m1Kwh, D.m1Kwh), cabTol: num(o.cabTol, D.cabTol),
     m1MinBat: num(o.m1MinBat, D.m1MinBat), m1RackSmall: num(o.m1RackSmall, D.m1RackSmall), m1MaxBat: num(o.m1MaxBat, D.m1MaxBat),
@@ -87,6 +88,7 @@ export const maxPerString = (three: Phase, f: Formulas = F) => Math.max(1, Math.
 export const stringLayout = (panels: number, three: Phase, inverters = 1, f: Formulas = F) => {
   if (!Number.isInteger(panels) || panels < 1) return { per: 0, strings: 0 };
   const minStrings = Math.max(1, Math.ceil(inverters));
+  if (three === "hv" && panels % f.hvPerString === 0 && panels / f.hvPerString >= minStrings) return { per: f.hvPerString, strings: panels / f.hvPerString };
   for (let per = Math.min(maxPerString(three, f), Math.floor(panels / minStrings)); per >= 1; per--) {
     if (panels % per === 0) return { per, strings: panels / per };
   }

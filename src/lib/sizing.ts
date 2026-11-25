@@ -66,6 +66,8 @@ export function inverterOptionsForLoad(items: EqItem[], need: number, loadKw: nu
 // Keep the required panel count; reduce panels per string to obtain equal strings.
 export function panelsFor(need: number, inv: InvPick, f: Formulas = F) {
   const raw = Math.max(1, Math.ceil((kwpOf(need, f) * 1000) / f.panelW - 1e-9));
+  // HV: fixed hvPerString panels per string; total rounds (up or down) to the nearest multiple, ≥ 1 string per inverter.
+  if (inv.hv) { const per = f.hvPerString, strings = Math.max(Math.ceil(inv.units), Math.round(raw / per)); return { panels: strings * per, strings }; }
   const strings = stringCount(raw, inv.hv ? "hv" : inv.three, inv.units, f);
   return { panels: raw, strings };
 }
