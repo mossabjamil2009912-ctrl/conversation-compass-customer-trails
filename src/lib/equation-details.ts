@@ -39,7 +39,7 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
     }
     if (panels) {
       const w = (Number((lines.find((_, i) => cat[i]?.category === "panels")?.name.match(/(\d{3})\s*W?/i) ?? [])[1]) || f.panelW);
-      rows.push({ title: "عدد الألواح", steps: [`الألواح = ⌈kWp × 1000 ÷ قدرة اللوح⌉`, `= ⌈${n(kwpNeed)} × 1000 ÷ ${w}⌉`, ...(hv ? [`هاي فولتج: تقريب لأقرب مضاعف ${f.hvPerString}`] : [])], result: `${panels} لوح` });
+      rows.push({ title: "عدد الألواح", item: lines.find((_, i) => cat[i]?.category === "panels")?.name, steps: [`الألواح = ⌈kWp × 1000 ÷ قدرة اللوح⌉`, `= ⌈${n(kwpNeed)} × 1000 ÷ ${w}⌉`, ...(hv ? [`هاي فولتج: تقريب لأقرب مضاعف ${f.hvPerString}`] : [])], result: `${panels} لوح` });
     }
   }
 
@@ -90,7 +90,10 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
     } else if (/mc4/i.test(r.key)) {
       rows.push({ title: "موصلات MC4", item: l.name, steps: [`الكمية = السترنجات × أطقم لكل سترنج`, `= ${strings} × ${f.mc4PerString}`], result: `${l.qty}` });
     } else if (r.category === "cables") {
-      rows.push({ title: "الكابل", item: l.name, steps: [`الكمية = السترنجات × أمتار لكل سترنج`, `= ${strings} × ${f.dcCablePerString}`], result: `${l.qty}` });
+      rows.push({ title: "كابل DC", item: l.name, steps: [`الكمية = السترنجات × أمتار لكل سترنج`, `= ${strings} × ${f.dcCablePerString}`], result: `${l.qty}` });
+    } else if (/^AC_CABLE_/.test(r.key)) {
+      const mm = (r.key.match(/_(\d+x\d+)$/i) ?? [])[1] ?? "";
+      rows.push({ title: "كابل AC (من الإنفرتر للوحة)", item: l.name, steps: [`الكمية = عدد الإنفرترات × أمتار لكل إنفرتر = ${invQty} × ${f.acCablePerInv}`, three !== false ? `تيار التصميم = واط الإنفرتر ÷ (√3 × 380) × 1.25` : `تيار التصميم = واط الإنفرتر ÷ 220 × 1.25`, `المقطع حسب قدرة الإنفرتر = ${mm.replace("x", "×")} مم`], result: `${l.qty} م` });
     } else if (r.category === "ac_panel" || r.category === "combiner_panels") {
       const kw = invLines.reduce((s, x) => s + Number((x.key.match(/_(\d+)K_/) ?? [])[1] ?? 0) * x.qty, 0);
       const amps = kw ? acBreakerAmps(kw * 1000, three !== false, f) : 0;
@@ -137,5 +140,18 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
       );
     }
   }
+  // Every other line gets its own row so each item in the quote shows how its quantity came about.
+  const shown = new Set(rows.map((r) => r.item).filter(Boolean));
+  lines.forEach((l, i) => {
+    if (shown.has(l.name)) return;
+    const r = cat[i], k = l.key, batQty = sum("batteries");
+    let title = "صنف", steps: string[];
+    if (/^RACK_/.test(k)) { title = "راك البطاريات"; steps = [`عدد الراكات = ⌈عدد البطاريات ÷ أقصى بطاريات للراك⌉`, `البطاريات = ${batQty}`, `حجم الراك حسب عدد البطاريات في كل راك`]; }
+    else if (/^KIT_/.test(k)) { title = "طقم توصيل البطاريات"; steps = [`الكمية = عدد الكنترولات (طقم لكل كنترول)`]; }
+    else if (/^CTRL_/.test(k)) { title = "كنترول البطاريات"; steps = [`الكمية = ⌈عدد البطاريات ÷ أقصى بطاريات للكنترول⌉`, `البطاريات = ${batQty}`]; }
+    else if (r?.category === "inverters") { title = "الإنفرتر"; steps = [`العدد المعتمد في العرض = ${l.qty}`]; }
+    else steps = [`الكمية المعتمدة في العرض = ${l.qty}${r?.unit ? ` ${r.unit}` : ""}`, `(صنف ثابت في المنظومة أو مضاف تلقائياً/يدوياً)`];
+    rows.push({ title, item: l.name, steps, result: `${l.qty}` });
+  });
   return rows;
 }

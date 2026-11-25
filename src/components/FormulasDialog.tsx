@@ -303,7 +303,7 @@ export function FormulasDialog({ pw, code, onClose }: { pw: string; code: string
         {!single && <Num label="مقسوم ثري فاز (√3×380)" value={fx.acThreeDiv} onChange={(v) => up({ acThreeDiv: v })} />}
         <Num label="معامل الأمان" value={fx.acSafety} onChange={(v) => up({ acSafety: v })} />
       </Eq>
-      <Eq n={++n + 1} title="صنف الكابل">
+      <Eq n={++n + 1} title="صنف كابل DC">
         <L><Ln l="أمتار كابل DC">عدد الاسترنقات<O c="×" />أمتار لكل استرنق</Ln></L>
         <Num label="أمتار كابل DC لكل استرنق" value={fx.dcCablePerString} onChange={(v) => up({ dcCablePerString: v })} />
       </Eq>
