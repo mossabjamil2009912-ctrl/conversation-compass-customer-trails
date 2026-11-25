@@ -4,7 +4,7 @@ import { F, maxPerString, stringLayout, dcBoxes, acBreakerAmps, hvAccessories, t
 import { kwpOf, pvUnits, proposedPanels } from "@/lib/sizing";
 
 export type DetailLine = { key: string; name: string; qty: number };
-export type DetailRow = { title: string; item?: string; steps: string[]; result: string; breaker?: { kind: "branch" | "main"; qty: number; amps: number }; storage?: { qty: number; unitKwh?: number; totalKwh?: number } };
+export type DetailRow = { title: string; item?: string | undefined; steps: string[]; result: string; breaker?: { kind: "branch" | "main"; qty: number; amps: number }; storage?: { qty: number; unitKwh?: number; totalKwh?: number } };
 const n = (x: number, d = 2) => String(Math.round(x * 10 ** d) / 10 ** d);
 
 export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { need?: number | null; nightPct?: number | null; loadKw?: number | null } = {}, f: Formulas = F): DetailRow[] {
