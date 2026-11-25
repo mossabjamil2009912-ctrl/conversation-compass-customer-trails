@@ -4,3 +4,4 @@
 - Inverter brand choice: `groupBySize`/`inverterOptions`/`inverterOptionsForLoad` in `sizing.ts` ↔ bot `ACTES_BRAND` + `ACTES_LOAD_OPTS` (szGroups, szLoad stored in pump_capacity, step `sz_brand_ask`) — peak load lists size+count options, then brand; change together.
 - Inverter panel capacity: `pvUsable` in `sizing.ts` (formulas `pvMax` per key × `pvSafety`; `pvUnits` drops one inverter while panels ≤ real pvMax) ↔ bot `szUnits`/`szF` — change together — no fixed DC/AC ratios; every inverter needs a `pvMax`.
 - Voltage choice (commercial): `hvPref` on `inverterOptions`/`inverterOptionsForLoad` + `volt` in QuoteBuilder ↔ bot step `sz_volt_ask` (`szVolt`, held on phase_type 'lv'/'hv' until szApply) — change together.
+- AC cable inverter→panel: `acCableKey`/`withAcCables` in `formulas.ts` ↔ bot `ACTES_AC_CABLE` (inside ACTES_EQUATIONS) — 4 m per inverter, items `AC_CABLE_*` (category ac_cables) — change together.

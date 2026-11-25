@@ -150,7 +150,36 @@ export function applyEquations<L extends EqLine>(lines: L[], items: EqItem[], ke
     };
     for (const [re, w] of ACC) add(re, w);
   }
-  return applyEquationsInner(lines, ok, keyOf, f, strings, invQty);
+  return withAcCables(applyEquationsInner(lines, ok, keyOf, f, strings, invQty), ok, keyOf);
+}
+
+// ===== AC cable inverter → panel (ported to the bot as ACTES_AC_CABLE) =====
+// Fixed 4 m per inverter; cross-section from the inverter size/phase (I = W/220 or W/658, × 1.25).
+export const AC_CABLE_M = 4;
+const AC_1P: [number, number][] = [[8, 10], [12, 16], [16, 25]];
+const AC_3P: [number, number][] = [[12, 6], [20, 10], [30, 16], [50, 35], [80, 70], [125, 120]];
+export function acCableKey(kw: number, three: boolean): string | null {
+  const row = (three ? AC_3P : AC_1P).find(([k]) => kw <= k);
+  return row ? `AC_CABLE_${three ? 4 : 3}x${row[1]}` : null;
+}
+function withAcCables<L extends EqLine>(lines: L[], ok: EqItem[], keyOf: (l: L) => string | null): L[] {
+  const find = (k: string) => ok.find((i) => i.key === k);
+  const base = lines.filter((l) => !/^AC_CABLE_/.test(l.key));
+  const need = new Map<string, number>();
+  for (const l of base) {
+    const r = find(l.key) ?? (keyOf(l) ? find(keyOf(l)!) : undefined);
+    if (r?.category !== "inverters") continue;
+    const kw = Number((r.key.match(/_(\d+(?:_\d+)?)K/i) ?? [])[1]?.replace("_", "."));
+    const three = /_3P|_HV/i.test(r.key);
+    const k = kw ? acCableKey(kw, three) : null;
+    if (k && find(k)) need.set(k, (need.get(k) ?? 0) + l.qty * AC_CABLE_M);
+  }
+  const out = [...base];
+  for (const [k, qty] of need) {
+    const r = find(k)!;
+    out.push({ ...base[0]!, key: r.key, name: r.name, unit: r.unit, price: Number(r.price ?? 0), qty, specs: specsOfItem(r), auto: false });
+  }
+  return out;
 }
 function applyEquationsInner<L extends EqLine>(lines: L[], ok: EqItem[], keyOf: (l: L) => string | null, f: Formulas, strings: number, invQty: number): L[] {
   const find = (k: string) => ok.find((i) => i.key === k);
