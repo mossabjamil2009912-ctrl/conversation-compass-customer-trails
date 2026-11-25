@@ -312,9 +312,9 @@ export function FormulasDialog({ pw, code, onClose }: { pw: string; code: string
           <Ln l="أمتار كابل AC">عدد الإنفرترات<O c="×" />أمتار لكل إنفرتر</Ln>
           {!hv && <Ln l="تيار سنجل فاز"><Fr n="واط الإنفرتر" d="220" /><O c="×" />1.25</Ln>}
           {!single && <Ln l="تيار ثري فاز"><Fr n="واط الإنفرتر" d={<R><V>√3</V><O c="×" /><V>380</V></R>} /><O c="×" />1.25</Ln>}
-          {!hv && <Nt>سنجل فاز: حتى 8 ك.و ← 3×10 · حتى 12 ← 3×16 · حتى 16 ← 3×25 مم</Nt>}
-          {!single && <Nt>ثري فاز: حتى 12 ك.و ← 4×6 · 20 ← 4×10 · 30 ← 4×16 · 50 ← 4×35 · 80 ← 4×70 · 125 ← 4×120 مم</Nt>}
         </L>
+        {!hv && <AcTable title="جدول المقاطع سنجل فاز (3×مم²)" rows={fx.acTable1P} onChange={(r) => up({ acTable1P: r })} />}
+        {!single && <AcTable title="جدول المقاطع ثري فاز (4×مم²)" rows={fx.acTable3P} onChange={(r) => up({ acTable3P: r })} />}
         <Num label="أمتار كابل AC لكل إنفرتر" value={fx.acCablePerInv} onChange={(v) => up({ acCablePerInv: v })} />
       </Eq>
       <Eq n={++n + 1} title="صنف كنشات MC4">
@@ -436,6 +436,25 @@ export function FormulasDialog({ pw, code, onClose }: { pw: string; code: string
           <button disabled={busy} onClick={() => { setF(structuredClone(DEFAULT_FORMULAS)); setMsg({ ok: true, t: "تمت استعادة القيم الافتراضية — اضغط حفظ لاعتمادها" }); }} className="rounded-lg border border-border px-3 py-2 text-xs">الافتراضي</button>
         </div>
       </div>
+    </div>
+  );
+}
+
+function AcTable({ title, rows, onChange }: { title: string; rows: [number, number][]; onChange: (r: [number, number][]) => void }) {
+  const set = (i: number, j: 0 | 1, v: number) => onChange(rows.map((r, k) => (k === i ? (j === 0 ? [v, r[1]] : [r[0], v]) : r)) as [number, number][]);
+  return (
+    <div className="mt-2 space-y-1 text-sm">
+      <div className="font-medium">{title}</div>
+      <div className="grid grid-cols-[1fr_1fr_auto] gap-1 text-xs text-muted-foreground"><span>حتى قدرة (ك.و)</span><span>المقطع (مم²)</span><span /></div>
+      {rows.map((r, i) => (
+        <div key={i} className="grid grid-cols-[1fr_1fr_auto] gap-1">
+          <input type="number" className="rounded border bg-background px-2 py-1" value={r[0]} onChange={(e) => set(i, 0, Number(e.target.value))} />
+          <input type="number" className="rounded border bg-background px-2 py-1" value={r[1]} onChange={(e) => set(i, 1, Number(e.target.value))} />
+          <button type="button" className="px-2 text-destructive" onClick={() => onChange(rows.filter((_, k) => k !== i))}>×</button>
+        </div>
+      ))}
+      <button type="button" className="text-xs text-primary" onClick={() => onChange([...rows, [rows.at(-1)?.[0] ?? 10, rows.at(-1)?.[1] ?? 10]])}>+ إضافة صف</button>
+      <div className="text-xs text-muted-foreground">يجب أن يوجد في الكتالوج صنف بنفس المقطع (مثلاً AC_CABLE_4x35).</div>
     </div>
   );
 }

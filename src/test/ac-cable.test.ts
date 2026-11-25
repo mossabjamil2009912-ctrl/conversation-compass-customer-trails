@@ -31,4 +31,7 @@ describe("AC cable metres per inverter is editable", () => {
     const o = applyEquations([L("PV", 100), L("INV_DEYE_50K_3P_HV", 2)], items, () => null, { ...DEFAULT_FORMULAS, acCablePerInv: 6 });
     expect(o.find((l) => l.key === "AC_CABLE_4x35")?.qty).toBe(12);
   });
+  it("uses edited section table", () => {
+    expect(acCableKey(50, true, { acTable1P: [], acTable3P: [[60, 50]] })).toBe("AC_CABLE_4x50");
+  });
 });
