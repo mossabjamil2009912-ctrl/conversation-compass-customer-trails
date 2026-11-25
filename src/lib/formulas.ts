@@ -56,7 +56,7 @@ export const comKey = (kw: number, three: boolean, panels: number) => `${kw}-${t
 export const DEFAULT_FORMULAS: Formulas = {
   days: 26, sun: 5, dod: 0.85, night: { 30: 30, 50: 50, 70: 70 },
   resRanges: [[1.2], [2.5], [2.5], [4], [4], [5, 7.5], [13], [21], [31.7], [35.6], [55.4], [63.4], [71.3], [83.2], [106.9]],
-  dcMaxLines: 10, dcStep: 2, acSingleV: 220, acThreeDiv: 658, acSafety: 1.25, cableM: 1, dcCablePerString: 80, acCablePerInv: 4, acTable1P: [[8, 10], [12, 16], [16, 25]], acTable3P: [[12, 6], [20, 10], [30, 16], [50, 35], [80, 70], [125, 120]], mc4PerString: 1,
+  dcMaxLines: 10, dcStep: 2, acSingleV: 220, acThreeDiv: 658, acSafety: 1.25, cableM: 1, dcCablePerString: 80, acCablePerInv: 4, acTable1P: [[8, 10], [16, 25]], acTable3P: [[20, 10], [30, 16], [50, 35], [80, 70], [125, 120]], mc4PerString: 1,
   panelVoc: 48.5, coldFactor: 1.1, vmaxSingle: 500, vmaxThree: 800,
   vmaxHV: 1000, hvPerString: 17, hvMinBat: 4, hvBatPerBcu: 15, ebcOver: 7,
   panelW: 720, pvSafety: 0.9, pvMax: { INV_DEYE_8K_1P: 12.8, INV_DEYE_12K_1P: 19.2, INV_DEYE_12K_3P: 15.6, INV_DEYE_16K_1P: 25.6, INV_DEYE_16K_3P: 24, INV_DEYE_20K_3P: 30, INV_DEYE_30K_3P_HV: 39, INV_DEYE_50K_3P_HV: 65, INV_DEYE_80K_3P_HV: 128, INV_DEYE_125K_3P_HV: 200, INV_SOLIS_30K_3P_HV: 60, INV_SOLIS_50K_3P_HV: 96, INV_SOLIS_80K_3P_HV: 160, INV_SOLIS_125K_3P_HV: 250 }, lvMaxKw: 25, maxInverters: 5, batKwh: 16, batTol: 0, cabKwh: 112, m1Kwh: 4.74, m5Kwh: 15.68, m1MaxKwh: 109.02, m1MinBat: 6, m1RackSmall: 13, m1MaxBat: 23, m5MinBat: 7, m5RackSmall: 11, m5RackMedium: 16, m5MaxBat: 20, m1dKwh: 18.09, m1dMinBat: 6, m1dMaxBat: 15, reefKwh: 7.5, reefMinBat: 2, reefMaxBat: 10, cabTol: 5, mode: "eq", comRanges: {}, presetItems: {},
@@ -161,8 +161,8 @@ export function applyEquations<L extends EqLine>(lines: L[], items: EqItem[], ke
 // ===== AC cable inverter → panel (ported to the bot as ACTES_AC_CABLE) =====
 // Fixed 4 m per inverter; cross-section from the inverter size/phase (I = W/220 or W/658, × 1.25).
 export const AC_CABLE_M = 4;
-const AC_1P: [number, number][] = [[8, 10], [12, 16], [16, 25]];
-const AC_3P: [number, number][] = [[12, 6], [20, 10], [30, 16], [50, 35], [80, 70], [125, 120]];
+const AC_1P: [number, number][] = [[8, 10], [16, 25]];
+const AC_3P: [number, number][] = [[20, 10], [30, 16], [50, 35], [80, 70], [125, 120]];
 export function acCableKey(kw: number, three: boolean, f?: Pick<Formulas, "acTable1P" | "acTable3P">): string | null {
   const row = (three ? f?.acTable3P ?? AC_3P : f?.acTable1P ?? AC_1P).find(([k]) => kw <= k);
   return row ? `AC_CABLE_${three ? 4 : 3}x${row[1]}` : null;
