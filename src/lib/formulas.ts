@@ -164,6 +164,7 @@ export const AC_CABLE_M = 4;
 const AC_1P: [number, number][] = [[8, 10], [16, 25]];
 const AC_3P: [number, number][] = [[20, 10], [30, 16], [50, 35], [80, 70], [125, 120]];
 export function acCableKey(kw: number, three: boolean, f?: Pick<Formulas, "acTable1P" | "acTable3P">): string | null {
+  if (kw === 12) return null; // 12 kW inverters take no AC cable
   const row = (three ? f?.acTable3P ?? AC_3P : f?.acTable1P ?? AC_1P).find(([k]) => kw <= k);
   return row ? `AC_CABLE_${three ? 4 : 3}x${row[1]}` : null;
 }

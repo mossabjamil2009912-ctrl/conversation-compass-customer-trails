@@ -7,6 +7,8 @@ describe("AC cable inverter → panel", () => {
     expect(acCableKey(16, false)).toBe("AC_CABLE_3x25");
     expect(acCableKey(20, true)).toBe("AC_CABLE_4x10");
     expect(acCableKey(125, true)).toBe("AC_CABLE_4x120");
+    expect(acCableKey(12, false)).toBeNull();
+    expect(acCableKey(12, true)).toBeNull();
   });
   it("adds 4 m per inverter", () => {
     const items = [
