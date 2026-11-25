@@ -30,7 +30,12 @@ export const pvUsable = (s: Pick<InvSpec, "key" | "kw">, f: Formulas = F) => {
 export const ratioOf = (s: Pick<InvSpec, "key" | "kw">, f: Formulas = F) => pvUsable(s, f) / s.kw;
 // Panel-side count: target pvSafety, but one fewer inverter is enough while panels stay within the real datasheet max (pvMax).
 export const pvUnits = (kwp: number, pvReal: number, safety: number) => { const n = Math.ceil(kwp / (pvReal * safety) - 1e-9); return n > 1 && kwp <= (n - 1) * pvReal + 1e-9 ? n - 1 : n; };
-export const unitsFor = (s: InvSpec, need: number, loadKw = 0, f: Formulas = F) => Math.max(1, Math.ceil(loadKw / s.kw - 1e-9), pvUnits(kwpOf(need, f), f.pvMax?.[s.key] || s.kw, f.pvSafety));
+// Panels are counted BEFORE the inverters. HV: total rounded to the nearest multiple of hvPerString.
+export const rawPanels = (need: number, f: Formulas = F) => Math.max(1, Math.ceil((kwpOf(need, f) * 1000) / f.panelW - 1e-9));
+export const proposedPanels = (need: number, hv: boolean, f: Formulas = F) => { const raw = rawPanels(need, f); return hv ? Math.max(1, Math.round(raw / f.hvPerString)) * f.hvPerString : raw; };
+// "القدرة المقترحة": kWp of the actual panel count — inverters are sized on this, not on the raw need.
+export const proposedKwp = (need: number, hv: boolean, f: Formulas = F) => (proposedPanels(need, hv, f) * f.panelW) / 1000;
+export const unitsFor = (s: InvSpec, need: number, loadKw = 0, f: Formulas = F) => Math.max(1, Math.ceil(loadKw / s.kw - 1e-9), pvUnits(proposedKwp(need, s.hv, f), f.pvMax?.[s.key] || s.kw, f.pvSafety));
 // Low Voltage while the AC power needed stays within lvMaxKw; otherwise High Voltage. Never mixed.
 // AC power for the LV/HV switch uses the largest LV three-phase inverter's real input ratio.
 export const lvRatio = (f: Formulas = F) => { const k = Object.keys(f.pvMax).filter((x) => /_3P$/.test(x)).sort((a, b) => Number(b.match(/_(\d+)K_/)?.[1]) - Number(a.match(/_(\d+)K_/)?.[1]))[0]; const kw = Number(k?.match(/_(\d+)K_/)?.[1]); return k && kw ? (f.pvMax[k]! * f.pvSafety) / kw : f.pvSafety; };
@@ -65,9 +70,9 @@ export function inverterOptionsForLoad(items: EqItem[], need: number, loadKw: nu
 }
 // Keep the required panel count; reduce panels per string to obtain equal strings.
 export function panelsFor(need: number, inv: InvPick, f: Formulas = F) {
-  const raw = Math.max(1, Math.ceil((kwpOf(need, f) * 1000) / f.panelW - 1e-9));
-  // HV: fixed hvPerString panels per string; total rounds (up or down) to the nearest multiple, ≥ 1 string per inverter.
-  if (inv.hv) { const per = f.hvPerString, strings = Math.max(Math.ceil(inv.units), Math.round(raw / per)); return { panels: strings * per, strings }; }
+  const raw = rawPanels(need, f);
+  // HV: fixed hvPerString panels per string; total = proposedPanels (nearest multiple), ≥ 1 string per inverter.
+  if (inv.hv) { const per = f.hvPerString, strings = Math.max(Math.ceil(inv.units), proposedPanels(need, true, f) / per); return { panels: strings * per, strings }; }
   const strings = stringCount(raw, inv.hv ? "hv" : inv.three, inv.units, f);
   return { panels: raw, strings };
 }

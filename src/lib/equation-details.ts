@@ -1,7 +1,7 @@
 // Explains, with the live values from the "المعادلات" screen, how each equation-driven line was computed.
 // Uses the same functions as applyEquations / sizing, so the shown numbers always match the quote.
 import { F, maxPerString, stringLayout, dcBoxes, acBreakerAmps, hvAccessories, type Formulas, type EqItem, type Phase } from "@/lib/formulas";
-import { kwpOf, pvUnits } from "@/lib/sizing";
+import { kwpOf, pvUnits, proposedPanels } from "@/lib/sizing";
 
 export type DetailLine = { key: string; name: string; qty: number };
 export type DetailRow = { title: string; item?: string; steps: string[]; result: string; breaker?: { kind: "branch" | "main"; qty: number; amps: number }; storage?: { qty: number; unitKwh?: number; totalKwh?: number } };
@@ -20,8 +20,10 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
   const need = opts.need ?? null;
 
   if (need && need > 0) {
-    const kwp = kwpOf(need, f);
-    rows.push({ title: "قدرة الألواح المطلوبة", steps: [`kWp = الاستهلاك اليومي ÷ ساعات الشمس`, `= ${n(need)} ÷ ${f.sun}`], result: `${n(kwp)} kWp` });
+    const kwpNeed = kwpOf(need, f);
+    rows.push({ title: "قدرة الألواح المطلوبة", steps: [`kWp = الاستهلاك اليومي ÷ ساعات الشمس`, `= ${n(need)} ÷ ${f.sun}`], result: `${n(kwpNeed)} kWp` });
+    const pp = panels || proposedPanels(need, hv, f), kwp = (pp * f.panelW) / 1000;
+    rows.push({ title: "القدرة المقترحة", steps: [`عدد الألواح الفعلي × قدرة اللوح`, `= ${pp} × ${f.panelW} ÷ 1000`, `(الإنفرترات تُحسب على هذه القدرة)`], result: `${n(kwp)} kWp` });
     if (invLines[0]) {
       const kw = Number((invLines[0].key.match(/_(\d+)K_/) ?? [])[1] ?? 0);
       const pm = f.pvMax?.[invLines[0].key], use = (pm || kw) * f.pvSafety;
@@ -37,7 +39,7 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
     }
     if (panels) {
       const w = (Number((lines.find((_, i) => cat[i]?.category === "panels")?.name.match(/(\d{3})\s*W?/i) ?? [])[1]) || f.panelW);
-      rows.push({ title: "عدد الألواح", steps: [`الألواح = ⌈kWp × 1000 ÷ قدرة اللوح⌉`, `= ⌈${n(kwp)} × 1000 ÷ ${w}⌉`], result: `${panels} لوح` });
+      rows.push({ title: "عدد الألواح", steps: [`الألواح = ⌈kWp × 1000 ÷ قدرة اللوح⌉`, `= ⌈${n(kwpNeed)} × 1000 ÷ ${w}⌉`, ...(hv ? [`هاي فولتج: تقريب لأقرب مضاعف ${f.hvPerString}`] : [])], result: `${panels} لوح` });
     }
   }
 
