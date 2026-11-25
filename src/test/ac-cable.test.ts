@@ -19,3 +19,16 @@ describe("AC cable inverter → panel", () => {
     expect(o.find((l) => l.key === "AC_CABLE_4x35")?.qty).toBe(8);
   });
 });
+
+describe("AC cable metres per inverter is editable", () => {
+  it("uses acCablePerInv", () => {
+    const items = [
+      { key: "PV", name: "p", unit: null, price: 1, category: "panels" },
+      { key: "INV_DEYE_50K_3P_HV", name: "i", unit: null, price: 1, category: "inverters" },
+      { key: "AC_CABLE_4x35", name: "c", unit: "م", price: 9, category: "ac_cables" },
+    ];
+    const L = (key: string, qty: number) => ({ key, name: key, unit: null, price: 1, qty, specs: [] });
+    const o = applyEquations([L("PV", 100), L("INV_DEYE_50K_3P_HV", 2)], items, () => null, { ...DEFAULT_FORMULAS, acCablePerInv: 6 });
+    expect(o.find((l) => l.key === "AC_CABLE_4x35")?.qty).toBe(12);
+  });
+});
