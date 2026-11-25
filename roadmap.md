@@ -38,3 +38,11 @@
 - [x] Connect GitHub API in the new workspace
 - [x] Connect n8n in the new workspace
 - [x] Brand choice (Deye/Solis) after inverter size (app + bot)
+
+## Import into new project (Nov 25)
+- [x] Import code from GitHub repo conversation-compass-1d5f54f3
+- [x] Recreate database tables + import Nov 25 backup (all row counts match) + upload 141 stored files
+- [x] Enter dashboard password, bot secret, flow PIN
+- [ ] Reconnect GitHub API and n8n connectors (blocked: user must connect in this project)
+- [ ] Point n8n bot at this project's published address (blocked: publish + user decision)
+- [ ] Rebuild catalog search pages (not in backup; regenerate from catalog admin)
