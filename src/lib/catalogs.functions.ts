@@ -95,6 +95,41 @@ export const saveCatalog = createServerFn({ method: "POST" })
   });
 
 /** Builds the short spec sheet the assistant reads for one catalog (one AI call). */
+export const replaceCatalogDocument = createServerFn({ method: "POST" })
+  .inputValidator((d) => z.object({
+    pw: z.string(), id: z.string().uuid(),
+    file_path: z.string().regex(/^files\/[a-f0-9-]+-\d{8}\.pdf$/),
+    cover_path: z.string().regex(/^covers\/[a-f0-9-]+-\d{8}\.jpg$/),
+    language: z.enum(["ar", "en"]), page_count: z.number().int().min(1).max(2000),
+    pages: z.array(z.object({ page: z.number().int().min(1), content: z.string().max(100000) })).min(1).max(2000),
+  }).parse(d))
+  .handler(async ({ data }) => {
+    check(data.pw);
+    if (data.pages.length !== data.page_count) throw new Error("عدد صفحات الكتالوج غير مطابق");
+    const { supabaseAdmin: sb } = await import("@/lib/db.server");
+    const { data: existing, error: readError } = await sb.from("catalogs").select("id").eq("id", data.id).maybeSingle();
+    if (readError) throw new Error(readError.message);
+    if (!existing) throw new Error("الكتالوج غير موجود");
+    const rows: { catalog_id: string; page: number; content: string }[] = [];
+    for (const p of data.pages) {
+      const text = p.content.replace(/\s+/g, " ").replace(/\u0000/g, "").trim();
+      for (let i = 0; i < text.length; i += 1200) rows.push({ catalog_id: data.id, page: p.page, content: text.slice(Math.max(0, i - 150), i + 1200) });
+    }
+    if (!rows.length) throw new Error("الكتالوج لا يحتوي نصاً قابلاً للبحث");
+    const { error: deleteError } = await sb.from("catalog_chunks").delete().eq("catalog_id", data.id);
+    if (deleteError) throw new Error(deleteError.message);
+    for (let i = 0; i < rows.length; i += 300) {
+      const { error } = await sb.from("catalog_chunks").insert(rows.slice(i, i + 300));
+      if (error) throw new Error(error.message);
+    }
+    const { error } = await sb.from("catalogs").update({ file_path: data.file_path, cover_path: data.cover_path, language: data.language, page_count: data.page_count }).eq("id", data.id);
+    if (error) throw new Error(error.message);
+    const { buildProfile } = await import("@/lib/catalog-assistant.server");
+    await buildProfile(data.id);
+    return { ok: true, chunks: rows.length };
+  });
+
+/** Builds the short spec sheet the assistant reads for one catalog (one AI call). */
 export const buildCatalogProfile = createServerFn({ method: "POST" })
   .inputValidator((d) => z.object({ pw: z.string(), id: z.string().uuid() }).parse(d))
   .handler(async ({ data }) => {

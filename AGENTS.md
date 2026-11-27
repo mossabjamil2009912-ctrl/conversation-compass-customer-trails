@@ -63,3 +63,5 @@ use the editor.
 - `orders_legacy`: unused old orders table, kept for its rows.
 - `formulas.presetItems` (title → [key, qty]) overrides preset items in `loadPreset` — one stored edit, originals in code.
 - HV storage choice: `src/lib/storage.ts` ↔ bot `ACTES_STORAGE_*` — change together.
+- Replace catalog PDFs through password-checked `replaceCatalogDocument`, with versioned storage paths and rebuilt chunks/profiles; device PDF caches compare object paths so updates replace stale offline copies.
+- Include catalog_chunks in source backups/imports after catalogs, excluding generated fts, so restored PDF search retains the current document text.

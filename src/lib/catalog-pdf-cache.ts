@@ -8,12 +8,15 @@ export async function loadCatalogPdf(id: string, remoteUrl: string | null): Prom
   try {
     const cache = await caches.open(CACHE);
     const hit = await cache.match(keyOf(id));
-    if (hit) return await hit.blob();
+    // Signed tokens rotate; the object path changes only when the PDF is replaced.
+    const source = remoteUrl ? new URL(remoteUrl, window.location.origin).pathname : null;
+    if (hit && (!source || hit.headers.get("X-Catalog-Source") === source)) return await hit.blob();
     if (!remoteUrl) return null;
-    const res = await fetch(remoteUrl);
-    if (!res.ok) return null;
+    let res: Response;
+    try { res = await fetch(remoteUrl); } catch { return hit ? await hit.blob() : null; }
+    if (!res.ok) return hit ? await hit.blob() : null;
     const blob = await res.blob();
-    await cache.put(keyOf(id), new Response(blob, { headers: { "Content-Type": "application/pdf" } }));
+    await cache.put(keyOf(id), new Response(blob, { headers: { "Content-Type": "application/pdf", "X-Catalog-Source": source ?? "" } }));
     return blob;
   } catch {
     return remoteUrl ? fetchBlob(remoteUrl) : null;
