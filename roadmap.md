@@ -1,4 +1,5 @@
 # Roadmap
+- [ ] Audit official Hithium/HeroEE model-matching datasheets; refresh verified specifications and calculation values in app/bot, catalog search and backups.
 - [x] Connect GitHub API in the new workspace (Nov 28) and verify repository access.
 - [x] Connect n8n in the new workspace (Nov 28) and verify workflow access.
 - [x] Match confirmed inverter specifications and sizing limits to current Deye/Solis PDFs; synchronized app/bot defaults and saved formulas, refreshed backups, 209 tests passed and signed-in Deye 50 quote verified.
