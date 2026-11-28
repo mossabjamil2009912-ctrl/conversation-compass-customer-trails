@@ -1,4 +1,6 @@
 # Roadmap
+- [ ] Connect GitHub API in the new workspace (Nov 28) and verify repository access.
+- [ ] Connect n8n in the new workspace (Nov 28) and verify workflow access.
 - [ ] Match inverter specifications and sizing limits to current Deye/Solis PDFs, synchronize app/bot defaults and saved formulas, test and refresh backups.
 - [x] Refresh matching Solis 6/8/20/80/125 datasheets in bot/platform, rebuild search/profiles and export backups; preserve 12/30/50 model-specific files.
 - [x] Refresh Deye: five matching series, eight bot PDFs and ten platform records; regenerated chunks/profiles, saved catalog snapshots and verified all URLs plus seven tests.
