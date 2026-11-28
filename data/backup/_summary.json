@@ -1,5 +1,5 @@
 {
- "exported_at": "2026-11-28T01:11:33.331Z",
+ "exported_at": "2026-11-28T01:33:51.668Z",
  "rows": {
   "app_settings": 4,
   "bot_texts": 26,
@@ -7,7 +7,7 @@
   "catalog_items": 142,
   "catalog_categories": 7,
   "catalogs": 64,
-  "catalog_chunks": 63,
+  "catalog_chunks": 65,
   "catalog_profiles": 64,
   "preset_reports": 0,
   "customers": 77,

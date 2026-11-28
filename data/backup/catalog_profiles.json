@@ -185,26 +185,6 @@
   "updated_at": "2026-11-20T22:42:03.727849+00:00"
  },
  {
-  "catalog_id": "d1528d70-22b1-48a9-a908-c6bf3636be6f",
-  "summary_ar": "هيرو إي إي MaxPower 16 بطارية LiFePO4 بجهد 51.2 فولت وسعة 16.0768 كيلوواط ساعة لتخزين الطاقة المنزلية، وتعتمد على خلايا HiTHIUM. تدعم تخزين الطاقة الشمسية وتغذية الأحمال الاحتياطية عبر عاكس خارجي، مع إمكانية توصيل حتى 16 بطارية على التوازي بسعة إجمالية معلنة تبلغ 256 كيلوواط ساعة.",
-  "summary_en": "HeroEE MaxPower 16 is a 16.0768 kWh, 51.2 V LiFePO4 battery for residential energy storage, using HiTHIUM cells. It supports solar energy storage and backup-load applications with an external inverter, and expansion to up to 16 batteries in parallel (256 kWh stated).",
-  "specs": {
-   "specs": [
-    {
-     "model": "HeroEE MaxPower 16",
-     "key_specs": "LiFePO4; nominal energy 16.0768 kWh (16076.8 Wh); cell capacity 314 Ah; rated voltage 51.2 VDC; charge/discharge voltage 43.2–58.4 VDC; recommended charge/discharge current 100 A, maximum 200 A; DOD 90%; 11000 cycles at 25°C, 100% DOD, 0.5P, 70% SOH; dimensions L520 × W240 × H781.2 mm; net weight 110 kg; IP30; charging 0–40°C, discharging −20–40°C; storage −20–60°C; humidity 10–90%; up to 16 batteries in parallel / 256 kWh stated; LCD touchscreen; CAN/RS485/RS232; CE, CB, UN38.3, IEC 62619. Power rating, usable energy, MPPT count, maximum PV input, efficiency and warranty not stated."
-    }
-   ],
-   "models": [
-    "HeroEE MaxPower 16"
-   ],
-   "summary_ar": "هيرو إي إي MaxPower 16 بطارية LiFePO4 بجهد 51.2 فولت وسعة 16.0768 كيلوواط ساعة لتخزين الطاقة المنزلية، وتعتمد على خلايا HiTHIUM. تدعم تخزين الطاقة الشمسية وتغذية الأحمال الاحتياطية عبر عاكس خارجي، مع إمكانية توصيل حتى 16 بطارية على التوازي بسعة إجمالية معلنة تبلغ 256 كيلوواط ساعة.",
-   "summary_en": "HeroEE MaxPower 16 is a 16.0768 kWh, 51.2 V LiFePO4 battery for residential energy storage, using HiTHIUM cells. It supports solar energy storage and backup-load applications with an external inverter, and expansion to up to 16 batteries in parallel (256 kWh stated).",
-   "product_type": "LiFePO4 battery / Residential ESS"
-  },
-  "updated_at": "2026-11-20T22:42:10.247019+00:00"
- },
- {
   "catalog_id": "5eda0ca7-6c02-4172-9882-6e4e21a8a13b",
   "summary_ar": "بايلونتك PowerCube-M5A-180 هو نظام معياري لتخزين الطاقة عالي الجهد يعتمد على بطاريات فوسفات الحديد والليثيوم، مع تغذية خارجية لإدارة البطاريات والمراوح. يوفر طاقة موثوقة للمعدات والأنظمة، ويناسب التطبيقات التي تتطلب قدرة عالية ومساحة تركيب محدودة وأحمال وزن مقيدة وعمر دورات طويل.",
   "summary_en": "Pylontech PowerCube-M5A-180 is a modular high-voltage lithium iron phosphate energy storage system with external power supplies for battery management and fans. It provides reliable power for equipment and systems, particularly applications requiring high power, limited installation space, restricted load-bearing capacity and long cycle life.",
@@ -308,6 +288,26 @@
    "product_type": "hybrid inverter"
   },
   "updated_at": "2026-11-20T22:43:14.090216+00:00"
+ },
+ {
+  "catalog_id": "d1528d70-22b1-48a9-a908-c6bf3636be6f",
+  "summary_ar": "HeroEE 16 بطارية LiFePO4 منخفضة الجهد لتخزين الطاقة المنزلية بخلايا HiTHIUM، بسعة 16.0768 كيلوواط ساعة وجهد 51.2 فولت وسعة 314 أمبير ساعة. تدعم توصيل حتى 16 بطارية بالتوازي، بسعة توسعة مذكورة تبلغ 256 كيلوواط ساعة. تتضمن شاشة لمس LCD ومنافذ اتصال CAN/RS485/RS232 وحمايات متعددة للبطارية. يبلغ عمرها الدوري المعلن 11000 دورة وفق شروط الاختبار المحددة.",
+  "summary_en": "HeroEE 16 is a residential LiFePO4 battery powered by HiTHIUM cells, with 16.0768 kWh capacity at 51.2 V and 314 Ah. It supports up to 16 batteries in parallel, with expansion stated as 256 kWh. Features include an LCD touchscreen, CAN/RS485/RS232 communication and multiple battery protections. Rated cycle life is 11,000 cycles under the specified test conditions.",
+  "specs": {
+   "specs": [
+    {
+     "model": "HeroEE 16",
+     "key_specs": "LiFePO4; capacity: 16.0768 kWh (16076.8 Wh); rated voltage: 51.2 VDC; cell capacity: 314 Ah; charge/discharge voltage: 43.2–58.4 VDC; recommended/max charge-discharge current: 100/200 A; DOD: 90%; cycle life: 11,000 at 25°C, 100% DOD, 0.5P, 70% SOH; dimensions (L×W×H): 540.6×240×781.2 mm; net weight: 110 kg; IP30; parallel expansion: up to 16 batteries, stated 256 kWh."
+    }
+   ],
+   "models": [
+    "HeroEE 16"
+   ],
+   "summary_ar": "HeroEE 16 بطارية LiFePO4 منخفضة الجهد لتخزين الطاقة المنزلية بخلايا HiTHIUM، بسعة 16.0768 كيلوواط ساعة وجهد 51.2 فولت وسعة 314 أمبير ساعة. تدعم توصيل حتى 16 بطارية بالتوازي، بسعة توسعة مذكورة تبلغ 256 كيلوواط ساعة. تتضمن شاشة لمس LCD ومنافذ اتصال CAN/RS485/RS232 وحمايات متعددة للبطارية. يبلغ عمرها الدوري المعلن 11000 دورة وفق شروط الاختبار المحددة.",
+   "summary_en": "HeroEE 16 is a residential LiFePO4 battery powered by HiTHIUM cells, with 16.0768 kWh capacity at 51.2 V and 314 Ah. It supports up to 16 batteries in parallel, with expansion stated as 256 kWh. Features include an LCD touchscreen, CAN/RS485/RS232 communication and multiple battery protections. Rated cycle life is 11,000 cycles under the specified test conditions.",
+   "product_type": "Residential low-voltage LiFePO4 energy storage battery"
+  },
+  "updated_at": "2026-11-28T01:30:40.902+00:00"
  },
  {
   "catalog_id": "d08b733e-22a8-4fa6-8315-b60ec81b7cf0",
