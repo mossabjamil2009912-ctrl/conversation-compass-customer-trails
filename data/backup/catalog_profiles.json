@@ -750,46 +750,6 @@
   "updated_at": "2026-11-27T07:11:50.35+00:00"
  },
  {
-  "catalog_id": "bd598645-5c2f-4467-b40c-26480a774bf7",
-  "summary_ar": "سلسلة سوليس Solarator S6-EH3P(75-125)K10-NV-YD-H هي محولات هجينة ثلاثية الطور عالية الجهد بقدرات من 75 إلى 125 كيلوواط لتطبيقات تخزين الطاقة الكبيرة. تدعم الربط بالتيار المستمر والمتردد وتكامل الطاقة الشمسية والمولدات، مع التحويل إلى التغذية الاحتياطية خلال أقل من 10 مللي ثانية والتشغيل المتوازي حتى 1.25 ميغاواط.",
-  "summary_en": "Solis Solarator S6-EH3P(75-125)K10-NV-YD-H is a three-phase, high-voltage hybrid inverter series rated from 75 to 125 kW for large energy-storage applications. It supports DC and AC coupling, PV and generator integration, backup switching in less than 10 ms, and parallel operation up to 1.25 MW.",
-  "specs": {
-   "specs": [
-    {
-     "model": "75K",
-     "key_specs": "Rated grid/backup power: 75 kW; max PV array/usable input: 150 kW; PV voltage: 1000 V max, 600 V rated, MPPT 150–950 V; 10 MPPTs / 20 strings; Li-ion battery: 300–950 V, 2 ports, charge/discharge 100 A × 2; AC: 220/380 V or 230/400 V, three-phase, 50/60 Hz; max efficiency: 97.5%, EU: 96.9%, battery-to-AC: 97.0%; backup switching: <10 ms; dimensions: 1174 × 814 × 400 mm; weight: 170 kg; IP66."
-    },
-    {
-     "model": "80K",
-     "key_specs": "Rated grid/backup power: 80 kW; max PV array/usable input: 160 kW; PV voltage: 1000 V max, 600 V rated, MPPT 150–950 V; 10 MPPTs / 20 strings; Li-ion battery: 300–950 V, 2 ports, charge/discharge 100 A × 2; AC: 220/380 V or 230/400 V, three-phase, 50/60 Hz; max efficiency: 97.5%, EU: 96.9%, battery-to-AC: 97.0%; backup switching: <10 ms; dimensions: 1174 × 814 × 400 mm; weight: 170 kg; IP66."
-    },
-    {
-     "model": "99.9K",
-     "key_specs": "Rated grid/backup power: 99.9 kW; max PV array/usable input: 200 kW; PV voltage: 1000 V max, 600 V rated, MPPT 150–950 V; 10 MPPTs / 20 strings; Li-ion battery: 300–950 V, 2 ports, charge/discharge 100 A × 2; AC: 220/380 V or 230/400 V, three-phase, 50/60 Hz; max efficiency: 97.5%, EU: 97.1%, battery-to-AC: 97.0%; backup switching: <10 ms; dimensions: 1174 × 814 × 400 mm; weight: 170 kg; IP66."
-    },
-    {
-     "model": "100K",
-     "key_specs": "Rated grid/backup power: 100 kW; max PV array/usable input: 200 kW; PV voltage: 1000 V max, 600 V rated, MPPT 150–950 V; 10 MPPTs / 20 strings; Li-ion battery: 300–950 V, 2 ports, charge/discharge 100 A × 2; AC: 220/380 V or 230/400 V, three-phase, 50/60 Hz; max efficiency: 97.5%, EU: 97.1%, battery-to-AC: 97.0%; backup switching: <10 ms; dimensions: 1174 × 814 × 400 mm; weight: 170 kg; IP66."
-    },
-    {
-     "model": "125K",
-     "key_specs": "Rated grid/backup power: 125 kW; max PV array/usable input: 250 kW; PV voltage: 1000 V max, 600 V rated, MPPT 150–950 V; 10 MPPTs / 20 strings; Li-ion battery: 300–950 V, 2 ports, charge/discharge 100 A × 2; AC: 220/380 V or 230/400 V, three-phase, 50/60 Hz; max efficiency: 97.5%, EU: 97.2%, battery-to-AC: 97.0%; backup switching: <10 ms; dimensions: 1174 × 814 × 400 mm; weight: 170 kg; IP66."
-    }
-   ],
-   "models": [
-    "75K",
-    "80K",
-    "99.9K",
-    "100K",
-    "125K"
-   ],
-   "summary_ar": "سلسلة سوليس Solarator S6-EH3P(75-125)K10-NV-YD-H هي محولات هجينة ثلاثية الطور عالية الجهد بقدرات من 75 إلى 125 كيلوواط لتطبيقات تخزين الطاقة الكبيرة. تدعم الربط بالتيار المستمر والمتردد وتكامل الطاقة الشمسية والمولدات، مع التحويل إلى التغذية الاحتياطية خلال أقل من 10 مللي ثانية والتشغيل المتوازي حتى 1.25 ميغاواط.",
-   "summary_en": "Solis Solarator S6-EH3P(75-125)K10-NV-YD-H is a three-phase, high-voltage hybrid inverter series rated from 75 to 125 kW for large energy-storage applications. It supports DC and AC coupling, PV and generator integration, backup switching in less than 10 ms, and parallel operation up to 1.25 MW.",
-   "product_type": "hybrid inverter"
-  },
-  "updated_at": "2026-11-20T22:43:26.32091+00:00"
- },
- {
   "catalog_id": "9d7561de-6eb3-48b2-9840-a1f2784f9289",
   "summary_ar": "هيرو إي NeoPower 4 G2 بطارية ذكية من فوسفات حديد الليثيوم لتخزين الطاقة، بجهد 12.8 فولت وسعة طاقة 4.0192 كيلوواط ساعي. تتميز بعمر تشغيلي يصل إلى 11000 دورة ودرجة حماية IP65.",
   "summary_en": "The HeroEE NeoPower 4 G2 is a smart LiFePO4 battery for energy storage, rated at 12.8 V and 4.0192 kWh. It offers a service life of up to 11,000 cycles and an IP65 protection rating.",
@@ -1200,31 +1160,6 @@
   "updated_at": "2026-11-20T22:44:14.734229+00:00"
  },
  {
-  "catalog_id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
-  "summary_ar": "سلسلة محولات سوليس الهجينة ثلاثية الطور بقدرات تتراوح من 75 إلى 125 كيلوواط. مصممة لأنظمة الطاقة الشمسية مع دعم تخزين البطاريات عالية الجهد والتبديل السريع إلى الطاقة الاحتياطية.",
-  "summary_en": "Solis three-phase hybrid inverter series with power ratings from 75 to 125 kW. Designed for solar power systems with high-voltage battery storage support and fast switching to backup power.",
-  "specs": {
-   "specs": [
-    {
-     "model": "S6-EH3P(75-125)K",
-     "key_specs": "Series power range: 75–125 kW; three-phase; high-voltage battery storage support; fast backup power switching."
-    },
-    {
-     "model": "S6-EH3P(75-125)K10-NV-YD-H",
-     "key_specs": "Series power range: 75–125 kW; three-phase; high-voltage battery storage support; fast backup power switching."
-    }
-   ],
-   "models": [
-    "S6-EH3P(75-125)K",
-    "S6-EH3P(75-125)K10-NV-YD-H"
-   ],
-   "summary_ar": "سلسلة محولات سوليس الهجينة ثلاثية الطور بقدرات تتراوح من 75 إلى 125 كيلوواط. مصممة لأنظمة الطاقة الشمسية مع دعم تخزين البطاريات عالية الجهد والتبديل السريع إلى الطاقة الاحتياطية.",
-   "summary_en": "Solis three-phase hybrid inverter series with power ratings from 75 to 125 kW. Designed for solar power systems with high-voltage battery storage support and fast switching to backup power.",
-   "product_type": "hybrid inverter"
-  },
-  "updated_at": "2026-11-20T22:44:16.492379+00:00"
- },
- {
   "catalog_id": "37255ed8-4432-43d1-9464-6c3a07b25fb3",
   "summary_ar": "محولات سوليس من سلسلة Solarator هجينة ثلاثية الأطوار وعالية الجهد لتوليد الطاقة الشمسية وتخزينها في البطاريات وتوفير الطاقة الاحتياطية. تتميز بإدارة الشحن والتفريغ بالذكاء الاصطناعي، وتدعم التوسع بالتوصيل المتوازي والربط على جانب التيار المتردد، مع التحويل إلى الطاقة الاحتياطية خلال أقل من 10 مللي ثانية.",
   "summary_en": "Solis Solarator Series three-phase, high-voltage hybrid solar inverters for solar generation, battery storage and backup power. They feature AI-based charging and discharging management, support parallel expansion and AC coupling, and provide backup switching in under 10 ms.",
@@ -1328,41 +1263,6 @@
    "product_type": "hybrid inverter"
   },
   "updated_at": "2026-11-20T22:44:28.23156+00:00"
- },
- {
-  "catalog_id": "49cb9099-2171-490c-ac22-b5f10619e19a",
-  "summary_ar": "محولات سوليس الهجينة من سلسلة Solarator بجهد بطارية منخفض وخرج ثنائي الطور المنقسم، لتخزين الطاقة الشمسية والتشغيل المتصل بالشبكة أو خارجها وتوفير الطاقة الاحتياطية. تدعم بطاريات الليثيوم أيون أو الرصاص الحمضي بجهد 40–60 فولت، والتوازي حتى 6 وحدات، والتحويل إلى الطاقة الاحتياطية خلال أقل من 10 مللي ثانية، مع شاشة لمس 7 بوصات وحماية IP66.",
-  "summary_en": "Solis Solarator Series low-voltage, split-phase hybrid solar inverters for grid-connected and off-grid energy storage and backup power. They support 40–60 V lithium-ion or lead-acid batteries, up to six units in parallel, backup switching in under 10 ms, a 7-inch touchscreen and IP66 protection.",
-  "specs": {
-   "specs": [
-    {
-     "model": "S6-EH2P5K02-SV-YD-L",
-     "key_specs": "Rated AC/backup power: 5 kW; battery: 40–60 V, max charge/discharge 5 kW / 112 A; grid AC: 220 V or 120/240 V, 50/60 Hz; PV: max 500 V, rated 330 V, MPPT 90–435 V; 2 MPPT / 2 strings; max usable PV input: 8 kW; recommended max PV array: 10 kW; max efficiency: 96.0%, EU: 94.5%; backup overload: 200% for 10 s; dimensions (W×H×D): 390×620×237 mm; weight: 28.8 kg; IP66 (TYPE 4X)."
-    },
-    {
-     "model": "S6-EH2P6K02-SV-YD-L",
-     "key_specs": "Rated AC/backup power: 6 kW; battery: 40–60 V, max charge/discharge 6 kW / 135 A; grid AC: 220 V or 120/240 V, 50/60 Hz; PV: max 500 V, rated 330 V, MPPT 90–435 V; 2 MPPT / 3 strings; max usable PV input: 9.6 kW; recommended max PV array: 12 kW; max efficiency: 96.0%, EU: 94.5%; backup overload: 200% for 10 s; dimensions (W×H×D): 390×620×237 mm; weight: 28.8 kg; IP66 (TYPE 4X)."
-    },
-    {
-     "model": "S6-EH2P7.5K02-SV-YD-L",
-     "key_specs": "Rated AC/backup power: 7.5 kW; battery: 40–60 V, max charge/discharge 7.5 kW / 190 A; grid AC: 220 V or 120/240 V, 50/60 Hz; PV: max 500 V, rated 330 V, MPPT 90–435 V; 2 MPPT / 4 strings; max usable PV input: 12.8 kW; recommended max PV array: 16 kW; max efficiency: 96.0%, EU: 94.5%; backup overload: 200% for 10 s; dimensions (W×H×D): 390×620×237 mm; weight: 28.8 kg; IP66 (TYPE 4X)."
-    },
-    {
-     "model": "S6-EH2P8K02-SV-YD-L",
-     "key_specs": "Rated AC/backup power: 8 kW; battery: 40–60 V, max charge/discharge 8 kW / 190 A; grid AC: 220 V or 120/240 V, 50/60 Hz; PV: max 500 V, rated 330 V, MPPT 90–435 V; 2 MPPT / 4 strings; max usable PV input: 12.8 kW; recommended max PV array: 16 kW; max efficiency: 96.0%, EU: 94.5%; backup overload: 200% for 10 s; dimensions (W×H×D): 390×620×237 mm; weight: 28.8 kg; IP66 (TYPE 4X)."
-    }
-   ],
-   "models": [
-    "S6-EH2P5K02-SV-YD-L",
-    "S6-EH2P6K02-SV-YD-L",
-    "S6-EH2P7.5K02-SV-YD-L",
-    "S6-EH2P8K02-SV-YD-L"
-   ],
-   "summary_ar": "محولات سوليس الهجينة من سلسلة Solarator بجهد بطارية منخفض وخرج ثنائي الطور المنقسم، لتخزين الطاقة الشمسية والتشغيل المتصل بالشبكة أو خارجها وتوفير الطاقة الاحتياطية. تدعم بطاريات الليثيوم أيون أو الرصاص الحمضي بجهد 40–60 فولت، والتوازي حتى 6 وحدات، والتحويل إلى الطاقة الاحتياطية خلال أقل من 10 مللي ثانية، مع شاشة لمس 7 بوصات وحماية IP66.",
-   "summary_en": "Solis Solarator Series low-voltage, split-phase hybrid solar inverters for grid-connected and off-grid energy storage and backup power. They support 40–60 V lithium-ion or lead-acid batteries, up to six units in parallel, backup switching in under 10 ms, a 7-inch touchscreen and IP66 protection.",
-   "product_type": "hybrid inverter"
-  },
-  "updated_at": "2026-11-20T22:44:30.310282+00:00"
  },
  {
   "catalog_id": "176a91f3-cbdf-4c44-8c3f-987c16b19c5b",
@@ -1811,5 +1711,145 @@
    "product_type": "High-voltage three-phase hybrid solar inverter"
   },
   "updated_at": "2026-11-27T07:12:00.678+00:00"
+ },
+ {
+  "catalog_id": "49cb9099-2171-490c-ac22-b5f10619e19a",
+  "summary_ar": "سلسلة محولات سوليس Solarator الهجينة S6-EH2P(5-8)K02-SV-YD-L ذات الخرج منقسم الطور والبطاريات منخفضة الجهد، متوفرة بقدرات 5 و6 و7.5 و8 كيلوواط ومتوافقة مع بطاريات الليثيوم أيون والرصاص الحمضي بجهد 40–60 فولت. تدعم توصيل حتى 6 وحدات بالتوازي، وتكامل المولدات، وإدارة الأحمال الذكية، والتشغيل خارج الشبكة بالطاقة الشمسية فقط. تتضمن شاشة LCD مقاس 7 بوصات واتصال Wi-Fi وLAN وBluetooth وحماية IP66. زمن الانتقال من الشبكة إلى التشغيل المستقل أقل من 10 مللي ثانية للوحدة المنفردة وأقل من 20 مللي ثانية للأنظمة المتوازية، مع تحمل حمل زائد بنسبة 200% لمدة 10 ثوانٍ خارج الشبكة.",
+  "summary_en": "Solis Solarator S6-EH2P(5-8)K02-SV-YD-L hybrid inverter series offers 5, 6, 7.5 and 8 kW models compatible with 40–60 V lithium-ion or lead-acid batteries. Supports up to six units in parallel, generator integration, smart load management and PV-only off-grid operation. Features a 7-inch LCD, Wi-Fi/LAN/Bluetooth connectivity and IP66 protection. Grid-to-off-grid transfer takes <10 ms for a single inverter and <20 ms for parallel systems; off-grid overload capability is 200% for 10 seconds.",
+  "specs": {
+   "specs": [
+    {
+     "model": "5K",
+     "key_specs": "Output: 5 kW; AC: 220 V / 120–240 V / 127–220 V; battery: 40–60 V, max charge/discharge 112 A; PV: max 500 V, MPPT 90–435 V, 2 MPPT, recommended max array 10 kW, max usable input 8 kW; efficiency: max 95.4%, EU 94.3%; dimensions (W×H×D): 390×620×237 mm; weight: 28.8 kg; IP66 (TYPE 4X)."
+    },
+    {
+     "model": "6K",
+     "key_specs": "Output: 6 kW; AC: 220 V / 120–240 V / 127–220 V; battery: 40–60 V, max charge/discharge 135 A; PV: max 500 V, MPPT 90–435 V, 2 MPPT, recommended max array 12 kW, max usable input 9.6 kW; efficiency: max 95.4%, EU 94.3%; dimensions (W×H×D): 390×620×237 mm; weight: 28.8 kg; IP66 (TYPE 4X)."
+    },
+    {
+     "model": "7.5K",
+     "key_specs": "Output: 7.5 kW; AC: 220 V / 120–240 V / 127–220 V; battery: 40–60 V, max charge/discharge 190 A; PV: max 500 V, MPPT 90–435 V, 2 MPPT, recommended max array 16 kW, max usable input 12.8 kW; efficiency: max 95.4%, EU 94.3%; dimensions (W×H×D): 390×620×237 mm; weight: 28.8 kg; IP66 (TYPE 4X)."
+    },
+    {
+     "model": "8K",
+     "key_specs": "Output: 8 kW; AC: 220 V / 120–240 V / 127–220 V; battery: 40–60 V, max charge/discharge 190 A; PV: max 500 V, MPPT 90–435 V, 2 MPPT, recommended max array 16 kW, max usable input 12.8 kW; efficiency: max 95.4%, EU 94.3%; dimensions (W×H×D): 390×620×237 mm; weight: 28.8 kg; IP66 (TYPE 4X)."
+    }
+   ],
+   "models": [
+    "5K",
+    "6K",
+    "7.5K",
+    "8K"
+   ],
+   "summary_ar": "سلسلة محولات سوليس Solarator الهجينة S6-EH2P(5-8)K02-SV-YD-L ذات الخرج منقسم الطور والبطاريات منخفضة الجهد، متوفرة بقدرات 5 و6 و7.5 و8 كيلوواط ومتوافقة مع بطاريات الليثيوم أيون والرصاص الحمضي بجهد 40–60 فولت. تدعم توصيل حتى 6 وحدات بالتوازي، وتكامل المولدات، وإدارة الأحمال الذكية، والتشغيل خارج الشبكة بالطاقة الشمسية فقط. تتضمن شاشة LCD مقاس 7 بوصات واتصال Wi-Fi وLAN وBluetooth وحماية IP66. زمن الانتقال من الشبكة إلى التشغيل المستقل أقل من 10 مللي ثانية للوحدة المنفردة وأقل من 20 مللي ثانية للأنظمة المتوازية، مع تحمل حمل زائد بنسبة 200% لمدة 10 ثوانٍ خارج الشبكة.",
+   "summary_en": "Solis Solarator S6-EH2P(5-8)K02-SV-YD-L hybrid inverter series offers 5, 6, 7.5 and 8 kW models compatible with 40–60 V lithium-ion or lead-acid batteries. Supports up to six units in parallel, generator integration, smart load management and PV-only off-grid operation. Features a 7-inch LCD, Wi-Fi/LAN/Bluetooth connectivity and IP66 protection. Grid-to-off-grid transfer takes <10 ms for a single inverter and <20 ms for parallel systems; off-grid overload capability is 200% for 10 seconds.",
+   "product_type": "Low-voltage split-phase hybrid solar inverter"
+  },
+  "updated_at": "2026-11-28T00:45:43.271+00:00"
+ },
+ {
+  "catalog_id": "bd598645-5c2f-4467-b40c-26480a774bf7",
+  "summary_ar": "سلسلة محولات سوليس SOLARATOR الهجينة S6-EH3P(75-125)K10-NV-YD-H ثلاثية الطور وعالية الجهد، بقدرات خرج من 75 إلى 125 كيلوواط، مع 10 متتبعات MPPT ودخل شمسي قابل للاستخدام حتى 250 كيلوواط وكفاءة قصوى 97.5%. تدعم الربط بالتيار المستمر والمتردد، ومنفذين مستقلين لبطاريات الليثيوم عالية الجهد، وتكامل المولدات، والتشغيل المتوازي حتى 1.25 ميغاواط. زمن الانتقال من الشبكة إلى وضع النسخ الاحتياطي أقل من 10 مللي ثانية للمحول المنفرد وأقل من 20 مللي ثانية للأنظمة المتوازية حتى ستة محولات. تتميز بحماية IP66 ومراقبة وتحكم عن بُعد عبر SolisCloud.",
+  "summary_en": "Solis SOLARATOR S6-EH3P(75-125)K10-NV-YD-H hybrid inverter series offers 75–125 kW output, 10 MPPTs, up to 250 kW usable PV input and 97.5% maximum efficiency. Supports DC/AC coupling, two independent high-voltage lithium-ion battery ports, generator integration and parallel operation up to 1.25 MW. Grid-to-backup transfer is under 10 ms for a single inverter and under 20 ms for parallel systems of up to six inverters. IP66 enclosure with SolisCloud remote monitoring and control.",
+  "specs": {
+   "specs": [
+    {
+     "model": "75K",
+     "key_specs": "Output 75 kW; AC 220/380 or 230/400 V, 3/N/PE; PV rated/max 600/1000 V; battery 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; 10 MPPT / 20 strings, MPPT 150–950 V; max usable PV input 150 kW; efficiency max/EU 97.5%/96.9%; 1174 × 814 × 400 mm (W×H×D); 170 kg; IP66."
+    },
+    {
+     "model": "80K",
+     "key_specs": "Output 80 kW; AC 220/380 or 230/400 V, 3/N/PE; PV rated/max 600/1000 V; battery 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; 10 MPPT / 20 strings, MPPT 150–950 V; max usable PV input 160 kW; efficiency max/EU 97.5%/96.9%; 1174 × 814 × 400 mm (W×H×D); 170 kg; IP66."
+    },
+    {
+     "model": "99.9K",
+     "key_specs": "Output 99.9 kW; AC 220/380 or 230/400 V, 3/N/PE; PV rated/max 600/1000 V; battery 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; 10 MPPT / 20 strings, MPPT 150–950 V; max usable PV input 200 kW; efficiency max/EU 97.5%/97.1%; 1174 × 814 × 400 mm (W×H×D); 170 kg; IP66."
+    },
+    {
+     "model": "100K",
+     "key_specs": "Output 100 kW; AC 220/380 or 230/400 V, 3/N/PE; PV rated/max 600/1000 V; battery 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; 10 MPPT / 20 strings, MPPT 150–950 V; max usable PV input 200 kW; efficiency max/EU 97.5%/97.1%; 1174 × 814 × 400 mm (W×H×D); 170 kg; IP66."
+    },
+    {
+     "model": "125K",
+     "key_specs": "Output 125 kW; AC 220/380 or 230/400 V, 3/N/PE; PV rated/max 600/1000 V; battery 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; 10 MPPT / 20 strings, MPPT 150–950 V; max usable PV input 250 kW; efficiency max/EU 97.5%/97.2%; 1174 × 814 × 400 mm (W×H×D); 170 kg; IP66."
+    }
+   ],
+   "models": [
+    "75K",
+    "80K",
+    "99.9K",
+    "100K",
+    "125K"
+   ],
+   "summary_ar": "سلسلة محولات سوليس SOLARATOR الهجينة S6-EH3P(75-125)K10-NV-YD-H ثلاثية الطور وعالية الجهد، بقدرات خرج من 75 إلى 125 كيلوواط، مع 10 متتبعات MPPT ودخل شمسي قابل للاستخدام حتى 250 كيلوواط وكفاءة قصوى 97.5%. تدعم الربط بالتيار المستمر والمتردد، ومنفذين مستقلين لبطاريات الليثيوم عالية الجهد، وتكامل المولدات، والتشغيل المتوازي حتى 1.25 ميغاواط. زمن الانتقال من الشبكة إلى وضع النسخ الاحتياطي أقل من 10 مللي ثانية للمحول المنفرد وأقل من 20 مللي ثانية للأنظمة المتوازية حتى ستة محولات. تتميز بحماية IP66 ومراقبة وتحكم عن بُعد عبر SolisCloud.",
+   "summary_en": "Solis SOLARATOR S6-EH3P(75-125)K10-NV-YD-H hybrid inverter series offers 75–125 kW output, 10 MPPTs, up to 250 kW usable PV input and 97.5% maximum efficiency. Supports DC/AC coupling, two independent high-voltage lithium-ion battery ports, generator integration and parallel operation up to 1.25 MW. Grid-to-backup transfer is under 10 ms for a single inverter and under 20 ms for parallel systems of up to six inverters. IP66 enclosure with SolisCloud remote monitoring and control.",
+   "product_type": "Three-phase high-voltage hybrid solar inverter"
+  },
+  "updated_at": "2026-11-28T00:45:58.245+00:00"
+ },
+ {
+  "catalog_id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
+  "summary_ar": "توفر سلسلة محولات سوليس الهجينة S6-EH3P(75-125)K10-NV-YD-H ثلاثية الطور قدرة خرج من 75 إلى 125 كيلوواط، مع دعم الربط بالتيار المستمر والمتردد وبطاريات الليثيوم أيون عالية الجهد عبر منفذين مستقلين. تضم 10 متتبعات MPPT، وتدعم دخلًا شمسيًا يصل إلى ضعف القدرة المقننة، وحماية IP66، والتشغيل المتوازي حتى 1.25 ميغاواط. زمن الانتقال من الشبكة إلى الطاقة الاحتياطية أقل من 10 مللي ثانية للمحول المنفرد وأقل من 20 مللي ثانية للأنظمة المتوازية التي تضم حتى ستة محولات. تتيح منصة SolisCloud المراقبة والتحكم عن بُعد.",
+  "summary_en": "Solis S6-EH3P(75-125)K10-NV-YD-H hybrid inverter series offers 75–125 kW output, DC and AC coupling, and support for high-voltage lithium-ion batteries through two independent battery ports. Features include 10 MPPTs, up to twice rated power as PV input, IP66 protection and parallel operation up to 1.25 MW. Grid-to-backup transfer is under 10 ms for a single inverter and under 20 ms for parallel systems of up to six inverters. SolisCloud provides remote monitoring and control.",
+  "specs": {
+   "specs": [
+    {
+     "model": "75K",
+     "key_specs": "Output: 75 kW; AC: 220/380 or 230/400 V; PV: 600 V rated, 1000 V max; battery: 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; MPPT: 10 / 20 strings, 150–950 V; max usable PV input: 150 kW; efficiency: max 97.5%, EU 96.9%; dimensions (W×H×D): 1174×814×400 mm; weight: 170 kg; IP66."
+    },
+    {
+     "model": "80K",
+     "key_specs": "Output: 80 kW; AC: 220/380 or 230/400 V; PV: 600 V rated, 1000 V max; battery: 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; MPPT: 10 / 20 strings, 150–950 V; max usable PV input: 160 kW; efficiency: max 97.5%, EU 96.9%; dimensions (W×H×D): 1174×814×400 mm; weight: 170 kg; IP66."
+    },
+    {
+     "model": "99.9K",
+     "key_specs": "Output: 99.9 kW; AC: 220/380 or 230/400 V; PV: 600 V rated, 1000 V max; battery: 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; MPPT: 10 / 20 strings, 150–950 V; max usable PV input: 200 kW; efficiency: max 97.5%, EU 97.1%; dimensions (W×H×D): 1174×814×400 mm; weight: 170 kg; IP66."
+    },
+    {
+     "model": "100K",
+     "key_specs": "Output: 100 kW; AC: 220/380 or 230/400 V; PV: 600 V rated, 1000 V max; battery: 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; MPPT: 10 / 20 strings, 150–950 V; max usable PV input: 200 kW; efficiency: max 97.5%, EU 97.1%; dimensions (W×H×D): 1174×814×400 mm; weight: 170 kg; IP66."
+    },
+    {
+     "model": "125K",
+     "key_specs": "Output: 125 kW; AC: 220/380 or 230/400 V; PV: 600 V rated, 1000 V max; battery: 300–950 V, compatible modules 100–314 Ah, charge/discharge 100 A × 2; MPPT: 10 / 20 strings, 150–950 V; max usable PV input: 250 kW; efficiency: max 97.5%, EU 97.2%; dimensions (W×H×D): 1174×814×400 mm; weight: 170 kg; IP66."
+    }
+   ],
+   "models": [
+    "75K",
+    "80K",
+    "99.9K",
+    "100K",
+    "125K"
+   ],
+   "summary_ar": "توفر سلسلة محولات سوليس الهجينة S6-EH3P(75-125)K10-NV-YD-H ثلاثية الطور قدرة خرج من 75 إلى 125 كيلوواط، مع دعم الربط بالتيار المستمر والمتردد وبطاريات الليثيوم أيون عالية الجهد عبر منفذين مستقلين. تضم 10 متتبعات MPPT، وتدعم دخلًا شمسيًا يصل إلى ضعف القدرة المقننة، وحماية IP66، والتشغيل المتوازي حتى 1.25 ميغاواط. زمن الانتقال من الشبكة إلى الطاقة الاحتياطية أقل من 10 مللي ثانية للمحول المنفرد وأقل من 20 مللي ثانية للأنظمة المتوازية التي تضم حتى ستة محولات. تتيح منصة SolisCloud المراقبة والتحكم عن بُعد.",
+   "summary_en": "Solis S6-EH3P(75-125)K10-NV-YD-H hybrid inverter series offers 75–125 kW output, DC and AC coupling, and support for high-voltage lithium-ion batteries through two independent battery ports. Features include 10 MPPTs, up to twice rated power as PV input, IP66 protection and parallel operation up to 1.25 MW. Grid-to-backup transfer is under 10 ms for a single inverter and under 20 ms for parallel systems of up to six inverters. SolisCloud provides remote monitoring and control.",
+   "product_type": "Three-phase high-voltage hybrid solar inverter"
+  },
+  "updated_at": "2026-11-28T00:46:11.108+00:00"
+ },
+ {
+  "catalog_id": "1a1e7af8-1d20-4168-a95f-facd36f5380b",
+  "summary_ar": "محولات سوليس الهجينة S6-EH3P(15-20)K-H ثلاثية الطور بقدرة 15 أو 20 كيلوواط، مع أربعة متتبعات MPPT ودعم بطاريات الليثيوم أيون عالية الجهد. تدعم الربط بالتيار المستمر والمتردد، وتكامل المولدات، وإدارة الأحمال الذكية، والتشغيل خارج الشبكة بالطاقة الشمسية فقط، والتوازي حتى ست وحدات. زمن التحويل من الشبكة إلى التشغيل المستقل أقل من 10 مللي ثانية للوحدة المنفردة وأقل من 20 مللي ثانية للأنظمة المتوازية. مزودة بشاشة LCD قياس 7 بوصات ومراقبة عبر SolisCloud وحماية IP66.",
+  "summary_en": "Solis S6-EH3P(15-20)K-H hybrid inverters deliver 15 or 20 kW with four MPPTs and support for high-voltage lithium-ion batteries. Features include DC/AC coupling, generator integration, smart load management, PV-only off-grid operation, and parallel operation of up to six units. Grid-to-off-grid switching takes less than 10 ms for a single inverter and less than 20 ms for parallel systems. Includes a 7-inch LCD, SolisCloud monitoring, and IP66 protection.",
+  "specs": {
+   "specs": [
+    {
+     "model": "S6-EH3P15K-H",
+     "key_specs": "Rated grid/backup output: 15 kW; AC voltage: 3/N/PE, 220/380 or 230/400 V; battery: 120–800 V, max charge/discharge 50 A; PV voltage: max 1000 V, rated 600 V, MPPT 200–850 V; 4 MPPT / 4 strings, max PV current 4 × 20 A; recommended max PV array: 30 kW, max usable PV input: 24 kW; max/EU efficiency: 97.7%/97.5%; dimensions (W×H×D): 563×546×250 mm; weight: 35.2 kg; IP66."
+    },
+    {
+     "model": "S6-EH3P20K-H",
+     "key_specs": "Rated grid/backup output: 20 kW; AC voltage: 3/N/PE, 220/380 or 230/400 V; battery: 120–800 V, max charge/discharge 50 A; PV voltage: max 1000 V, rated 600 V, MPPT 200–850 V; 4 MPPT / 4 strings, max PV current 4 × 20 A; recommended max PV array: 40 kW, max usable PV input: 32 kW; max/EU efficiency: 97.7%/97.5%; dimensions (W×H×D): 563×546×250 mm; weight: 35.2 kg; IP66."
+    }
+   ],
+   "models": [
+    "S6-EH3P15K-H",
+    "S6-EH3P20K-H"
+   ],
+   "summary_ar": "محولات سوليس الهجينة S6-EH3P(15-20)K-H ثلاثية الطور بقدرة 15 أو 20 كيلوواط، مع أربعة متتبعات MPPT ودعم بطاريات الليثيوم أيون عالية الجهد. تدعم الربط بالتيار المستمر والمتردد، وتكامل المولدات، وإدارة الأحمال الذكية، والتشغيل خارج الشبكة بالطاقة الشمسية فقط، والتوازي حتى ست وحدات. زمن التحويل من الشبكة إلى التشغيل المستقل أقل من 10 مللي ثانية للوحدة المنفردة وأقل من 20 مللي ثانية للأنظمة المتوازية. مزودة بشاشة LCD قياس 7 بوصات ومراقبة عبر SolisCloud وحماية IP66.",
+   "summary_en": "Solis S6-EH3P(15-20)K-H hybrid inverters deliver 15 or 20 kW with four MPPTs and support for high-voltage lithium-ion batteries. Features include DC/AC coupling, generator integration, smart load management, PV-only off-grid operation, and parallel operation of up to six units. Grid-to-off-grid switching takes less than 10 ms for a single inverter and less than 20 ms for parallel systems. Includes a 7-inch LCD, SolisCloud monitoring, and IP66 protection.",
+   "product_type": "Three-phase high-voltage hybrid solar inverter"
+  },
+  "updated_at": "2026-11-28T00:46:21.701+00:00"
  }
 ]

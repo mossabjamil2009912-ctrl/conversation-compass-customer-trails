@@ -70,6 +70,13 @@
   "created_at": "2026-11-27T07:10:58.595784+00:00"
  },
  {
+  "id": "d168b9df-81b8-4356-9697-059e6a1a8e09",
+  "catalog_id": "bd598645-5c2f-4467-b40c-26480a774bf7",
+  "page": 2,
+  "content": "Di < 3% Input AC (Grid side) Max. input power 150 kW 160 kW 164.5 kW / 173.2 kW 164.5 kW / 173.2 kW 164.5 kW / 173.2 kW Input voltage range 304 - 437 V 304 - 460 V Max. input current 250 A Output AC (Back-up) Rated output power 75 kW 80 kW 99.9 kW 100 kW 125 kW Max. apparent output power 75-100K: 1.6 times of rated power, 10 s; 2 times of rated power, 200 ms; 125K: 1.4 times of rated power, 10 s; 1.6 times of rated power, 200 ms Back-up switch time ① < 10 ms Rated output voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated frequency 50 Hz / 60 Hz Rated output current 114.0 A 121.6 A / 115.5 A 151.8 A / 144.2 A 151.9 A / 144.3 A 189.9 A / 180.4 A Max. AC passthrough current 114.0 A 121.6 A / 115.5 A 151.8 A / 144.2 A 151.9 A / 144.3 A 189.9 A / 180.4 A THDv (@linear load) < 3% Input AC (Generator side) Max. input power 75 kW 80 kW 99.9 kW 100 kW 125 kW Rated input current 114.0 A 121.6 A / 115.5 A 151.8 A / 144.2 A 151.9 A / 144.3 A 189.9 A / 180.4 A Rated input voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated input frequency 50 Hz / 60 Hz Efficiency Max. efficiency 97.5% EU efficiency 96.9% 96.9% 97.1% 97.1% 97.2% BAT charged by PV / AC max. efficiency 98.2% /97.0% Battery discharged efficiency 97.0% Protection Surge protection DC Type II / AC Type II Output over current protection Yes Insulation resistance monitoring Yes Residu",
+  "created_at": "2026-11-28T00:45:43.734147+00:00"
+ },
+ {
   "id": "bc386ba3-45bb-4ec2-adfc-21996abe6ae1",
   "catalog_id": "7ad01c3a-c7a2-4128-8520-68bc1e89940f",
   "page": 2,
@@ -278,5 +285,159 @@
   "page": 2,
   "content": "ety / EMC Standard PV String Input Data Max. PV access power (W) Max. PV Input Power (W) Start-up Voltage (V) No. of MPP Trackers/ No. of Strings MPP Tracker Max. PV Input Voltage (V) MPPT Voltage Range (V) Rated PV Input Voltage (V) Max. Operating PV Input Current (A) Max. Input Short-Circuit Current (A) Lithium-ion 160-1000 1000 180 150-850 650 36+36+36+36+36+36 54+54+54+54+54+54 6/2+2+2+2+2+2 SUN-60K-SG02HP3 -EU-EM6 60000 66000 100/95.7 91/87 120000 96000 SUN-70K-SG02HP3 -EU-EM6 70000 77000 116.7/111.6 106.1/101.5 140000 112000 SUN-75K-SG02HP3 -EU-EM6 75000 82500 125/119.6 113.7/108.7 150000 120000 SUN-80K-SG02HP3 -EU-EM6 80000 88000 133.4/127.6 121.3/116 160000 128000 80+80",
   "created_at": "2026-11-27T07:12:01.628213+00:00"
+ },
+ {
+  "id": "f4087eb5-7d83-4a4e-860a-e97f289fc036",
+  "catalog_id": "49cb9099-2171-490c-ac22-b5f10619e19a",
+  "page": 1,
+  "content": "巴西+拉美参数 GINLONG TECHNOLOGIES CO., LTD. t: +86 574 6580 2188 w: solisinverters.com e: sales@ginlong.com service@ginlong.com 英语 NEW NEW Split Phase | Low Voltage 5-8K SOLARATOR SERIES Experience Uninterrupted Power with Solis Energy Storage Inverters S6-EH2P(5-8)K02-SV-YD-L • Supports PV input up to 160% of the inverter's rated DC power, maximising solar utilisation • Supports up to 21A PV input current, compatible with future higher-power PV modules • 200% overload for 10s in off-grid mode, ensuring stable startup of motors, water pumps and air conditioners • Seamless on/off-grid switching in under 10ms, guaranteeing an uninterrupted power supply • Support split-phase unbalanced output, each phase supports output max. 50% rated inverter power • More battery options, compatible with any battery (between 40V-60V) • Supports existing PV grid-tied power connection for export control and off-grid use • Multiple methods of generator connection and auto control, enabling flexible local deployment • Support max 6 units in parallel, for expanding system capacity • Smart Load management, extending backup time for critical loads • Customizable battery backup level for uninterrupted power • PV ",
+  "created_at": "2026-11-28T00:45:30.321422+00:00"
+ },
+ {
+  "id": "2144d088-6ede-402c-bba8-0049cbea3e12",
+  "catalog_id": "49cb9099-2171-490c-ac22-b5f10619e19a",
+  "page": 1,
+  "content": "ng system capacity • Smart Load management, extending backup time for critical loads • Customizable battery backup level for uninterrupted power • PV only off grid mode, to reduce the initial investment cost • 7-inch industrial-grade LCD screen, providing a larger, user-friendly interface for local operation • Ingress protection IP66, adapting to harsh ambient conditions",
+  "created_at": "2026-11-28T00:45:30.321422+00:00"
+ },
+ {
+  "id": "da90a08a-3e6b-4082-9d80-92713104b6d7",
+  "catalog_id": "49cb9099-2171-490c-ac22-b5f10619e19a",
+  "page": 2,
+  "content": "巴西+拉美参数 Input DC (PV side) Recommended max. PV array size 10 kW 12 kW 16 kW 16 kW Max. usable PV input power 8 kW 9.6 kW 12.8 kW 12.8 kW Max. input voltage 500 V Rated voltage 330 V Start-up voltage 90 V MPPT voltage range 90 - 435 V Max. input current 21 A / 21 A 21 A / 42 A 42 A / 42 A Max. current per DC input 21 A Max. short circuit current 24 A / 24 A 24 A / 48 A 48 A / 48 A MPPT number / Max. input strings number 2 / 2 2 / 3 2 / 4 Battery Battery type Li-ion / Lead-acid Battery voltage range 40 - 60 V Max. charge / discharge current 112 A 135 A 190 A 190 A Number of battery port / Number of BMS port 1 / 1 Communication RS485 / CAN Output AC (Grid side) Rated output power 5 kW 6 kW 7.5 kW 8 kW Max. apparent output power 5.5 kVA 6.6 kVA 7.5 kVA 8.8 kVA Rated grid voltage L+N+PE/2L+PE, 220 V; L1/L2/N(PE), 120(L-N)/240(L1-L2)VAC; L1/L2/N(PE), 127(L-N)/220(L1-L2)VAC Rated grid frequency 50 Hz / 60 Hz Rated grid output current 20.8 A / 22.7 A 25 A / 27.3 A 31.3 A / 34.1 A 33.3 A / 36.4 A Power factor > 0.99 (0.8 leading - 0.8 lagging) THDi < 3% Input AC (Grid side) Max. input power 7.7 kW / 8.4 kW 8.8 kW/ 9.6 kW 11 kW / 12 kW 11 kW / 12 kW Input voltage range 187 - 253 V Max. input",
+  "created_at": "2026-11-28T00:45:30.321422+00:00"
+ },
+ {
+  "id": "560391f8-4009-49f7-99e7-b9d114d24974",
+  "catalog_id": "49cb9099-2171-490c-ac22-b5f10619e19a",
+  "page": 2,
+  "content": " THDi < 3% Input AC (Grid side) Max. input power 7.7 kW / 8.4 kW 8.8 kW/ 9.6 kW 11 kW / 12 kW 11 kW / 12 kW Input voltage range 187 - 253 V Max. input current 35 A 40 A 50 A 50 A Output AC (Back-up) Rated output power 5 kW 6 kW 7.5 kW 8 kW Max. apparent output power 2 times of rated power, 10 s Back-up switch time ① < 10 ms Rated output voltage L1/L2/N(PE), 127 V / 220 V; L1/L2/N(PE), 120(L-N)/240(L1-L2)VAC; L1/L2/N(PE) ,127(L-N)/220(L1-L2)VAC Rated frequency 50 Hz / 60 Hz Rated output current 20.8 A / 22.7 A 25 A / 27.3 A 31.3 A / 34.1 A 33.3 A / 36.4 A Max. AC passthrough current 35 A 40 A 50 A 50 A THDv (@linear load) < 3% Input AC (Generator side) Max. input power 5 kW 6 kW 7.5 kW 8 kW Rated input current 20.8 A / 22.7 A 25 A / 27.3 A 31.3 A / 34.1 A 33.3 A / 36.4 A Rated input voltage L1/L2/N(PE), 127 V / 220 V; L1/L2/N(PE), 120(L-N)/240(L1-L2)VAC; L1/L2/N(PE) ,127(L-N)/220(L1-L2)VAC Rated input frequency 50 Hz / 60 Hz Efficiency Max. efficiency 95.4% EU efficiency 94.3% BAT charged by PV / AC max. efficiency 95.0% Battery discharged efficiency 93.7% Protection Surge protection Yes Output over current protection Yes Insulation resistance monitoring Yes Residual current detection Yes Integrated PV switch Yes DC reverse-polarity protection Yes Protection class / Over voltage category I / II (PV and BAT), III (MAINS and BACKUP",
+  "created_at": "2026-11-28T00:45:30.321422+00:00"
+ },
+ {
+  "id": "85e3ae08-00ee-41ca-8546-853745350ad5",
+  "catalog_id": "49cb9099-2171-490c-ac22-b5f10619e19a",
+  "page": 2,
+  "content": "on Yes Integrated PV switch Yes DC reverse-polarity protection Yes Protection class / Over voltage category I / II (PV and BAT), III (MAINS and BACKUP and GEN) Integrated AFCI 2.0 Yes Anti-islanding protection Yes General Data Max. power per phase (grid & back-up) 50% rated power Dimensions (W × H × D) 390 × 620 × 237 mm Weight 28.8 kg Inverter topology Non-isolated (PV), Isolated (Battery) Self-consumption < 20 W Operating temperature range -25 ~ +60°C Relative humidity 0 - 100% Ingress protection IP66 (TYPE 4X) Noise emission (typical) < 55 dB(A) Cooling concept Intelligent redundant fan-cooling Max. operation altitude 4000 m Grid connection standard Inmetro140, IEEE 1547 Safety / EMC standard IEC/EN 61000-6-1/2/3/4, IEC/EN 62109-1, IEC/EN 62109-2, UL 1741, UL 1699B, FCC Features PV connection MC4 connector Battery connection Terminal Block AC connection Terminal Block Display 7.0\" LCD display & Bluetooth + APP Communication interface Standard: Wi-Fi+LAN+Bluetooth, CAN-BMS, CAN-Parallel×2, RS485-Meter, RS485, DRM, DI, DO×2, Optional: 4G DATASHEET Models 5K 6K 7.5K 8K ① From On-Grid Mode to Off-Grid Mode: For a single inverter system, switchover time <10ms. For a parallel system which consists of up to 6 inverters, switchover time <20ms. If customer wishes to connect more than 6 inverters in parallel, please contact Solis Techn",
+  "created_at": "2026-11-28T00:45:30.321422+00:00"
+ },
+ {
+  "id": "58581716-4b1a-4db0-bdfe-9093bd92a5af",
+  "catalog_id": "49cb9099-2171-490c-ac22-b5f10619e19a",
+  "page": 2,
+  "content": "hich consists of up to 6 inverters, switchover time <20ms. If customer wishes to connect more than 6 inverters in parallel, please contact Solis Technical Team.",
+  "created_at": "2026-11-28T00:45:30.321422+00:00"
+ },
+ {
+  "id": "d9dab2e9-e60e-4c5b-97a0-e8b0a647af49",
+  "catalog_id": "bd598645-5c2f-4467-b40c-26480a774bf7",
+  "page": 1,
+  "content": "GINLONG TECHNOLOGIES CO., LTD. t: +86 574 6580 2188 w: solisinverters.com e: sales@ginlong.com service@ginlong.com 英语 NEW NEW SOLARATOR SERIES Experience Uninterrupted Power with Solis Energy Storage Inverters • Supports both DC and AC coupling, for flexible retrofits and system expansions • Ensures reliable backup power across diverse scenarios through battery reserve management • Extends supply time for critical loads with intelligent load prioritization • Offers a versatile three-in-one interface for seamless integration of on-grid PV, wind power, and diesel generators • Achieves on- and off-grid transitions in less than 10ms, ensuring an uninterrupted power supply • Supports multi-unit parallel operation up to 1.25MW (Solis STS cabinet recommended for systems over 6 units) ★ Supports up to 2x rated PV input, maximizing solar energy utilization ★ Supports a maximum string input current of 21A, ensuring compatibility with high-power PV modules ★ Compatible with 100–314Ah battery modules, reducing overall system costs ★ Supports fast battery charging with a maximum charging current of 200A ★ Two independent battery ports for flexible configurations and easy capacity expansion ★ De",
+  "created_at": "2026-11-28T00:45:43.734147+00:00"
+ },
+ {
+  "id": "2598e25a-57d3-4981-b506-2f7075d4f682",
+  "catalog_id": "bd598645-5c2f-4467-b40c-26480a774bf7",
+  "page": 1,
+  "content": " battery charging with a maximum charging current of 200A ★ Two independent battery ports for flexible configurations and easy capacity expansion ★ Delivers 160% overload for 200ms in off-grid mode, ensuring stable startup of heavy loads ★ Offers flexible control for weak grid and genset-hybrid scenarios, reducing investment costs ★ SolisCloud: Smart remote control, AI optimisation, and instant troubleshooting - all in one platform ★ Integrates PV and storage for demand management and anti-reverse flow functions ★ Provides dynamic reactive power compensation to improve grid power factor and reduce reactive power charges ★ Utility bypass function allows direct grid supply to backup loads ★ Patented cooling technology ensures reliable operation even under high-temperature conditions 75-125K Leading Advantages6Unique Advantages12 Three Phase | High Voltage S6-EH3P(75-125)K10-NV-YD-H",
+  "created_at": "2026-11-28T00:45:43.734147+00:00"
+ },
+ {
+  "id": "6138399b-8328-4619-9920-d7884db8ea69",
+  "catalog_id": "bd598645-5c2f-4467-b40c-26480a774bf7",
+  "page": 2,
+  "content": "DATASHEET Models 75K 80K 99.9K 100K 125K Input DC (PV side) Recommended max. PV array size 150 kW 160 kW 200 kW 200 kW 250 kW Max. usable PV input power 150 kW 160 kW 200 kW 200 kW 250 kW Max. input voltage 1000 V Rated voltage 600 V Start-up voltage 180 V MPPT voltage range 150 - 950 V Max. input current 10 × 42 A Max. current per DC input 42 A Max. short circuit current 10 × 60 A MPPT number / Max. input strings number 10 / 20 Battery Battery type Li-ion Battery voltage range 300 - 950 V Max. charge / discharge current 100 A × 2 / 100 A × 2 Number of battery port / Number of BMS port 2 Max. charge / discharge current of each port 100 A Communication CAN Output AC (Grid side) Rated output power 75 kW 80 kW 99.9 kW 100 kW 125 kW Max. apparent output power 75 kVA 80 kVA 99.9 kVA 100 kVA 125 kVA Rated grid voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated grid frequency 50 Hz / 60 Hz Rated grid output current 114 A 121.6 A / 115.5 A 151.8 A / 144.2 A 151.9 A / 144.3 A 189.9 A / 180.4 A Power factor > 0.99 (0.8 leading - 0.8 lagging) THDi < 3% Input AC (Grid side) Max. input power 150 kW 160 kW 164.5 kW / 173.2 kW 164.5 kW / 173.2 kW 164.5 kW / 173.2 kW Input voltage range 304 - 437 ",
+  "created_at": "2026-11-28T00:45:43.734147+00:00"
+ },
+ {
+  "id": "b8df7608-6a66-4118-a2dd-55041f59eed8",
+  "catalog_id": "bd598645-5c2f-4467-b40c-26480a774bf7",
+  "page": 2,
+  "content": "ed efficiency 97.0% Protection Surge protection DC Type II / AC Type II Output over current protection Yes Insulation resistance monitoring Yes Residual current detection Yes Integrated PV switch Yes DC reverse-polarity protection Yes Protection class / Over voltage category I/ DC II, AC III Integrated AFCI 2.0 Optional (Brazil: Yes) Anti-islanding protection Yes General Data Max. power per phase (grid & back-up) 33% rated power Dimensions (W × H × D) 1174 × 814 × 400 mm Weight 170 kg Inverter topology Non-isolated Self-consumption < 45 W Operating temperature range -25 ~ +60°C Relative humidity 0 - 100% Ingress protection IP66 Cooling concept Intelligent redundant fan-cooling Max. operation altitude 3000 m Grid connection standard② G99, VDE-AR-N 4105/VDE V 0124, EN 50549-1&2/EN 50549-10, VDE 0126/UTE C 15/VFR:2019, NTS 631/UNE 217001, CEI 0-21, C10/11, NRS 097-2-1, TOR, IEC 62116, IEC 61727, IEC 60068, IEC 61683, EN 50530, MEA, PEA, PORTARIA Nº 140, PORTARIA Nº 515 Safety / EMC standard IEC/EN 62109-1/-2, IEC/EN 61000-6-2/-4, EN 55011 Features PV connection MC4 connector Battery connection Terminal connector AC connection Terminal block Display 7.0\" LCD display & Bluetooth + APP Communication interface Standard: WIFI+LAN+Bluetooth, CAN-BMS×2, CAN-Parallel×2, LAN, RS485-Meter, RS485, DRM, DI×5, DO×4; Optional: 4G ① From On-Grid ",
+  "created_at": "2026-11-28T00:45:43.734147+00:00"
+ },
+ {
+  "id": "29a66a77-aa26-43fb-b3a9-5960b1b39029",
+  "catalog_id": "bd598645-5c2f-4467-b40c-26480a774bf7",
+  "page": 2,
+  "content": "ommunication interface Standard: WIFI+LAN+Bluetooth, CAN-BMS×2, CAN-Parallel×2, LAN, RS485-Meter, RS485, DRM, DI×5, DO×4; Optional: 4G ① From On-Grid Mode to Off-Grid Mode: For a single inverter system, switchover time <10ms. For a parallel system which consists of up to 6 inverters, switchover time <20ms. If customer wishes to connect more than 6 inverters in parallel, please contact Solis Technical Team. ② This column only shows the planned certification standards. Please confirm the specific time of obtaining the standards with the local team.",
+  "created_at": "2026-11-28T00:45:43.734147+00:00"
+ },
+ {
+  "id": "de1350e2-e449-46f0-bff7-06b5987a44fa",
+  "catalog_id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
+  "page": 1,
+  "content": "GINLONG TECHNOLOGIES CO., LTD. t: +86 574 6580 2188 w: solisinverters.com e: sales@ginlong.com service@ginlong.com 英语 NEW NEW SOLARATOR SERIES Experience Uninterrupted Power with Solis Energy Storage Inverters • Supports both DC and AC coupling, for flexible retrofits and system expansions • Ensures reliable backup power across diverse scenarios through battery reserve management • Extends supply time for critical loads with intelligent load prioritization • Offers a versatile three-in-one interface for seamless integration of on-grid PV, wind power, and diesel generators • Achieves on- and off-grid transitions in less than 10ms, ensuring an uninterrupted power supply • Supports multi-unit parallel operation up to 1.25MW (Solis STS cabinet recommended for systems over 6 units) ★ Supports up to 2x rated PV input, maximizing solar energy utilization ★ Supports a maximum string input current of 21A, ensuring compatibility with high-power PV modules ★ Compatible with 100–314Ah battery modules, reducing overall system costs ★ Supports fast battery charging with a maximum charging current of 200A ★ Two independent battery ports for flexible configurations and easy capacity expansion ★ De",
+  "created_at": "2026-11-28T00:45:58.675071+00:00"
+ },
+ {
+  "id": "f6620374-66b4-4a3e-bab8-f00be24b8f7d",
+  "catalog_id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
+  "page": 1,
+  "content": " battery charging with a maximum charging current of 200A ★ Two independent battery ports for flexible configurations and easy capacity expansion ★ Delivers 160% overload for 200ms in off-grid mode, ensuring stable startup of heavy loads ★ Offers flexible control for weak grid and genset-hybrid scenarios, reducing investment costs ★ SolisCloud: Smart remote control, AI optimisation, and instant troubleshooting - all in one platform ★ Integrates PV and storage for demand management and anti-reverse flow functions ★ Provides dynamic reactive power compensation to improve grid power factor and reduce reactive power charges ★ Utility bypass function allows direct grid supply to backup loads ★ Patented cooling technology ensures reliable operation even under high-temperature conditions 75-125K Leading Advantages6Unique Advantages12 Three Phase | High Voltage S6-EH3P(75-125)K10-NV-YD-H",
+  "created_at": "2026-11-28T00:45:58.675071+00:00"
+ },
+ {
+  "id": "098681e6-0f0e-4818-9e66-13c052f7022e",
+  "catalog_id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
+  "page": 2,
+  "content": "DATASHEET Models 75K 80K 99.9K 100K 125K Input DC (PV side) Recommended max. PV array size 150 kW 160 kW 200 kW 200 kW 250 kW Max. usable PV input power 150 kW 160 kW 200 kW 200 kW 250 kW Max. input voltage 1000 V Rated voltage 600 V Start-up voltage 180 V MPPT voltage range 150 - 950 V Max. input current 10 × 42 A Max. current per DC input 42 A Max. short circuit current 10 × 60 A MPPT number / Max. input strings number 10 / 20 Battery Battery type Li-ion Battery voltage range 300 - 950 V Max. charge / discharge current 100 A × 2 / 100 A × 2 Number of battery port / Number of BMS port 2 Max. charge / discharge current of each port 100 A Communication CAN Output AC (Grid side) Rated output power 75 kW 80 kW 99.9 kW 100 kW 125 kW Max. apparent output power 75 kVA 80 kVA 99.9 kVA 100 kVA 125 kVA Rated grid voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated grid frequency 50 Hz / 60 Hz Rated grid output current 114 A 121.6 A / 115.5 A 151.8 A / 144.2 A 151.9 A / 144.3 A 189.9 A / 180.4 A Power factor > 0.99 (0.8 leading - 0.8 lagging) THDi < 3% Input AC (Grid side) Max. input power 150 kW 160 kW 164.5 kW / 173.2 kW 164.5 kW / 173.2 kW 164.5 kW / 173.2 kW Input voltage range 304 - 437 ",
+  "created_at": "2026-11-28T00:45:58.675071+00:00"
+ },
+ {
+  "id": "3e5a2a23-e542-4ff2-8c77-0daab7311708",
+  "catalog_id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
+  "page": 2,
+  "content": "Di < 3% Input AC (Grid side) Max. input power 150 kW 160 kW 164.5 kW / 173.2 kW 164.5 kW / 173.2 kW 164.5 kW / 173.2 kW Input voltage range 304 - 437 V 304 - 460 V Max. input current 250 A Output AC (Back-up) Rated output power 75 kW 80 kW 99.9 kW 100 kW 125 kW Max. apparent output power 75-100K: 1.6 times of rated power, 10 s; 2 times of rated power, 200 ms; 125K: 1.4 times of rated power, 10 s; 1.6 times of rated power, 200 ms Back-up switch time ① < 10 ms Rated output voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated frequency 50 Hz / 60 Hz Rated output current 114.0 A 121.6 A / 115.5 A 151.8 A / 144.2 A 151.9 A / 144.3 A 189.9 A / 180.4 A Max. AC passthrough current 114.0 A 121.6 A / 115.5 A 151.8 A / 144.2 A 151.9 A / 144.3 A 189.9 A / 180.4 A THDv (@linear load) < 3% Input AC (Generator side) Max. input power 75 kW 80 kW 99.9 kW 100 kW 125 kW Rated input current 114.0 A 121.6 A / 115.5 A 151.8 A / 144.2 A 151.9 A / 144.3 A 189.9 A / 180.4 A Rated input voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated input frequency 50 Hz / 60 Hz Efficiency Max. efficiency 97.5% EU efficiency 96.9% 96.9% 97.1% 97.1% 97.2% BAT charged by PV / AC max. efficiency 98.2% /97.0% Battery discharged efficiency 97.0% Protection Surge protection DC Type II / AC Type II Output over current protection Yes Insulation resistance monitoring Yes Residu",
+  "created_at": "2026-11-28T00:45:58.675071+00:00"
+ },
+ {
+  "id": "5e838a05-54da-44e1-b083-833a6b227add",
+  "catalog_id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
+  "page": 2,
+  "content": "ed efficiency 97.0% Protection Surge protection DC Type II / AC Type II Output over current protection Yes Insulation resistance monitoring Yes Residual current detection Yes Integrated PV switch Yes DC reverse-polarity protection Yes Protection class / Over voltage category I/ DC II, AC III Integrated AFCI 2.0 Optional (Brazil: Yes) Anti-islanding protection Yes General Data Max. power per phase (grid & back-up) 33% rated power Dimensions (W × H × D) 1174 × 814 × 400 mm Weight 170 kg Inverter topology Non-isolated Self-consumption < 45 W Operating temperature range -25 ~ +60°C Relative humidity 0 - 100% Ingress protection IP66 Cooling concept Intelligent redundant fan-cooling Max. operation altitude 3000 m Grid connection standard② G99, VDE-AR-N 4105/VDE V 0124, EN 50549-1&2/EN 50549-10, VDE 0126/UTE C 15/VFR:2019, NTS 631/UNE 217001, CEI 0-21, C10/11, NRS 097-2-1, TOR, IEC 62116, IEC 61727, IEC 60068, IEC 61683, EN 50530, MEA, PEA, PORTARIA Nº 140, PORTARIA Nº 515 Safety / EMC standard IEC/EN 62109-1/-2, IEC/EN 61000-6-2/-4, EN 55011 Features PV connection MC4 connector Battery connection Terminal connector AC connection Terminal block Display 7.0\" LCD display & Bluetooth + APP Communication interface Standard: WIFI+LAN+Bluetooth, CAN-BMS×2, CAN-Parallel×2, LAN, RS485-Meter, RS485, DRM, DI×5, DO×4; Optional: 4G ① From On-Grid ",
+  "created_at": "2026-11-28T00:45:58.675071+00:00"
+ },
+ {
+  "id": "ee37b1bf-84cc-4537-a39a-07f577f32997",
+  "catalog_id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
+  "page": 2,
+  "content": "ommunication interface Standard: WIFI+LAN+Bluetooth, CAN-BMS×2, CAN-Parallel×2, LAN, RS485-Meter, RS485, DRM, DI×5, DO×4; Optional: 4G ① From On-Grid Mode to Off-Grid Mode: For a single inverter system, switchover time <10ms. For a parallel system which consists of up to 6 inverters, switchover time <20ms. If customer wishes to connect more than 6 inverters in parallel, please contact Solis Technical Team. ② This column only shows the planned certification standards. Please confirm the specific time of obtaining the standards with the local team.",
+  "created_at": "2026-11-28T00:45:58.675071+00:00"
+ },
+ {
+  "id": "d7f705b7-d148-4f52-b8ed-8e8ae1c180b2",
+  "catalog_id": "1a1e7af8-1d20-4168-a95f-facd36f5380b",
+  "page": 1,
+  "content": "GINLONG TECHNOLOGIES CO., LTD. t: +86 574 6580 2188 w: solisinverters.com e: sales@ginlong.com service@ginlong.com Three Phase | High Voltage 15-20K SOLARATOR SERIES Experience Uninterrupted Power with Solis Energy Storage Inverters S6-EH3P(15-20)K-H • Supports up to 4 MPPTs, suitable for multi-orientation and occlusion, to improve power generation • Supports PV input up to 160% of the inverter's rated DC power, maximising solar utilisation • Supports up to 20A PV input current, compatible with future higher-power PV modules • 160% overload for 10s in off-grid mode, ensuring stable startup of motors, water pumps and air conditioners • Seamless on/off-grid switching in under 10ms, guaranteeing an uninterrupted power supply • Support three-phase unbalanced output, each phase supports output max. 40% rated inverter power • Supports both DC and AC coupling—making it easy to expand PV, charge batteries, and power loads reliably, even in off-grid conditions • Multiple methods of generator connection and auto control, enabling flexible local deployment • Supports SG-Ready heat pump connectivity for smarter home energy applications • Support max 6 units in parallel, expanding system capaci",
+  "created_at": "2026-11-28T00:46:11.718307+00:00"
+ },
+ {
+  "id": "e0712f8f-fd2c-48af-b84f-c03d48e27da1",
+  "catalog_id": "1a1e7af8-1d20-4168-a95f-facd36f5380b",
+  "page": 1,
+  "content": " deployment • Supports SG-Ready heat pump connectivity for smarter home energy applications • Support max 6 units in parallel, expanding system capacity • Smart Load management with prioritisation, extending backup time for critical loads • Customizable battery backup level for uninterrupted power • Supports PV-only off-grid operation, reducing upfront costs • SolisCloud: Smart remote control, AI optimisation, and instant troubleshooting - all in one platform • 7-inch industrial-grade LCD screen, providing a larger, user- friendly interface for local operation • Ingress protection IP66, adapting to harsh ambient conditions",
+  "created_at": "2026-11-28T00:46:11.718307+00:00"
+ },
+ {
+  "id": "90dad3d7-72c2-4df8-b361-57288a5d0973",
+  "catalog_id": "1a1e7af8-1d20-4168-a95f-facd36f5380b",
+  "page": 2,
+  "content": "Input DC (PV side) Recommended max. PV array size 30 kW 40 kW Max. usable PV input power 24 kW 32 kW Max. input voltage 1000 V Rated voltage 600 V Start-up voltage 160 V MPPT voltage range 200 - 850 V Max. input current 4 × 20 A Max. current per DC input 20 A Max. short circuit current 4 × 30 A MPPT number / Max. input strings number 4 / 4 Battery Battery type Li-ion Battery voltage range 120 - 800 V Max. charge / discharge current 50 A Number of battery port / Number of BMS port 1 / 1 Communication CAN / RS485 Output AC (Grid side) Rated output power 15 kW 20 kW Max. apparent output power 15 kVA 20 kVA Rated grid voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated grid frequency 50 Hz / 60 Hz Rated grid output current 22.8 A / 21.7 A 30.4 A / 28.9 A Power factor > 0.99 (0.8 leading - 0.8 lagging) THDi < 3% Input AC (Grid side) Max. input power 22.5 kW 30 kW Input voltage range 304 - 437 V / 320 - 460 V Max. input current 34.2 A / 32.5 A 45.6 A / 43.3 A Output AC (Back-up) Rated output power 15 kW 20 kW Max. apparent output power 1.6 time of rated power, 10 s Back-up switch time ① < 10 ms Rated output voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated frequency 50 Hz / 60 Hz Rated o",
+  "created_at": "2026-11-28T00:46:11.718307+00:00"
+ },
+ {
+  "id": "f98b05a2-3948-4e84-9b72-e48701495054",
+  "catalog_id": "1a1e7af8-1d20-4168-a95f-facd36f5380b",
+  "page": 2,
+  "content": "ime of rated power, 10 s Back-up switch time ① < 10 ms Rated output voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated frequency 50 Hz / 60 Hz Rated output current 22.8 A / 21.7 A 30.4 A / 28.9 A Max. AC passthrough current 34.2 A / 32.5 A 45.6 A / 43.3 A THDv (@linear load) < 3% Input AC (Generator side) Max. input power 15 kW 20 kW Rated input current 22.8 A / 21.7 A 30.4 A / 28.9 A Rated input voltage 3/N/PE, 220 V / 380 V, 230 V / 400 V Rated input frequency 50 Hz / 60 Hz Efficiency Max. efficiency 97.7% EU efficiency 97.5% BAT charged by PV / AC max. efficiency 98.5% / 97.2% Battery discharged efficiency 97.2% Protection Surge protection DC Type II / AC Type II (Optional) Output over current protection Yes Insulation resistance monitoring Yes Residual current detection Yes Integrated PV switch Yes DC reverse-polarity protection Yes Protection class / Over voltage category I / II (PV and BAT), III (MAINS and BACKUP and GEN) Anti-islanding protection Yes General Data Max. power per phase 40% rated power Dimensions (W × H × D) 563 × 546 × 250 mm Weight 35.2 kg Inverter topology Non-isolated Self-consumption < 25 W Operating temperature range -25 ~ +60°C Relative humidity 0 - 100% Ingress protection IP66 Noise emission (typical) < 65 dB(A) Cooling concept Intelligent redundant fan-cooling Max. operation altitude 2000 m Grid con",
+  "created_at": "2026-11-28T00:46:11.718307+00:00"
+ },
+ {
+  "id": "13a67f2a-719e-4cb6-94c1-7125ce424e7a",
+  "catalog_id": "1a1e7af8-1d20-4168-a95f-facd36f5380b",
+  "page": 2,
+  "content": " Ingress protection IP66 Noise emission (typical) < 65 dB(A) Cooling concept Intelligent redundant fan-cooling Max. operation altitude 2000 m Grid connection standard EN 50549-1/-10, VDE4105, CEI 0-21, CEI 0-16, NC-RFG TypeB, NRS 097-2-1, L TU-1, G99, PEA Safety / EMC standard IEC/EN 62109-1/-2, IEC/EN 61000-6-1/-2/-3/-4 Features PV connection MC4 connector Battery connection Lever terminal AC connection OT terminal Display 7.0\" LCD display & Bluetooth + APP Communication interface Standard: WIFI+LAN+Bluetooth, CAN-BMS, CAN-Parallel×2, RS485-Meter, RS485, DRM, DI, DO×3 DATASHEET Models 15K 20K ① From On-Grid Mode to Off-Grid Mode: For a single inverter system, switchover time <10ms. For a parallel system which consists of up to 6 inverters, switchover time <20ms. If customer wishes to connect more than 6 inverters in parallel, please contact Solis Technical Team.",
+  "created_at": "2026-11-28T00:46:11.718307+00:00"
  }
 ]

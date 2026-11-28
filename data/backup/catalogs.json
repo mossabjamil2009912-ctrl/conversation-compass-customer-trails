@@ -216,18 +216,6 @@
   "created_at": "2026-11-04T18:28:20.313958+00:00"
  },
  {
-  "id": "bd598645-5c2f-4467-b40c-26480a774bf7",
-  "title": "محول سوليس الهجين S6-EH3P(75-125)K",
-  "description": "سلسلة محولات Solis الهجينة عالية الجهد ثلاثية الطور بقدرات تبدأ من 75 حتى 125 كيلوواط، تدعم تطبيقات التخزين الكبيرة مع كفاءة تحويل تصل إلى 97.5% وزمن استجابة فائق للنسخ الاحتياطي.",
-  "keywords": "سوليس, Solis, S6-EH3P, Solarator, محول هجين, Hybrid Inverter, Ginlong, محولات طاقة شمسية, 75K, 125K, تخزين طاقة, ثلاثي الأطوار, Three Phase Inverter",
-  "category_id": "9fc9933a-7d0f-498d-9562-68f2be0d9c5e",
-  "language": "en",
-  "file_path": "files/bd598645-5c2f-4467-b40c-26480a774bf7.pdf",
-  "cover_path": "covers/bd598645-5c2f-4467-b40c-26480a774bf7.jpg",
-  "page_count": 2,
-  "created_at": "2026-11-04T18:28:19.203873+00:00"
- },
- {
   "id": "9fc8b985-eddc-4010-945a-385b1e6c747c",
   "title": "محول ليو باور الهجين 2012EMH",
   "description": "إنفيرتر هجين أحادي الطور بقدرة 1600 واط وجهد 12 فولت، يتميز بشاشة لمس ملونة وتقنية MPPT متطورة لشحن البطاريات من الطاقة الشمسية والشبكة بكفاءة عالية.",
@@ -456,18 +444,6 @@
   "created_at": "2026-11-04T18:26:04.297484+00:00"
  },
  {
-  "id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
-  "title": "محول سوليس الهجين S6-EH3P(75-125)K",
-  "description": "سلسلة محولات سوليس الهجينة ثلاثية الطور بقدرات تتراوح من 75 إلى 125 كيلوواط، مصممة لأنظمة الطاقة الشمسية مع دعم تخزين البطاريات عالية الجهد والتبديل السريع للطاقة الاحتياطية.",
-  "keywords": "سوليس, Solis, S6-EH3P(75-125)K10-NV-YD-H, محول هجين, إنفرتر طاقة شمسية, Hybrid Inverter, ثلاثي الطور, Three Phase Inverter, تخزين الطاقة",
-  "category_id": "9fc9933a-7d0f-498d-9562-68f2be0d9c5e",
-  "language": "ar",
-  "file_path": "files/84d82139-0ec8-4ef1-beeb-48889b0f5588.pdf",
-  "cover_path": "covers/84d82139-0ec8-4ef1-beeb-48889b0f5588.jpg",
-  "page_count": 2,
-  "created_at": "2026-11-04T18:27:11.966859+00:00"
- },
- {
   "id": "6cbe8762-b0f9-4588-9a57-8dc9d79188fe",
   "title": "محول دايا الهجين SUN-12/18K-SG01LP1-EU-AM3-P",
   "description": "محول طاقة شمسية هجين أحادي الطور بقدرات تتراوح من 12 إلى 18 كيلوواط، يتميز بشاشة لمس ذكية وتصنيف حماية IP65 مع إمكانية التوصيل المتوازي حتى 16 وحدة.",
@@ -490,18 +466,6 @@
   "cover_path": "covers/5e2da2ef-a2f4-4f70-a210-dad46e521b4b.jpg",
   "page_count": 2,
   "created_at": "2026-11-04T18:26:06.208812+00:00"
- },
- {
-  "id": "49cb9099-2171-490c-ac22-b5f10619e19a",
-  "title": "محول سوليس الهجين S6-EH2P(5-8)K02-SV-YD-L",
-  "description": "محول طاقة شمسية هجين أحادي الطور بجهد منخفض يدعم التوازي حتى 6 وحدات، ويتميز بشاشة تعمل باللمس مقاس 7 بوصات وحماية IP66 للاستخدام الخارجي الشاق.",
-  "keywords": "سوليس, Solis, S6-EH2P(5-8)K02-SV-YD-L, Solarator Series, محول هجين, انفيرتر هجين, Hybrid Inverter, Ginlong Technologies, Solis S6",
-  "category_id": "9fc9933a-7d0f-498d-9562-68f2be0d9c5e",
-  "language": "en",
-  "file_path": "files/49cb9099-2171-490c-ac22-b5f10619e19a.pdf",
-  "cover_path": "covers/49cb9099-2171-490c-ac22-b5f10619e19a.jpg",
-  "page_count": 2,
-  "created_at": "2026-11-04T18:26:04.550682+00:00"
  },
  {
   "id": "38142be8-cfe7-424a-8d35-b5860d1ccb47",
@@ -538,6 +502,18 @@
   "cover_path": "covers/176a91f3-cbdf-4c44-8c3f-987c16b19c5b.jpg",
   "page_count": 2,
   "created_at": "2026-11-04T18:26:03.445498+00:00"
+ },
+ {
+  "id": "84d82139-0ec8-4ef1-beeb-48889b0f5588",
+  "title": "محول سوليس الهجين S6-EH3P(75-125)K",
+  "description": "سلسلة محولات سوليس الهجينة ثلاثية الطور بقدرات تتراوح من 75 إلى 125 كيلوواط، مصممة لأنظمة الطاقة الشمسية مع دعم تخزين البطاريات عالية الجهد والتبديل السريع للطاقة الاحتياطية.",
+  "keywords": "سوليس, Solis, S6-EH3P(75-125)K10-NV-YD-H, محول هجين, إنفرتر طاقة شمسية, Hybrid Inverter, ثلاثي الطور, Three Phase Inverter, تخزين الطاقة",
+  "category_id": "9fc9933a-7d0f-498d-9562-68f2be0d9c5e",
+  "language": "en",
+  "file_path": "files/84d82139-0ec8-4ef1-beeb-48889b0f5588-20261128.pdf",
+  "cover_path": "covers/84d82139-0ec8-4ef1-beeb-48889b0f5588-20261128.jpg",
+  "page_count": 2,
+  "created_at": "2026-11-04T18:27:11.966859+00:00"
  },
  {
   "id": "1ea641a2-6e73-45e7-92fc-5203c71a8623",
@@ -754,5 +730,41 @@
   "cover_path": "covers/edec51d8-3ea8-4507-ae98-d37a6bc344bb-20260911.jpg",
   "page_count": 2,
   "created_at": "2026-11-04T18:28:22.591718+00:00"
+ },
+ {
+  "id": "49cb9099-2171-490c-ac22-b5f10619e19a",
+  "title": "محول سوليس الهجين S6-EH2P(5-8)K02-SV-YD-L",
+  "description": "محول طاقة شمسية هجين أحادي الطور بجهد منخفض يدعم التوازي حتى 6 وحدات، ويتميز بشاشة تعمل باللمس مقاس 7 بوصات وحماية IP66 للاستخدام الخارجي الشاق.",
+  "keywords": "سوليس, Solis, S6-EH2P(5-8)K02-SV-YD-L, Solarator Series, محول هجين, انفيرتر هجين, Hybrid Inverter, Ginlong Technologies, Solis S6",
+  "category_id": "9fc9933a-7d0f-498d-9562-68f2be0d9c5e",
+  "language": "en",
+  "file_path": "files/49cb9099-2171-490c-ac22-b5f10619e19a-20261128.pdf",
+  "cover_path": "covers/49cb9099-2171-490c-ac22-b5f10619e19a-20261128.jpg",
+  "page_count": 2,
+  "created_at": "2026-11-04T18:26:04.550682+00:00"
+ },
+ {
+  "id": "bd598645-5c2f-4467-b40c-26480a774bf7",
+  "title": "محول سوليس الهجين S6-EH3P(75-125)K",
+  "description": "سلسلة محولات Solis الهجينة عالية الجهد ثلاثية الطور بقدرات تبدأ من 75 حتى 125 كيلوواط، تدعم تطبيقات التخزين الكبيرة مع كفاءة تحويل تصل إلى 97.5% وزمن استجابة فائق للنسخ الاحتياطي.",
+  "keywords": "سوليس, Solis, S6-EH3P, Solarator, محول هجين, Hybrid Inverter, Ginlong, محولات طاقة شمسية, 75K, 125K, تخزين طاقة, ثلاثي الأطوار, Three Phase Inverter",
+  "category_id": "9fc9933a-7d0f-498d-9562-68f2be0d9c5e",
+  "language": "en",
+  "file_path": "files/bd598645-5c2f-4467-b40c-26480a774bf7-20261128.pdf",
+  "cover_path": "covers/bd598645-5c2f-4467-b40c-26480a774bf7-20261128.jpg",
+  "page_count": 2,
+  "created_at": "2026-11-04T18:28:19.203873+00:00"
+ },
+ {
+  "id": "1a1e7af8-1d20-4168-a95f-facd36f5380b",
+  "title": "محول سوليس الهجين S6-EH3P(15-20)K-H",
+  "description": "الكتالوج الرسمي العالمي V4.2، إصدار نوفمبر 2026، للموديلين 15 و20 كيلو وات.",
+  "keywords": "Solis سوليس S6-EH3P15K-H S6-EH3P20K-H 15 20 Global V4.2",
+  "category_id": "9fc9933a-7d0f-498d-9562-68f2be0d9c5e",
+  "language": "en",
+  "file_path": "files/1a1e7af8-1d20-4168-a95f-facd36f5380b-20261128.pdf",
+  "cover_path": "covers/1a1e7af8-1d20-4168-a95f-facd36f5380b-20261128.jpg",
+  "page_count": 2,
+  "created_at": "2026-11-28T00:46:11.599911+00:00"
  }
 ]
