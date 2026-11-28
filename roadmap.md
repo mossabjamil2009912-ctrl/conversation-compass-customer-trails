@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Correct matched LiPower 2012EMH/BZ6248SMH specifications in catalog and nine bot fallback arrays; active workflow readback verified, both signed-in quotes show corrected MPPT/efficiency, 225 tests passed, backups exported. Existing PDFs and sizing quantities retained.
 - [x] Audit Pylontech: refreshed Fidus Plus EN-SD-261026 PDF and two searchable profiles, corrected eight item specs, synchronized exact M1D 18.0864 kWh in app/bot/settings; 219 tests passed, signed-in specifications/PDF and 11-unit M1D quote verified; backups refreshed. Publication remains user-controlled.
 - [x] Reconnect GitHub API after the latest workspace move (Nov 28 01:53 UTC); repository access verified HTTP 200, daily backup schedules active, backup job reads the linked credentials.
 - [x] Reconnect n8n after the latest workspace move (Nov 28 01:53 UTC); workflow "ACTES WhatsApp Bot v35" active (version 110), cabinet value 112.5 confirmed.
