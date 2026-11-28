@@ -1,7 +1,7 @@
 # Roadmap
-- [ ] Connect GitHub API in the new workspace (Nov 28) and verify repository access.
-- [ ] Connect n8n in the new workspace (Nov 28) and verify workflow access.
-- [ ] Match inverter specifications and sizing limits to current Deye/Solis PDFs, synchronize app/bot defaults and saved formulas, test and refresh backups.
+- [x] Connect GitHub API in the new workspace (Nov 28) and verify repository access.
+- [x] Connect n8n in the new workspace (Nov 28) and verify workflow access.
+- [x] Match confirmed inverter specifications and sizing limits to current Deye/Solis PDFs; synchronized app/bot defaults and saved formulas, refreshed backups, 209 tests passed and signed-in Deye 50 quote verified.
 - [x] Refresh matching Solis 6/8/20/80/125 datasheets in bot/platform, rebuild search/profiles and export backups; preserve 12/30/50 model-specific files.
 - [x] Refresh Deye: five matching series, eight bot PDFs and ten platform records; regenerated chunks/profiles, saved catalog snapshots and verified all URLs plus seven tests.
 - [ ] Publish refreshed bot datasheets and device-cache update (blocked: user must publish).
@@ -49,6 +49,6 @@
 - [x] Import code from GitHub repo conversation-compass-1d5f54f3
 - [x] Recreate database tables + import Nov 25 backup (all row counts match) + upload 141 stored files
 - [x] Enter dashboard password, bot secret, flow PIN
-- [ ] Reconnect GitHub API and n8n connectors (blocked: user must connect in this project)
+- [x] Reconnect GitHub API and n8n connectors (completed in the new workspace Nov 28)
 - [ ] Point n8n bot at this project's published address (blocked: publish + user decision)
 - [ ] Rebuild catalog search pages (not in backup; regenerate from catalog admin)

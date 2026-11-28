@@ -65,3 +65,4 @@ use the editor.
 - HV storage choice: `src/lib/storage.ts` ↔ bot `ACTES_STORAGE_*` — change together.
 - Replace catalog PDFs through password-checked `replaceCatalogDocument`, with versioned storage paths and rebuilt chunks/profiles; device PDF caches compare object paths so updates replace stale offline copies.
 - Include catalog_chunks in source backups/imports after catalogs, excluding generated fts, so restored PDF search retains the current document text.
+- Datasheet refreshes synchronize catalog specs, saved formulas and app/bot defaults; use usable PV Input, not PV Access, to avoid oversizing.
