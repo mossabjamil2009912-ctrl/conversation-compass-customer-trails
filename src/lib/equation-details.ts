@@ -53,7 +53,7 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
     const hithium = /BAT_(HITHIUM_16K|FIDUS_16K)/.test(key);
     const kwh = /BAT_PYLON_M1D_/.test(key) ? f.m1dKwh : /BAT_PYLON_REEFMAGIC_/.test(key) ? f.reefKwh : /BAT_PYLON_M1_/.test(key) ? f.m1Kwh : /BAT_PYLON_M5_/.test(key) ? f.m5Kwh
       : key === "CAB_HITHIUM_112" ? f.cabKwh : key === "CAB_PYLON_261" ? 261 : key === "CAB_PYLON_313" ? 313
-      : hithium ? f.batKwh : /BAT_UF5000|فيدوس برو|fidus\s*pro/i.test(`${key} ${line.name}`) ? 5.12 : null;
+      : key === "BAT_FIDUS_16K" ? 16.1 : hithium ? f.batKwh : /BAT_UF5000|فيدوس برو|fidus\s*pro/i.test(`${key} ${line.name}`) ? 5.12 : null;
     const unit = cabinet ? "كبينة" : "بطارية";
     const steps = [`العدد المعتمد في العرض = ${line.qty} ${unit}`];
     if (kwh && kwh > 0) {
@@ -69,8 +69,10 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
           steps.push(`العدد حسب السعة = ⌈${n(night)} ÷ ${n(kwh)}⌉ = ${Math.ceil(night / kwh - 1e-9)}`, `الحد الأدنى لهذا النوع = ${min} بطارية`);
           if (m1d || reef) { const max = m1d ? f.m1dMaxBat : f.reefMaxBat; steps.push(`عدد الكنترولات = ⌈${line.qty} ÷ ${max}⌉ = ${Math.ceil(line.qty / max)} (كنترول لكل ${max} بطارية)`); }
         } else if (hithium) {
-          const c = Math.max(1, Math.ceil(night / (kwh * f.dod) - 1e-9));
-          steps.push(`عدد البطاريات = ⌈استهلاك الليل ÷ (سعة البطارية × DoD)⌉ = ⌈${n(night)} ÷ (${n(kwh)} × ${f.dod})⌉ = ${c}`, ...(hv ? [`الحد الأدنى لبطاريات HV = ${f.hvMinBat}`] : []));
+          // Brand swaps preserve the conservative shared sizing count; report the actual Fidus energy separately.
+          const designKwh = key === "BAT_FIDUS_16K" ? f.batKwh : kwh;
+          const c = Math.max(1, Math.ceil(night / (designKwh * f.dod) - 1e-9));
+          steps.push(`عدد البطاريات = ⌈استهلاك الليل ÷ (سعة البطارية × DoD)⌉ = ⌈${n(night)} ÷ (${n(designKwh)} × ${f.dod})⌉ = ${c}`, ...(hv ? [`الحد الأدنى لبطاريات HV = ${f.hvMinBat}`] : []));
         }
       }
       steps.push(`إجمالي سعة التخزين = العدد × سعة ${cabinet ? "الكبينة" : "البطارية"} = ${line.qty} × ${n(kwh)} = ${n(line.qty * kwh)} kWh`);

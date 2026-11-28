@@ -420,18 +420,6 @@
   "created_at": "2026-11-04T18:26:04.573155+00:00"
  },
  {
-  "id": "4c03ccf8-8362-438f-9960-7acad6a786fe",
-  "title": "بطارية بايلونتك فيدوس بلس Fidus Battery Plus",
-  "description": "نظام تخزين طاقة ليثيوم متطور بسعة 16 كيلو واط ساعة، يتميز بتصميم متين مقاوم للعوامل الجوية IP65 ونظام إطفاء حريق مدمج مع دعم العمل في الظروف القاسية.",
-  "keywords": "Pylontech, Fidus Battery Plus, FB-L-16, FB-L-16-Pro, بايلون تيك, بطارية ليثيوم, تخزين طاقة شمسية, Lithium Battery, ESS",
-  "category_id": "7c97bef4-e36e-4bb2-b477-cbf9af7d9387",
-  "language": "en",
-  "file_path": "files/4c03ccf8-8362-438f-9960-7acad6a786fe.pdf",
-  "cover_path": "covers/4c03ccf8-8362-438f-9960-7acad6a786fe.jpg",
-  "page_count": 2,
-  "created_at": "2026-11-04T18:26:04.344079+00:00"
- },
- {
   "id": "39fd8c02-79c4-4b72-bfb2-6ab54c2423fd",
   "title": "نظام تخزين الطاقة هيرو إي MaxPower 16",
   "description": "نظام تخزين طاقة منزلي متطور بسعة 16076.8 واط ساعي وجهد 51.2 فولت، يتميز بخلايا HiTHIUM وعمر افتراضي يصل إلى 11000 دورة مع إمكانية التوسع حتى 16 بطارية.",
@@ -480,18 +468,6 @@
   "created_at": "2026-11-04T18:26:05.017352+00:00"
  },
  {
-  "id": "3b1dbcc4-51fe-44f6-901f-5a211e069a2f",
-  "title": "بطارية بايلونتك فيدوس بلس FB-L-16",
-  "description": "بطارية ليثيوم متطورة مصممة للظروف القاسية مع حماية متعددة الطبقات ووحدة إخماد حريق مدمجة، تدعم التركيب المرن والمراقبة الذكية عبر التطبيق.",
-  "keywords": "فيدوس, Fidus Battery Plus, FB-L-16, FB-L-16-Pro, بطارية ليثيوم, تخزين طاقة, Pylontech, بايلونتك, LiFePO4",
-  "category_id": "7c97bef4-e36e-4bb2-b477-cbf9af7d9387",
-  "language": "ar",
-  "file_path": "files/3b1dbcc4-51fe-44f6-901f-5a211e069a2f.pdf",
-  "cover_path": "covers/3b1dbcc4-51fe-44f6-901f-5a211e069a2f.jpg",
-  "page_count": 2,
-  "created_at": "2026-11-04T18:26:05.278074+00:00"
- },
- {
   "id": "176a91f3-cbdf-4c44-8c3f-987c16b19c5b",
   "title": "محول ليو باور الهجين BZ11048SMH",
   "description": "محول طاقة شمسية هجين بقدرة 11 كيلو واط وجهد 48 فولت يتميز بموجة جيبية نقية ونظام شحن MPPT مزدوج، يدعم التوازي والربط مع بطاريات الليثيوم.",
@@ -514,6 +490,30 @@
   "cover_path": "covers/84d82139-0ec8-4ef1-beeb-48889b0f5588-20261128.jpg",
   "page_count": 2,
   "created_at": "2026-11-04T18:27:11.966859+00:00"
+ },
+ {
+  "id": "4c03ccf8-8362-438f-9960-7acad6a786fe",
+  "title": "بطارية بايلونتك فيدوس بلس Fidus Battery Plus",
+  "description": "نظام تخزين طاقة ليثيوم متطور بسعة 16 كيلو واط ساعة، يتميز بتصميم متين مقاوم للعوامل الجوية IP65 ونظام إطفاء حريق مدمج مع دعم العمل في الظروف القاسية.",
+  "keywords": "Pylontech, Fidus Battery Plus, FB-L-16, FB-L-16-Pro, بايلون تيك, بطارية ليثيوم, تخزين طاقة شمسية, Lithium Battery, ESS",
+  "category_id": "7c97bef4-e36e-4bb2-b477-cbf9af7d9387",
+  "language": "en",
+  "file_path": "files/4c03ccf8-8362-438f-9960-7acad6a786fe-20261128.pdf",
+  "cover_path": "covers/4c03ccf8-8362-438f-9960-7acad6a786fe-20261128.jpg",
+  "page_count": 2,
+  "created_at": "2026-11-04T18:26:04.344079+00:00"
+ },
+ {
+  "id": "3b1dbcc4-51fe-44f6-901f-5a211e069a2f",
+  "title": "بطارية بايلونتك فيدوس بلس FB-L-16",
+  "description": "بطارية ليثيوم متطورة مصممة للظروف القاسية مع حماية متعددة الطبقات ووحدة إخماد حريق مدمجة، تدعم التركيب المرن والمراقبة الذكية عبر التطبيق.",
+  "keywords": "فيدوس, Fidus Battery Plus, FB-L-16, FB-L-16-Pro, بطارية ليثيوم, تخزين طاقة, Pylontech, بايلونتك, LiFePO4",
+  "category_id": "7c97bef4-e36e-4bb2-b477-cbf9af7d9387",
+  "language": "en",
+  "file_path": "files/3b1dbcc4-51fe-44f6-901f-5a211e069a2f-20261128.pdf",
+  "cover_path": "covers/3b1dbcc4-51fe-44f6-901f-5a211e069a2f-20261128.jpg",
+  "page_count": 2,
+  "created_at": "2026-11-04T18:26:05.278074+00:00"
  },
  {
   "id": "1ea641a2-6e73-45e7-92fc-5203c71a8623",

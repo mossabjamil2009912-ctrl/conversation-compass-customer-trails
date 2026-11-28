@@ -453,5 +453,47 @@
   "page": 2,
   "content": "PRODUCT DETAILS Model HeroEE 16 LiFePO4 16076.8Wh 314Ah 51.2[VDC] 11000 cycles@(25℃， 100%DOD， 0.5P ,@70%SOH) Overtemperature/Undertemperature/Overcharge/ Overcurrent/Short Circuit/Undervoltage Charging： 0℃~40℃ Discharging： -20℃~40℃ -20℃~60℃ CC-CV 43.2~58.4[VDC] 43.2~58.4[VDC] 100A 90% 200A 10%~90% Battery Type Battery Capacity Cell Capacity Rated Voltage Battery Cycles Protection Operating Temperature Humidity Storage Temperature Charge Mode Charge Voltage Range Discharge Voltage Range Recommend Charge/Discharge Current DOD Maximum Charge/Discharge Current Certiﬁcation Net Weight/Dimensions 110kg / L540.6*W240*H781.2mm CE， CB， UN38.3， IEC 62619 website Business Cooperation https://www.hero-ee.com heroee@hithium.com Shenzhen Hithium Hero Energy Equity Technology Co., Ltd 601 Room, Building 2,San Yi Yun Du Industrial Park, Longhua New District IP30 LCD Touchscreen Up to 16 batteries in parallel,256KWh CAN/RS485/RS232 Ingress Protection Level Built-in Screen Scalable Built-in Communication Ports *The arove are for reference only， the speciﬁcations sheets shall prevail",
   "created_at": "2026-11-28T01:30:33.573401+00:00"
+ },
+ {
+  "id": "a5c03035-30be-4ab6-8c22-1d718deef628",
+  "catalog_id": "4c03ccf8-8362-438f-9960-7acad6a786fe",
+  "page": 1,
+  "content": "Low Voltage Battery Fidus Battery Plus en.pylontech.com.cn | sales@pylontech.com.cn Superior Safety & Reliability • Multi-layer protection design with a built-in ﬁre suppression module Flexible Installation Options • Supports both wall-mounted and ﬂoor-standing installations Built for Harsh Environments • Rated IP65 with C5-M anti-corrosion protection Smart Monitoring & Maintenance • Real-time system monitoring through APP and LED display",
+  "created_at": "2026-11-28T01:43:57.808823+00:00"
+ },
+ {
+  "id": "8762e1b5-19ed-44a9-8ceb-4dd392078618",
+  "catalog_id": "4c03ccf8-8362-438f-9960-7acad6a786fe",
+  "page": 2,
+  "content": "Model Nominal Voltage (VDC) Nominal Capacity (kWh) Usable Capacity (kWh) Depth of Discharge* Dimension (W*D*H mm) Weight (kg) Discharge Voltage (VDC) Charge Voltage / Charge Upper Voltage (VDC) Communication port Conﬁguration (maximum quantity in one battery group) Conﬁguration (maximum strings)** Working Temperature (°C) Charge*** Working Temperature (°C) Discharge*** Storage Temperature (°C) Protective Class IP Rating Anti-corrosion Humidity (%, RH, No Condensation) Altitude (m) Interaction Fire extinguishing / Fireﬁghting Design Life (@25°C) Cycle Life (@25°C)**** Certiﬁcation 51.2 16.1 16.1 100% 435*240*900 42.5~57.6 56.8~57.6 188/200 300A@15s CAN/RS485 16 6 -20~60 I IP65 C5-M 5~95% ≤4000 Display screen/Bluetooth and WIFI Aerosol 10 Years 8,000+ IEC62619/IEC63056/UN38.3/EMC/CE *The battery supports 100% DoD operation and can deliver the rated capacity at 25°C @ 0.2C. The default SOC lower limit is 5%, which can be adjusted as needed. ** When installing multiple batteries, the LV-HUB-V2 product is required to enable parallel connection of multiple batteries. The LV-HUB-V2 serves as the master unit, with a maximum of 15 batteries per group. *** In low and high temperature section",
+  "created_at": "2026-11-28T01:43:57.808823+00:00"
+ },
+ {
+  "id": "09622794-3626-46f1-895e-27fb760bfac1",
+  "catalog_id": "4c03ccf8-8362-438f-9960-7acad6a786fe",
+  "page": 2,
+  "content": "tion of multiple batteries. The LV-HUB-V2 serves as the master unit, with a maximum of 15 batteries per group. *** In low and high temperature section, BMS will reduce the recommended current and need to be used with reduced power; In the range of -20°C to 0°C, charging is permitted after the battery temperature is raised above 0°C via the heating function. **** 25℃/0.2C, for details, please seek technical support from Pylontech. EN-SD-261026 FB-L-16 FB-L-16-Pro 120 122 0~55 -20~55 -20~55 (self-heating) -20~55 (self-heating) LOW VOLTAGE BATTERY / FIDUS BATTERY PLUS Fidus Battery Plus Charge/ Discharge (A) (Normal) (Peak)",
+  "created_at": "2026-11-28T01:43:57.808823+00:00"
+ },
+ {
+  "id": "4253a25b-6e8f-44bb-a355-0e79b845e6c0",
+  "catalog_id": "3b1dbcc4-51fe-44f6-901f-5a211e069a2f",
+  "page": 1,
+  "content": "Low Voltage Battery Fidus Battery Plus en.pylontech.com.cn | sales@pylontech.com.cn Superior Safety & Reliability • Multi-layer protection design with a built-in ﬁre suppression module Flexible Installation Options • Supports both wall-mounted and ﬂoor-standing installations Built for Harsh Environments • Rated IP65 with C5-M anti-corrosion protection Smart Monitoring & Maintenance • Real-time system monitoring through APP and LED display",
+  "created_at": "2026-11-28T01:44:07.600306+00:00"
+ },
+ {
+  "id": "caeefdab-d0c1-4a70-80d2-ff2353d8a64d",
+  "catalog_id": "3b1dbcc4-51fe-44f6-901f-5a211e069a2f",
+  "page": 2,
+  "content": "Model Nominal Voltage (VDC) Nominal Capacity (kWh) Usable Capacity (kWh) Depth of Discharge* Dimension (W*D*H mm) Weight (kg) Discharge Voltage (VDC) Charge Voltage / Charge Upper Voltage (VDC) Communication port Conﬁguration (maximum quantity in one battery group) Conﬁguration (maximum strings)** Working Temperature (°C) Charge*** Working Temperature (°C) Discharge*** Storage Temperature (°C) Protective Class IP Rating Anti-corrosion Humidity (%, RH, No Condensation) Altitude (m) Interaction Fire extinguishing / Fireﬁghting Design Life (@25°C) Cycle Life (@25°C)**** Certiﬁcation 51.2 16.1 16.1 100% 435*240*900 42.5~57.6 56.8~57.6 188/200 300A@15s CAN/RS485 16 6 -20~60 I IP65 C5-M 5~95% ≤4000 Display screen/Bluetooth and WIFI Aerosol 10 Years 8,000+ IEC62619/IEC63056/UN38.3/EMC/CE *The battery supports 100% DoD operation and can deliver the rated capacity at 25°C @ 0.2C. The default SOC lower limit is 5%, which can be adjusted as needed. ** When installing multiple batteries, the LV-HUB-V2 product is required to enable parallel connection of multiple batteries. The LV-HUB-V2 serves as the master unit, with a maximum of 15 batteries per group. *** In low and high temperature section",
+  "created_at": "2026-11-28T01:44:07.600306+00:00"
+ },
+ {
+  "id": "89358b69-f841-4a37-83ae-7c8256882bc0",
+  "catalog_id": "3b1dbcc4-51fe-44f6-901f-5a211e069a2f",
+  "page": 2,
+  "content": "tion of multiple batteries. The LV-HUB-V2 serves as the master unit, with a maximum of 15 batteries per group. *** In low and high temperature section, BMS will reduce the recommended current and need to be used with reduced power; In the range of -20°C to 0°C, charging is permitted after the battery temperature is raised above 0°C via the heating function. **** 25℃/0.2C, for details, please seek technical support from Pylontech. EN-SD-261026 FB-L-16 FB-L-16-Pro 120 122 0~55 -20~55 -20~55 (self-heating) -20~55 (self-heating) LOW VOLTAGE BATTERY / FIDUS BATTERY PLUS Fidus Battery Plus Charge/ Discharge (A) (Normal) (Peak)",
+  "created_at": "2026-11-28T01:44:07.600306+00:00"
  }
 ]

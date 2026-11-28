@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Audit Pylontech: refreshed Fidus Plus EN-SD-261026 PDF and two searchable profiles, corrected eight item specs, synchronized exact M1D 18.0864 kWh in app/bot/settings; 219 tests passed, signed-in specifications/PDF and 11-unit M1D quote verified; backups refreshed. Publication remains user-controlled.
 - [x] Reconnect GitHub API after the latest workspace move (Nov 28 01:32 UTC); repository access verified HTTP 200.
 - [x] Reconnect n8n after the latest workspace move (Nov 28 01:32 UTC); active bot and corrected cabinet value verified.
 - [x] Audit Hithium/HeroEE matching datasheets: refresh HeroEE 16 PDF/profile, five item specs and 112.5 kWh cabinet capacity in app/bot/settings; 214 tests passed, signed-in specs/PDF verified, backups refreshed. Publication remains user-controlled.

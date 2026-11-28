@@ -1130,36 +1130,6 @@
   "updated_at": "2026-11-20T22:44:13.864058+00:00"
  },
  {
-  "catalog_id": "4c03ccf8-8362-438f-9960-7acad6a786fe",
-  "summary_ar": "بايلونتك فيدوس باتري بلس هو نظام بطارية ليثيوم بسعة 16.076 كيلوواط ساعة لتخزين الطاقة المنزلية، بما في ذلك الطاقة الشمسية. يدعم التركيب على الحائط أو الأرضية والمراقبة عبر التطبيق وشاشة LED، ويتميز بحماية IP65 وحماية متعددة الطبقات مع إطفاء حريق بالهباء الجوي اختياري.",
-  "summary_en": "Pylontech Fidus Battery Plus is a 16.076 kWh lithium battery system for home energy storage, including solar energy storage. It supports wall-mounted or floor-standing installation, app and LED monitoring, and an IP65 enclosure with multi-layer protection and optional aerosol fire suppression.",
-  "specs": {
-   "specs": [
-    {
-     "model": "FB-L-16",
-     "key_specs": "Shared battery specifications: nominal voltage 51.2 Vdc; nominal/usable capacity 16.076/16.076 kWh; DoD 100% (default minimum SOC 5%, adjustable); discharge voltage 40–56.8 Vdc; charge voltage 56–56.8 Vdc; maximum continuous charge/discharge current 200/200 A; peak 300 A for 15 s; dimensions 435 × 240 × 900 mm (W×D×H); weight 130 kg; IP65; C5-M anti-corrosion; CAN/RS485; cycle life 8,000 at 25°C; design life 15 years at 25°C (not a stated warranty)."
-    },
-    {
-     "model": "FB-L-16-Pro",
-     "key_specs": "Shared battery specifications: nominal voltage 51.2 Vdc; nominal/usable capacity 16.076/16.076 kWh; DoD 100% (default minimum SOC 5%, adjustable); discharge voltage 40–56.8 Vdc; charge voltage 56–56.8 Vdc; maximum continuous charge/discharge current 200/200 A; peak 300 A for 15 s; dimensions 435 × 240 × 900 mm (W×D×H); weight 130 kg; IP65; C5-M anti-corrosion; CAN/RS485; cycle life 8,000 at 25°C; design life 15 years at 25°C (not a stated warranty)."
-    },
-    {
-     "model": "LV-HUB-V2",
-     "key_specs": "Accessory required for parallel connection in multi-group setups; acts as master. Battery configuration table lists 20 batteries per group and 6 strings, while the multi-group footnote specifies a maximum of 19 batteries per group."
-    }
-   ],
-   "models": [
-    "FB-L-16",
-    "FB-L-16-Pro",
-    "LV-HUB-V2"
-   ],
-   "summary_ar": "بايلونتك فيدوس باتري بلس هو نظام بطارية ليثيوم بسعة 16.076 كيلوواط ساعة لتخزين الطاقة المنزلية، بما في ذلك الطاقة الشمسية. يدعم التركيب على الحائط أو الأرضية والمراقبة عبر التطبيق وشاشة LED، ويتميز بحماية IP65 وحماية متعددة الطبقات مع إطفاء حريق بالهباء الجوي اختياري.",
-   "summary_en": "Pylontech Fidus Battery Plus is a 16.076 kWh lithium battery system for home energy storage, including solar energy storage. It supports wall-mounted or floor-standing installation, app and LED monitoring, and an IP65 enclosure with multi-layer protection and optional aerosol fire suppression.",
-   "product_type": "Lithium battery energy storage system (ESS)"
-  },
-  "updated_at": "2026-11-20T22:44:14.734229+00:00"
- },
- {
   "catalog_id": "37255ed8-4432-43d1-9464-6c3a07b25fb3",
   "summary_ar": "محولات سوليس من سلسلة Solarator هجينة ثلاثية الأطوار وعالية الجهد لتوليد الطاقة الشمسية وتخزينها في البطاريات وتوفير الطاقة الاحتياطية. تتميز بإدارة الشحن والتفريغ بالذكاء الاصطناعي، وتدعم التوسع بالتوصيل المتوازي والربط على جانب التيار المتردد، مع التحويل إلى الطاقة الاحتياطية خلال أقل من 10 مللي ثانية.",
   "summary_en": "Solis Solarator Series three-phase, high-voltage hybrid solar inverters for solar generation, battery storage and backup power. They feature AI-based charging and discharging management, support parallel expansion and AC coupling, and provide backup switching in under 10 ms.",
@@ -1215,29 +1185,29 @@
   "updated_at": "2026-11-20T22:44:22.318025+00:00"
  },
  {
-  "catalog_id": "3b1dbcc4-51fe-44f6-901f-5a211e069a2f",
-  "summary_ar": "بايلونتك فيدوس باتري بلس بطارية ليثيوم لتخزين الطاقة المنزلية، مصممة للظروف القاسية. تدعم التركيب على الحائط أو الأرض والمراقبة عبر التطبيق وشاشة LED، مع حماية متعددة الطبقات ووحدة إخماد حريق مدمجة.",
-  "summary_en": "Pylontech Fidus Battery Plus is a lithium battery for home energy storage, designed for harsh conditions. It supports wall-mounted or floor-standing installation, app and LED monitoring, and multi-layer protection with a built-in fire suppression module.",
+  "catalog_id": "4c03ccf8-8362-438f-9960-7acad6a786fe",
+  "summary_ar": "بطارية بايلونتك Fidus Battery Plus هي نظام تخزين طاقة ليثيوم منخفض الجهد، بسعة اسمية وقابلة للاستخدام تبلغ 16.1 كيلوواط ساعة وجهد 51.2 فولت تيار مستمر. تدعم التركيب الجداري أو الأرضي، وتتميز بحماية IP65 ومقاومة للتآكل C5-M ونظام إطفاء مدمج بالأيروسول، مع المراقبة عبر التطبيق والشاشة. يذكر الكتالوج أكثر من 8,000 دورة وعمرًا تصميميًا يبلغ 10 سنوات عند 25°م.",
+  "summary_en": "Pylontech Fidus Battery Plus offers 16.1 kWh nominal and usable capacity at 51.2 VDC. Designed for wall-mounted or floor-standing installation, it features IP65 protection, C5-M corrosion resistance, built-in aerosol fire suppression, and monitoring through an app and display. The catalog specifies 8,000+ cycles and a 10-year design life at 25°C.",
   "specs": {
    "specs": [
     {
      "model": "FB-L-16",
-     "key_specs": "No model-specific numerical specifications provided in the supplied text."
+     "key_specs": "Nominal voltage: 51.2 VDC; nominal/usable energy: 16.1/16.1 kWh; DoD: 100%; dimensions (W×D×H): 435×240×900 mm; weight: 120 kg; IP65; corrosion protection: C5-M; cycle life: 8,000+ (@25°C, 0.2C); design life: 10 years (@25°C)."
     },
     {
      "model": "FB-L-16-Pro",
-     "key_specs": "No model-specific numerical specifications provided in the supplied text."
+     "key_specs": "Nominal voltage: 51.2 VDC; nominal/usable energy: 16.1/16.1 kWh; DoD: 100%; dimensions (W×D×H): 435×240×900 mm; weight: 122 kg; IP65; corrosion protection: C5-M; cycle life: 8,000+ (@25°C, 0.2C); design life: 10 years (@25°C)."
     }
    ],
    "models": [
     "FB-L-16",
     "FB-L-16-Pro"
    ],
-   "summary_ar": "بايلونتك فيدوس باتري بلس بطارية ليثيوم لتخزين الطاقة المنزلية، مصممة للظروف القاسية. تدعم التركيب على الحائط أو الأرض والمراقبة عبر التطبيق وشاشة LED، مع حماية متعددة الطبقات ووحدة إخماد حريق مدمجة.",
-   "summary_en": "Pylontech Fidus Battery Plus is a lithium battery for home energy storage, designed for harsh conditions. It supports wall-mounted or floor-standing installation, app and LED monitoring, and multi-layer protection with a built-in fire suppression module.",
-   "product_type": "LiFePO4 battery"
+   "summary_ar": "بطارية بايلونتك Fidus Battery Plus هي نظام تخزين طاقة ليثيوم منخفض الجهد، بسعة اسمية وقابلة للاستخدام تبلغ 16.1 كيلوواط ساعة وجهد 51.2 فولت تيار مستمر. تدعم التركيب الجداري أو الأرضي، وتتميز بحماية IP65 ومقاومة للتآكل C5-M ونظام إطفاء مدمج بالأيروسول، مع المراقبة عبر التطبيق والشاشة. يذكر الكتالوج أكثر من 8,000 دورة وعمرًا تصميميًا يبلغ 10 سنوات عند 25°م.",
+   "summary_en": "Pylontech Fidus Battery Plus offers 16.1 kWh nominal and usable capacity at 51.2 VDC. Designed for wall-mounted or floor-standing installation, it features IP65 protection, C5-M corrosion resistance, built-in aerosol fire suppression, and monitoring through an app and display. The catalog specifies 8,000+ cycles and a 10-year design life at 25°C.",
+   "product_type": "Low-voltage lithium battery energy storage system (ESS)"
   },
-  "updated_at": "2026-11-20T22:44:26.878386+00:00"
+  "updated_at": "2026-11-28T01:44:07.331+00:00"
  },
  {
   "catalog_id": "5e2da2ef-a2f4-4f70-a210-dad46e521b4b",
@@ -1348,6 +1318,31 @@
    "product_type": "Single-phase hybrid solar inverter"
   },
   "updated_at": "2026-11-27T07:11:18.215+00:00"
+ },
+ {
+  "catalog_id": "3b1dbcc4-51fe-44f6-901f-5a211e069a2f",
+  "summary_ar": "بطاريات بايلونتك فيدوس بلس لتخزين الطاقة بجهد منخفض، تتميز بحماية متعددة الطبقات وإخماد حريق مدمج بالأيروسول، مع تصنيف حماية IP65 ومقاومة للتآكل C5-M. تدعم التركيب على الحائط أو الأرض والمراقبة الذكية عبر التطبيق والشاشة. يوفر كلا الطرازين جهداً اسمياً 51.2 فولت وسعة اسمية وقابلة للاستخدام 16.1 كيلوواط ساعة.",
+  "summary_en": "Pylontech Fidus Battery Plus batteries feature multi-layer protection with built-in aerosol fire suppression, IP65 protection and C5-M corrosion resistance. They support wall-mounted or floor-standing installation and smart monitoring through an app and display. Both models offer 51.2 V nominal voltage and 16.1 kWh nominal/usable capacity.",
+  "specs": {
+   "specs": [
+    {
+     "model": "FB-L-16",
+     "key_specs": "Nominal voltage: 51.2 VDC; nominal/usable energy: 16.1/16.1 kWh; DoD: 100%; dimensions (W×D×H): 435×240×900 mm; weight: 120 kg; IP65; C5-M; cycle life: 8,000+ at 25°C/0.2C; design life: 10 years at 25°C."
+    },
+    {
+     "model": "FB-L-16-Pro",
+     "key_specs": "Nominal voltage: 51.2 VDC; nominal/usable energy: 16.1/16.1 kWh; DoD: 100%; dimensions (W×D×H): 435×240×900 mm; weight: 122 kg; IP65; C5-M; cycle life: 8,000+ at 25°C/0.2C; design life: 10 years at 25°C."
+    }
+   ],
+   "models": [
+    "FB-L-16",
+    "FB-L-16-Pro"
+   ],
+   "summary_ar": "بطاريات بايلونتك فيدوس بلس لتخزين الطاقة بجهد منخفض، تتميز بحماية متعددة الطبقات وإخماد حريق مدمج بالأيروسول، مع تصنيف حماية IP65 ومقاومة للتآكل C5-M. تدعم التركيب على الحائط أو الأرض والمراقبة الذكية عبر التطبيق والشاشة. يوفر كلا الطرازين جهداً اسمياً 51.2 فولت وسعة اسمية وقابلة للاستخدام 16.1 كيلوواط ساعة.",
+   "summary_en": "Pylontech Fidus Battery Plus batteries feature multi-layer protection with built-in aerosol fire suppression, IP65 protection and C5-M corrosion resistance. They support wall-mounted or floor-standing installation and smart monitoring through an app and display. Both models offer 51.2 V nominal voltage and 16.1 kWh nominal/usable capacity.",
+   "product_type": "Low-voltage lithium energy storage battery"
+  },
+  "updated_at": "2026-11-28T01:44:16.632+00:00"
  },
  {
   "catalog_id": "29f3abd7-93b4-4711-8339-a8ae8301e054",
