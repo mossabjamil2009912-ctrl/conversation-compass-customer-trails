@@ -1,7 +1,7 @@
 // Electrical sizing for the single-line diagram (SLD). Pure functions, no I/O.
 import type { SystemSpec } from "@/lib/pvsyst-calc";
 
-export const PANEL = { w: 720, voc: 48.5, vmp: 40, imp: 15.6, model: "Suntech STP720S-D66/Nsh+ Bifacial TOPCon" };
+export const PANEL = { w: 720, voc: 48.5, vmp: 40.45, imp: 17.81, model: "Suntech STP720S-D66/Nsh+ Bifacial TOPCon" };
 const RHO = 0.0175; // copper Ω·mm²/m
 const COLD = 1.15; // Voc rise at low temperature
 const BREAKERS = [16, 20, 25, 32, 40, 50, 63, 80, 100, 125, 160, 200, 250, 315, 400, 500, 630, 800];
