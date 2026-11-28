@@ -1,4 +1,6 @@
 # Roadmap
+- [ ] Reconnect GitHub API after the latest workspace move (Nov 28 01:32 UTC) and verify access.
+- [ ] Reconnect n8n after the latest workspace move (Nov 28 01:32 UTC) and verify access.
 - [ ] Audit official Hithium/HeroEE model-matching datasheets; refresh verified specifications and calculation values in app/bot, catalog search and backups.
 - [x] Connect GitHub API in the new workspace (Nov 28) and verify repository access.
 - [x] Connect n8n in the new workspace (Nov 28) and verify workflow access.
