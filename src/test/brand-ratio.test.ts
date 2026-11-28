@@ -7,23 +7,24 @@ const solis50 = { key: "INV_SOLIS_50K_3P_HV", name: "", kw: 50, hv: true, three:
 const deye50 = { key: "INV_DEYE_50K_3P_HV", name: "", kw: 50, hv: true, three: true, price: 1 };
 
 describe("DC/AC ratio by brand", () => {
-  it("usable panel input = datasheet input × 0.90 (Solis 50: 96, Deye 50: 65)", () => {
+  it("usable panel input = datasheet input × 0.90 (Solis 50: 96, Deye 50: 80)", () => {
     expect(ratioOf(solis50, f) * 50).toBeCloseTo(86.4);
-    expect(ratioOf(deye50, f) * 50).toBeCloseTo(58.5);
+    expect(ratioOf(deye50, f) * 50).toBeCloseTo(72);
   });
   it("changing the safety factor changes usable input", () => {
     expect(ratioOf(solis50, { ...f, pvSafety: 1 }) * 50).toBeCloseTo(96);
   });
-  it("75 kWp (375 kWh/day) needs one Solis 50 but two Deye 50", () => {
+  it("75 kWp (375 kWh/day) fits one Solis 50 and one updated Deye 50", () => {
     expect(unitsFor(solis50, 375, 0, f)).toBe(1);
-    expect(unitsFor(deye50, 375, 0, f)).toBe(2);
+    expect(unitsFor(deye50, 375, 0, f)).toBe(1);
   });
 });
 
 describe("inverter count within real pvMax", () => {
-  it("Deye 30 HV: 70.36 kWp → 2 units (≤ 2×39 real), not 3", async () => {
+  it("Deye 30 HV: uses the updated 48 kWp limit", async () => {
     const { pvUnits } = await import("@/lib/sizing");
-    expect(pvUnits(70.36, 39, 0.9)).toBe(2);
-    expect(pvUnits(79, 39, 0.9)).toBe(3);
+    expect(pvUnits(70.36, 48, 0.9)).toBe(2);
+    expect(pvUnits(79, 48, 0.9)).toBe(2);
+    expect(pvUnits(97, 48, 0.9)).toBe(3);
   });
 });
