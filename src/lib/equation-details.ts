@@ -1,6 +1,7 @@
 // Explains, with the live values from the "المعادلات" screen, how each equation-driven line was computed.
 // Uses the same functions as applyEquations / sizing, so the shown numbers always match the quote.
-import { F, maxPerString, stringLayout, dcBoxes, acBreakerAmps, hvAccessories, type Formulas, type EqItem, type Phase } from "@/lib/formulas";
+import { F, maxPerString, quoteStringLayout, dcBoxes, acBreakerAmps, hvAccessories, type Formulas, type EqItem, type Phase } from "@/lib/formulas";
+import { layoutText } from "./string-layout";
 import { kwpOf, pvUnits, proposedPanels, rawPanels } from "@/lib/sizing";
 
 export type DetailLine = { key: string; name: string; qty: number };
@@ -26,7 +27,7 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
     const raw = rawPanels(need, f);
     rows.push({ title: "عدد الألواح", item: lines.find((_, i) => cat[i]?.category === "panels")?.name, steps: [
       `الألواح = ⌈kWp × 1000 ÷ قدرة اللوح⌉`, `= ⌈${n(kwpNeed)} × 1000 ÷ ${f.panelW}⌉ = ${raw}`,
-      ...(hv ? [`هاي فولتج: تقريب لأقرب مضاعف ${f.hvPerString} (عدد الاسترنجات × ${f.hvPerString})`] : []),
+      `عدد الألواح دون تقريب لمضاعف ثابت`,
     ], result: `${pp} لوح` });
     rows.push({ title: "القدرة المقترحة", steps: [`عدد الألواح الفعلي × قدرة اللوح`, `= ${pp} × ${f.panelW} ÷ 1000`, `(الإنفرترات تُحسب على هذه القدرة)`], result: `${n(kwp)} kWp` });
     if (invLines[0]) {
@@ -82,8 +83,15 @@ export function explainEquations(lines: DetailLine[], items: EqItem[], opts: { n
 
   if (!invQty || !panels) return rows;
   const vmax = three === "hv" ? f.vmaxHV : three ? f.vmaxThree : f.vmaxSingle;
-  const max = maxPerString(three, f), { per, strings } = stringLayout(panels, three, invQty, f);
-  rows.push({ title: "السترنجات", steps: [`أقصى ألواح في السترنج = ⌊Vmax ÷ (Voc × معامل الأمان الحراري)⌋`, `= ⌊${vmax} ÷ (${f.panelVoc} × ${f.coldFactor})⌋ = ${max}`, `ألواح السترنج = ${per} ≤ ${max} (أكبر عدد يقسم الألواح دون كسور، مع سترنج لكل إنفرتر على الأقل)`, `السترنجات = الألواح ÷ ألواح السترنج = ${panels} ÷ ${per} = ${strings}`], result: `${strings} سترنج` });
+  const max = maxPerString(three, f), plan = quoteStringLayout(lines, items, f), { strings } = plan;
+  rows.push({ title: "السترنجات", steps: [
+    `حد الجهد العام = ⌊${vmax} ÷ (${f.panelVoc} × ${f.coldFactor})⌋ = ${max}`,
+    "تُطبّق أيضاً حدود MPPT الساخن والبارد والتيار وعدد المداخل للموديل المختار",
+    "نختار أقل عدد استرنقات صالح، دون اشتراط القسمة أو تشغيل جميع MPPT",
+    ...(plan.valid ? [`التوزيع الفعلي = ${layoutText(plan.lengths)} = ${panels} لوح`, ...plan.connections.map((c, i) => `استرنق ${i + 1}: ${c.panels} لوح — إنفرتر ${c.inverter} / MPPT ${c.mppt}`)] : [plan.reason]),
+    "لا تُوصل استرنقات مختلفة الطول بالتوازي على نفس MPPT",
+  ], result: plan.valid ? `${strings} سترنج` : "توزيع غير صالح — يحتاج مراجعة" });
+  if (!plan.valid) return rows;
 
   lines.forEach((l, i) => {
     const r = cat[i]; if (!r) return;

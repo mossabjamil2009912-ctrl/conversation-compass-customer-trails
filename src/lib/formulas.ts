@@ -1,3 +1,5 @@
+import { allocateStrings, type PvLimits, type StringPlan } from "./string-layout";
+import { DEFAULT_PV_LIMITS } from "./pv-limits";
 // Editable sizing factors ("المعادلات" screen). Saved in app_settings key `formulas` (text_value JSON),
 // sent to the bot as FORMULAS in bot-catalog, and applied live in QuoteBuilder — one set of values for app and bot.
 export type Formulas = {
@@ -22,7 +24,9 @@ export type Formulas = {
   vmaxSingle: number;    // single-phase inverter max DC voltage
   vmaxThree: number;     // three-phase LV inverter max DC voltage
   vmaxHV: number;        // high-voltage inverter max DC voltage
-  hvPerString: number;   // HV: panels per string (total panels rounded to its nearest multiple)
+  panelVmp: number; panelImp: number; panelIsc: number;
+  vmpHotFactor: number; vmpColdFactor: number; // adjustable design temperature margins, not site measurements
+  pvLimits: Record<string, PvLimits>; // real voltage/current/MPPT inputs by inverter model
   hvMinBat: number;      // HV batteries come in steps of this many (min series)
   hvBatPerBcu: number;   // HV batteries per BCU controller
   ebcOver: number;       // a BCU group needs an EBC when it holds more than this many batteries
@@ -58,7 +62,7 @@ export const DEFAULT_FORMULAS: Formulas = {
   resRanges: [[1.2], [2.5], [2.5], [4], [4], [5, 7.5], [13], [21], [31.7], [35.6], [55.4], [63.4], [71.3], [83.2], [106.9]],
   dcMaxLines: 10, dcStep: 2, acSingleV: 220, acThreeDiv: 658, acSafety: 1.25, cableM: 1, dcCablePerString: 80, acCablePerInv: 4, acTable1P: [[8, 10], [16, 25]], acTable3P: [[20, 10], [30, 16], [50, 35], [80, 70], [125, 120]], mc4PerString: 1,
   panelVoc: 48.5, coldFactor: 1.1, vmaxSingle: 500, vmaxThree: 800,
-  vmaxHV: 1000, hvPerString: 17, hvMinBat: 4, hvBatPerBcu: 15, ebcOver: 7,
+  vmaxHV: 1000, panelVmp: 40.45, panelImp: 17.81, panelIsc: 18.83, vmpHotFactor: 0.85, vmpColdFactor: 1.1, pvLimits: DEFAULT_PV_LIMITS, hvMinBat: 4, hvBatPerBcu: 15, ebcOver: 7,
   panelW: 720, pvSafety: 0.9, pvMax: { INV_DEYE_8K_1P: 12.8, INV_DEYE_12K_1P: 19.2, INV_DEYE_12K_3P: 15.6, INV_DEYE_16K_1P: 25.6, INV_DEYE_16K_3P: 25.6, INV_DEYE_20K_3P: 32, INV_DEYE_30K_3P_HV: 48, INV_DEYE_50K_3P_HV: 80, INV_DEYE_80K_3P_HV: 128, INV_DEYE_125K_3P_HV: 200, INV_SOLIS_30K_3P_HV: 60, INV_SOLIS_50K_3P_HV: 96, INV_SOLIS_80K_3P_HV: 160, INV_SOLIS_125K_3P_HV: 250 }, lvMaxKw: 25, maxInverters: 5, batKwh: 16, batTol: 0, cabKwh: 112.5, m1Kwh: 4.74, m5Kwh: 15.68, m1MaxKwh: 109.02, m1MinBat: 6, m1RackSmall: 13, m1MaxBat: 23, m5MinBat: 7, m5RackSmall: 11, m5RackMedium: 16, m5MaxBat: 20, m1dKwh: 18.0864, m1dMinBat: 6, m1dMaxBat: 15, reefKwh: 7.5, reefMinBat: 2, reefMaxBat: 10, cabTol: 5, mode: "eq", comRanges: {}, presetItems: {},
 };
 export const F: Formulas = structuredClone(DEFAULT_FORMULAS);
@@ -74,7 +78,7 @@ export const mergeFormulas = (v: unknown): Formulas => {
     dcMaxLines: num(o.dcMaxLines, D.dcMaxLines), dcStep: num(o.dcStep, D.dcStep), acSingleV: num(o.acSingleV, D.acSingleV),
     acThreeDiv: num(o.acThreeDiv, D.acThreeDiv), acSafety: num(o.acSafety, D.acSafety), cableM: num(o.cableM, D.cableM), dcCablePerString: num(o.dcCablePerString, D.dcCablePerString), acCablePerInv: num(o.acCablePerInv, D.acCablePerInv), acTable1P: tbl(o.acTable1P, D.acTable1P), acTable3P: tbl(o.acTable3P, D.acTable3P), mc4PerString: num(o.mc4PerString, D.mc4PerString), 
     panelVoc: num(o.panelVoc, D.panelVoc), coldFactor: num(o.coldFactor, D.coldFactor), vmaxSingle: num(o.vmaxSingle, D.vmaxSingle), vmaxThree: num(o.vmaxThree, D.vmaxThree),
-    vmaxHV: num(o.vmaxHV, D.vmaxHV), hvPerString: num(o.hvPerString, D.hvPerString), hvMinBat: num(o.hvMinBat, D.hvMinBat), hvBatPerBcu: num(o.hvBatPerBcu, D.hvBatPerBcu), ebcOver: num(o.ebcOver, D.ebcOver),
+    vmaxHV: num(o.vmaxHV, D.vmaxHV), panelVmp: num(o.panelVmp, D.panelVmp), panelImp: num(o.panelImp, D.panelImp), panelIsc: num(o.panelIsc, D.panelIsc), vmpHotFactor: num(o.vmpHotFactor, D.vmpHotFactor), vmpColdFactor: num(o.vmpColdFactor, D.vmpColdFactor), pvLimits: { ...D.pvLimits, ...Object.fromEntries(Object.entries(o.pvLimits ?? {}).filter(([, v]) => v && v.vdc > 0 && v.min > 0 && v.max >= v.min && [v.amps, v.isc, v.inputs].every((a) => Array.isArray(a) && a.length === v.amps.length && a.every((n) => Number.isFinite(n) && n >= 0)))) }, hvMinBat: num(o.hvMinBat, D.hvMinBat), hvBatPerBcu: num(o.hvBatPerBcu, D.hvBatPerBcu), ebcOver: num(o.ebcOver, D.ebcOver),
     panelW: num(o.panelW, D.panelW), pvSafety: num(o.pvSafety, D.pvSafety), pvMax: { ...D.pvMax, ...Object.fromEntries(Object.entries(o.pvMax && typeof o.pvMax === "object" ? o.pvMax : {}).filter(([, x]) => typeof x === "number" && isFinite(x) && x > 0)) }, lvMaxKw: num(o.lvMaxKw, D.lvMaxKw), maxInverters: num(o.maxInverters, D.maxInverters), batKwh: num(o.batKwh, D.batKwh), batTol: 0,
     cabKwh: num(o.cabKwh, D.cabKwh), m1Kwh: num(o.m1Kwh, D.m1Kwh), m5Kwh: num(o.m5Kwh, D.m5Kwh), m1MaxKwh: num(o.m1MaxBat, D.m1MaxBat) * num(o.m1Kwh, D.m1Kwh), cabTol: num(o.cabTol, D.cabTol),
     m1MinBat: num(o.m1MinBat, D.m1MinBat), m1RackSmall: num(o.m1RackSmall, D.m1RackSmall), m1MaxBat: num(o.m1MaxBat, D.m1MaxBat),
@@ -86,20 +90,33 @@ export const mergeFormulas = (v: unknown): Formulas => {
     comRanges: Object.fromEntries(Object.entries(o.comRanges && typeof o.comRanges === "object" ? o.comRanges : {}).filter(([, x]) => typeof x === "number" && isFinite(x) && x > 0)),
   };
 };
-// Strings: descend from the voltage limit to the largest exact divisor, at least one string per inverter.
-// `three` may be "hv" for high-voltage inverters (vmaxHV).
+// Minimum string count; no exact-divisor or fixed series-count rule.
 export type Phase = boolean | "hv";
-export const maxPerString = (three: Phase, f: Formulas = F) => Math.max(1, Math.floor((three === "hv" ? f.vmaxHV : three ? f.vmaxThree : f.vmaxSingle) / (f.panelVoc * f.coldFactor)));
-export const stringLayout = (panels: number, three: Phase, inverters = 1, f: Formulas = F) => {
-  if (!Number.isInteger(panels) || panels < 1) return { per: 0, strings: 0 };
-  const minStrings = Math.max(1, Math.ceil(inverters));
-  if (three === "hv" && panels % f.hvPerString === 0 && panels / f.hvPerString >= minStrings) return { per: f.hvPerString, strings: panels / f.hvPerString };
-  for (let per = Math.min(maxPerString(three, f), Math.floor(panels / minStrings)); per >= 1; per--) {
-    if (panels % per === 0) return { per, strings: panels / per };
-  }
-  return { per: 1, strings: panels };
-};
+export const maxPerString = (three: Phase, f: Formulas = F) => Math.floor((three === "hv" ? f.vmaxHV : three ? f.vmaxThree : f.vmaxSingle) / (f.panelVoc * f.coldFactor));
+export const stringLayout = (panels: number, three: Phase, inverters = 1, f: Formulas = F) => allocateStrings({ panels, maxPer: maxPerString(three, f), inverters });
 export const stringCount = (panels: number, three: Phase, inverters = 1, f: Formulas = F) => stringLayout(panels, three, inverters, f).strings;
+export function electricalLayout(panels: number, three: Phase, inverters = 1, f: Formulas = F, key = "", panelW = f.panelW): StringPlan {
+  const limits = f.pvLimits[key];
+  if (!limits) return stringLayout(panels, three, inverters, f);
+  const small = panelW === 595;
+  const voc = small ? 51.81 : f.panelVoc, vmp = small ? 43.02 : f.panelVmp;
+  const imp = small ? 13.83 : f.panelImp, isc = small ? 14.56 : f.panelIsc;
+  const maxPer = Math.min(maxPerString(three, { ...f, panelVoc: voc }), Math.floor(limits.vdc / (voc * f.coldFactor)), Math.floor(limits.max / (vmp * f.vmpColdFactor)));
+  const minPer = Math.ceil(limits.min / (vmp * f.vmpHotFactor));
+  const capacities = limits.inputs.map((count, i) => Math.min(count, Math.floor((limits.amps[i] ?? 0) / imp), (limits.isc[i] ?? 0) > 0 ? Math.floor((limits.isc[i] ?? 0) / isc) : count));
+  const real = f.pvMax[key] ?? (key === "INV_LIPOWER_1_6K" ? 2 : key === "INV_LIPOWER_6_2K" ? 8.5 : 0);
+  return allocateStrings({ panels, maxPer, minPer, inverters, capacities, ...(real > 0 ? { maxPanelsPerInverter: Math.floor(real * 1000 / panelW + 1e-9) } : {}) });
+}
+export function quoteStringLayout(lines: { key: string; name: string; qty: number }[], items: EqItem[], f: Formulas = F): StringPlan {
+  const category = (key: string) => items.find((i) => i.key === key)?.category;
+  const inv = lines.filter((l) => category(l.key) === "inverters"), pv = lines.filter((l) => category(l.key) === "panels");
+  const panels = pv.reduce((n, l) => n + l.qty, 0), units = inv.reduce((n, l) => n + l.qty, 0);
+  const text = inv.map((l) => `${l.key} ${l.name}`).join(" ");
+  const phase: Phase = /_HV|جهد عالي|\bHV\b/i.test(text) ? "hv" : /_3P|ثري|3\s*فاز|three|LP3/i.test(text);
+  const panelW = /595/.test(pv[0]?.key ?? "") || /595/.test(pv[0]?.name ?? "") ? 595 : f.panelW;
+  if (new Set(inv.map((l) => l.key)).size > 1) return { per: 0, strings: 0, lengths: [], connections: [], valid: false, reason: "توزيع الإنفرترات المختلفة يحتاج مراجعة مستقلة لكل موديل" };
+  return electricalLayout(panels, phase, units, f, inv[0]?.key ?? "", panelW);
+}
 // HV battery accessories: at least hvMinBat batteries; BCU = ⌈n ÷ perBcu⌉ (full groups first, remainder last);
 // EBC = number of groups holding more than ebcOver batteries; DC protection = BCU.
 export const hvAccessories = (bat: number, f: Formulas = F) => {
@@ -135,7 +152,10 @@ export function applyEquations<L extends EqLine>(lines: L[], items: EqItem[], ke
   const invText = lines.map((l, i) => (cat[i]?.category === "inverters" ? `${l.name} ${cat[i]?.name} ${l.key} ${l.specs.join(" ")}` : "")).join(" ");
   const hv = /جهد عالي|_HV\b|\bHV\b/i.test(invText);
   const three: Phase = hv ? "hv" : /ثري|3\s*فاز|three|LP3|SG0\dLP3/i.test(invText);
-  const strings = stringCount(panels, three, invQty, f);
+  const resolved = lines.map((l, i) => ({ ...l, key: cat[i]?.key ?? l.key }));
+  const plan = quoteStringLayout(resolved, ok, f);
+  if (!plan.valid) return lines; // never invent accessory quantities from an impossible layout
+  const strings = plan.strings;
   // HV batteries → BCU / EBC / DC protection from the equation (items from the catalog only).
   const hvBat = lines.reduce((s, l, i) => s + (cat[i]?.category === "batteries" && /HV|هاي فولتج/i.test(`${l.key} ${cat[i]?.name}`) ? l.qty : 0), 0);
   const acc = hv && hvBat ? hvAccessories(hvBat, f) : null;

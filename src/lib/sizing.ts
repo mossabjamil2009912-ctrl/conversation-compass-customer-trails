@@ -1,6 +1,6 @@
 // Full equation sizing for 8–20 kW (Low Voltage) and 30/50/80/125 kW (High Voltage) systems.
 // Panels, inverter count and batteries come only from the equations + CRM catalog (no fixed presets).
-import { F, stringCount, type Formulas, type EqItem } from "@/lib/formulas";
+import { F, electricalLayout, type Formulas, type EqItem } from "@/lib/formulas";
 
 export type InvSpec = { key: string; name: string; kw: number; hv: boolean; three: boolean; price: number };
 export type InvPick = InvSpec & { units: number; cost: number };
@@ -30,12 +30,19 @@ export const pvUsable = (s: Pick<InvSpec, "key" | "kw">, f: Formulas = F) => {
 export const ratioOf = (s: Pick<InvSpec, "key" | "kw">, f: Formulas = F) => pvUsable(s, f) / s.kw;
 // Panel-side count: target pvSafety, but one fewer inverter is enough while panels stay within the real datasheet max (pvMax).
 export const pvUnits = (kwp: number, pvReal: number, safety: number) => { const n = Math.ceil(kwp / (pvReal * safety) - 1e-9); return n > 1 && kwp <= (n - 1) * pvReal + 1e-9 ? n - 1 : n; };
-// Panels are counted BEFORE the inverters. HV: total rounded to the nearest multiple of hvPerString.
+// Count actual required panels BEFORE inverters, without fixed-string rounding.
 export const rawPanels = (need: number, f: Formulas = F) => Math.max(1, Math.ceil((kwpOf(need, f) * 1000) / f.panelW - 1e-9));
-export const proposedPanels = (need: number, hv: boolean, f: Formulas = F) => { const raw = rawPanels(need, f); return hv ? Math.max(1, Math.round(raw / f.hvPerString)) * f.hvPerString : raw; };
+export const proposedPanels = (need: number, _hv: boolean, f: Formulas = F) => rawPanels(need, f);
 // "القدرة المقترحة": kWp of the actual panel count — inverters are sized on this, not on the raw need.
 export const proposedKwp = (need: number, hv: boolean, f: Formulas = F) => (proposedPanels(need, hv, f) * f.panelW) / 1000;
-export const unitsFor = (s: InvSpec, need: number, loadKw = 0, f: Formulas = F) => Math.max(1, Math.ceil(loadKw / s.kw - 1e-9), pvUnits(proposedKwp(need, s.hv, f), f.pvMax?.[s.key] || s.kw, f.pvSafety));
+export const unitsFor = (s: InvSpec, need: number, loadKw = 0, f: Formulas = F) => {
+  const panels = rawPanels(need, f);
+  const first = Math.max(1, Math.ceil(loadKw / s.kw - 1e-9), pvUnits(proposedKwp(need, s.hv, f), f.pvMax?.[s.key] || s.kw, f.pvSafety));
+  for (let units = first; units <= f.maxInverters; units++) {
+    if (electricalLayout(panels, s.hv ? "hv" : s.three, units, f, s.key).valid) return units;
+  }
+  return f.maxInverters + 1; // no electrically feasible option; callers filter it out
+};
 // Low Voltage while the AC power needed stays within lvMaxKw; otherwise High Voltage. Never mixed.
 // AC power for the LV/HV switch uses the largest LV three-phase inverter's real input ratio.
 export const lvRatio = (f: Formulas = F) => { const k = Object.keys(f.pvMax).filter((x) => /_3P$/.test(x)).sort((a, b) => Number(b.match(/_(\d+)K_/)?.[1]) - Number(a.match(/_(\d+)K_/)?.[1]))[0]; const kw = Number(k?.match(/_(\d+)K_/)?.[1]); return k && kw ? (f.pvMax[k]! * f.pvSafety) / kw : f.pvSafety; };
@@ -68,13 +75,11 @@ export function inverterOptionsForLoad(items: EqItem[], need: number, loadKw: nu
   return (ph.length ? ph : all).map((s) => { const units = unitsFor(s, need, loadKw, f); return { ...s, units, cost: units * s.price }; })
     .filter((p) => p.units <= f.maxInverters).sort((a, b) => a.cost - b.cost || a.units - b.units);
 }
-// Keep the required panel count; reduce panels per string to obtain equal strings.
+// The same model-specific electrical layout used by accessories and reports.
 export function panelsFor(need: number, inv: InvPick, f: Formulas = F) {
-  const raw = rawPanels(need, f);
-  // HV: fixed hvPerString panels per string; total = proposedPanels (nearest multiple), ≥ 1 string per inverter.
-  if (inv.hv) { const per = f.hvPerString, strings = Math.max(Math.ceil(inv.units), proposedPanels(need, true, f) / per); return { panels: strings * per, strings }; }
-  const strings = stringCount(raw, inv.hv ? "hv" : inv.three, inv.units, f);
-  return { panels: raw, strings };
+  const panels = rawPanels(need, f);
+  const layout = electricalLayout(panels, inv.hv ? "hv" : inv.three, inv.units, f, inv.key);
+  return { panels, strings: layout.strings };
 }
 // Batteries: night kWh = daily × night% ; count = ⌈night ÷ (battery kWh × DoD)⌉ (HV at least hvMinBat).
 export function batteriesFor(need: number, nightPct: number, hv: boolean, f: Formulas = F) {

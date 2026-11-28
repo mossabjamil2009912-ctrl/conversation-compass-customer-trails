@@ -167,8 +167,9 @@ export function FormulasDialog({ pw, code, onClose }: { pw: string; code: string
         <L>
           <Ln l="إجمالي عدد الألواح"><Ceil><Fr n={<R>الاستهلاك اليومي<O c="×" /><V>1000</V></R>} d={<R>ساعات الإشعاع<O c="×" />قدرة اللوح</R>} /></Ceil></Ln>
           <Ln l="سعة الاسترنق (أقصى ألواح بالسلسلة)"><Floor><Fr n="أقصى جهد الإنفرتر" d={<R><V>Voc</V><O c="×" />معامل الأمان الحراري</R>} /></Floor></Ln>
-          <Nt>ننقص ألواح الاسترنق من الحد الأقصى حتى تقبل القسمة دون كسور، مع استرنق لكل إنفرتر على الأقل</Nt>
-          <Ln l="عدد الاسترنقات"><Fr n="إجمالي الألواح" d="ألواح الاسترنق المختارة" /></Ln>
+          <Nt>أقل عدد استرنقات صالح حسب الجهد والتيار والمداخل؛ لا يُشترط تشغيل جميع المنظمات، ولا تُربط أطوال مختلفة بالتوازي</Nt>
+          <Ln l="أقل عدد استرنقات مبدئي"><Ceil><Fr n="إجمالي الألواح" d="أقصى ألواح بالاسترنق" /></Ceil></Ln>
+          <Nt>يُراجع الحد الأدنى لجهد MPPT وتوزيع كل إنفرتر قبل اعتماد العدد النهائي</Nt>
         </L>
         <Num label="ساعات الإشعاع اليومي" value={fx.sun} onChange={(v) => up({ sun: v })} />
         <Num label="قدرة اللوح (واط)" value={fx.panelW} onChange={(v) => up({ panelW: v })} />
@@ -177,7 +178,20 @@ export function FormulasDialog({ pw, code, onClose }: { pw: string; code: string
         {!hv && <Num label="أقصى جهد إنفرتر سنجل فاز (فولت)" value={fx.vmaxSingle} onChange={(v) => up({ vmaxSingle: v })} />}
         {!hv && !single && <Num label="أقصى جهد إنفرتر ثري فاز (فولت)" value={fx.vmaxThree} onChange={(v) => up({ vmaxThree: v })} />}
         {hv && <Num label="أقصى جهد إنفرتر هاي فولتج (فولت)" value={fx.vmaxHV} onChange={(v) => up({ vmaxHV: v })} />}
-        {hv && <Num label="عدد الألواح في الاسترنج (هاي فولتج)" value={fx.hvPerString} onChange={(v) => up({ hvPerString: v })} />}
+        <Num label="جهد اللوح Vmp (فولت)" value={fx.panelVmp} onChange={(v) => up({ panelVmp: v })} />
+        <Num label="تيار اللوح Imp (أمبير)" value={fx.panelImp} onChange={(v) => up({ panelImp: v })} />
+        <Num label="تيار قصر اللوح Isc (أمبير)" value={fx.panelIsc} onChange={(v) => up({ panelIsc: v })} />
+        <Num label="معامل Vmp في الحر (افتراض تصميمي)" value={fx.vmpHotFactor} onChange={(v) => up({ vmpHotFactor: v })} />
+        <Num label="معامل Vmp في البرد (افتراض تصميمي)" value={fx.vmpColdFactor} onChange={(v) => up({ vmpColdFactor: v })} />
+        {Object.entries(fx.pvLimits).filter(([k]) => hv ? /_HV$/.test(k) : !/_HV$/.test(k) && (!single || RES_INV.test(k))).map(([key, limits]) => (
+          <details key={key} className="text-xs">
+            <summary>{cat.find((c) => c.key === key)?.name ?? key}</summary>
+            {([['vdc', 'أقصى جهد DC'], ['min', 'أدنى جهد MPPT'], ['max', 'أعلى جهد MPPT']] as const).map(([field, label]) => <Num key={field} label={label} value={limits[field]} onChange={(v) => up({ pvLimits: { ...fx.pvLimits, [key]: { ...limits, [field]: v } } })} />)}
+            {limits.amps.map((_, i) => <div key={i}>
+              {([['amps', 'تيار MPPT'], ['isc', 'تيار القصر الأقصى'], ['inputs', 'عدد المداخل']] as const).map(([field, label]) => <Num key={field} label={`${label} ${i + 1}`} value={limits[field][i] ?? 0} onChange={(v) => up({ pvLimits: { ...fx.pvLimits, [key]: { ...limits, [field]: limits[field].map((x, j) => i === j ? v : x) } } })} />)}
+            </div>)}
+          </details>
+        ))}
         <p className="text-xs text-muted-foreground">النتيجة الآن: {single ? `سنجل ${per(fx.vmaxSingle, fx)} لوح بالاسترنق` : hv ? `هاي فولتج ${per(vmax, fx)} لوح بالاسترنق` : `سنجل ${per(fx.vmaxSingle, fx)} · ثري ${per(fx.vmaxThree, fx)} لوح بالاسترنق`}</p>
       </Eq>
       <Eq n={++n + 1} title={hv ? "صنف إنفرتر الجهد العالي" : single ? "صنف الإنفرتر (Single Phase 8 / 12)" : "صنف الإنفرتر"}>
